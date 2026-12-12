@@ -1,4 +1,4 @@
-% Initial draft: 100 common laboratory parameters measured in blood
+% 100 core laboratory parameters plus important additional blood tests
 % Compile with: pdflatex common_lab_tests.tex
 
 \documentclass[11pt,openany]{book}
@@ -23,6 +23,13 @@
 
 % Standard format for the individual parameter guide.
 \newif\ifparameterdetail
+\newcommand{\additionaltestdetail}[5]{%
+  \section{Why the test is important}#1
+  \section{History}#2
+  \section{Modern view}#3
+  \section{What the doctor may do next}#4
+  \section{Symptoms that may lead to testing}#5
+}
 \newcommand{\parameterentry}[5]{%
 %
   \chapter{#1}%
@@ -57,6 +64,996 @@
     \end{enumerate}
     These symptoms are not specific to basophilia. The Merck Manual notes that symptoms usually depend on the underlying disorder and that basophilia is often found incidentally. See \href{https://www.merckmanuals.com/home/blood-disorders/white-blood-cell-disorders/basophilic-disorders}{Basophilic Disorders}.
   
+  \fi
+}{}%
+\IfSubStr{#1}{Oral glucose tolerance test (OGTT)}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {An oral glucose tolerance test measures blood glucose before and after a measured glucose drink. It is used to diagnose gestational diabetes and in selected cases of suspected diabetes or prediabetes when other results are unclear. See \href{https://medlineplus.gov/lab-tests/diabetes-tests/}{MedlinePlus}.}
+    {Glucose-tolerance testing developed from early clinical studies of how the body handles a glucose load. Modern protocols specify fasting, the glucose dose, sampling times, and pregnancy-specific interpretation. There is no single FDA approval date for the test as a whole; authorization applies to the glucose drink, collection system, and assay.}
+    {A normal result depends on whether the test is for pregnancy, diabetes diagnosis, or another purpose. The laboratory or guideline-specific time-point limits must be used. Fasting, illness, medicines, vomiting, and incomplete sampling can affect the result.}
+    {Follow-up may include repeat glucose testing, HbA1c, fasting glucose, home monitoring, pregnancy follow-up, or diabetes evaluation. A diagnostic result should be confirmed or interpreted according to the applicable guideline unless symptoms and glucose are unequivocal.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item increased thirst;\item frequent urination;\item unexplained weight loss;\item fatigue;\item blurred vision;\item prior gestational diabetes;\item pregnancy screening; or\item borderline fasting glucose or HbA1c.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Beta-hydroxybutyrate}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Beta-hydroxybutyrate is the main blood ketone measured when the body is making excess ketones. It is important in suspected diabetic ketoacidosis, starvation or alcohol-related ketosis, and unexplained high-anion-gap metabolic acidosis. See \href{https://medlineplus.gov/lab-tests/ketones-in-blood/}{MedlinePlus}.}
+    {Blood-ketone testing developed from biochemical study of fatty-acid metabolism. Point-of-care meters and laboratory methods now measure beta-hydroxybutyrate directly. FDA authorization applies to each meter, strip, or laboratory assay.}
+    {A low or negative result makes substantial ketone accumulation less likely, but timing and treatment matter. A high result indicates ketone production; the number must be interpreted with glucose, bicarbonate, pH, anion gap, and the clinical state.}
+    {Follow-up may include repeat ketones, blood gas, electrolytes, glucose, anion gap, lactate, kidney function, infection assessment, and urgent treatment when diabetic ketoacidosis or another serious acidosis is suspected.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item nausea or vomiting;\item abdominal pain;\item deep or rapid breathing;\item excessive thirst or urination;\item dehydration;\item confusion or unusual sleepiness;\item diabetes with illness; or\item prolonged fasting or heavy alcohol use.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Fructosamine}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Fructosamine estimates average blood glucose over roughly the previous two to three weeks. It can be useful when HbA1c is difficult to interpret because red-cell survival or haemoglobin has changed.}
+    {Fructosamine testing developed from the observation that glucose binds to blood proteins. Modern assays measure glycated serum proteins, mainly albumin. There is no single FDA approval date for the biological measurement; authorization applies to specific assays.}
+    {The laboratory's interval must be used. Low albumin, major protein loss, thyroid disease, liver disease, and changes in protein turnover can distort the result. High fructosamine generally indicates higher recent average glucose, but it does not replace HbA1c in every patient.}
+    {Follow-up may include HbA1c, glucose logs, fasting or random glucose, albumin and liver tests, protein-loss assessment, and review of conditions that make HbA1c unreliable.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item diabetes needing short-term monitoring;\item haemolytic anaemia;\item recent blood transfusion;\item haemoglobin variant;\item chronic kidney disease;\item pregnancy; or\item a mismatch between HbA1c and measured glucose.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Serum osmolality}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Serum osmolality measures the concentration of dissolved particles in blood, mainly sodium, glucose, and urea. It helps evaluate fluid balance, abnormal sodium, severe dehydration, altered consciousness, and suspected toxic alcohol exposure. See \href{https://medlineplus.gov/lab-tests/osmolality-tests/}{MedlinePlus}.}
+    {Osmolality testing developed from physical chemistry and osmometry. Modern laboratories commonly use freezing-point or vapour-pressure methods. There is no single FDA approval date for the biological measurement; authorization applies to specific osmometry systems.}
+    {A typical adult serum interval is about 275--295 mOsm/kg, but the laboratory's interval must be used. Low values may occur with excess water or low sodium; high values may occur with dehydration, high sodium, high glucose, kidney dysfunction, or unmeasured osmoles.}
+    {Follow-up may include sodium, glucose, urea, anion gap, measured and calculated osmolal gap, urine osmolality, urine electrolytes, toxicology, kidney tests, and urgent treatment when severe water or toxin disturbance is suspected.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item confusion;\item seizures;\item severe thirst;\item weakness;\item vomiting;\item dehydration;\item abnormal sodium; or\item suspected toxic alcohol ingestion.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Free triiodothyronine (free T3)}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Free T3 measures the small unbound fraction of triiodothyronine. It may help evaluate suspected hyperthyroidism, especially when TSH is low and free T4 does not explain the symptoms. It is not required for every thyroid assessment.}
+    {Free-hormone measurement developed with immunoassays and later improved methods for separating or estimating unbound hormone. There is no single FDA approval date for free T3 as a biological measurement; authorization applies to specific assays.}
+    {The reference interval is method- and age-dependent. A low result can occur in severe illness, starvation, or hypothyroidism, while a high result may support T3-predominant hyperthyroidism. Biotin, medicines, binding effects, and assay interference can mislead results.}
+    {Follow-up may include repeat TSH and free T4, thyroid antibodies, medication and supplement review, clinical examination, and imaging or specialist assessment when indicated.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item weight loss;\item heat intolerance;\item tremor;\item fast or irregular heartbeat;\item anxiety;\item diarrhoea;\item neck swelling; or\item low TSH with suspected hyperthyroidism.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Aldosterone and renin}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Aldosterone and renin are measured together, often as an aldosterone-renin ratio, to investigate hormone-related blood-pressure and potassium disorders. They are especially important when primary aldosteronism is suspected. See \href{https://medlineplus.gov/lab-tests/aldosterone-test/}{MedlinePlus} and \href{https://medlineplus.gov/lab-tests/renin-test/}{MedlinePlus}.}
+    {The renin--angiotensin--aldosterone system was established through twentieth-century physiology and endocrine research. Modern testing uses immunoassay or mass spectrometry and carefully controlled posture, salt intake, and medicine conditions.}
+    {Results depend strongly on posture, sodium intake, potassium, time of day, pregnancy, kidney function, and medicines. A high ratio may suggest primary aldosteronism, but the ratio alone is not diagnostic.}
+    {Follow-up may include repeat testing under controlled conditions, potassium and bicarbonate, confirmatory salt-loading or suppression testing, adrenal imaging, adrenal-vein sampling in selected patients, and endocrine assessment.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item resistant high blood pressure;\item low potassium;\item muscle weakness or cramps;\item excessive thirst or urination;\item headaches;\item palpitations; or\item adrenal mass found on imaging.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Protein C and Protein S}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Protein C and Protein S are natural anticoagulants. Their activity or amount may be measured when an unusual, recurrent, or early blood clot raises concern for thrombophilia. See \href{https://medlineplus.gov/lab-tests/protein-c-and-protein-s-tests/}{MedlinePlus}.}
+    {Protein C and Protein S were identified through twentieth-century study of coagulation control. Modern laboratories measure activity and, when needed, antigen levels. There is no single FDA approval date for the biological measurements; authorization applies to specific assays.}
+    {Low activity or antigen levels may be inherited or acquired. Liver disease, vitamin K deficiency, pregnancy, inflammation, acute thrombosis, and anticoagulant medicines can alter results. Testing during an acute event or while on treatment may be misleading.}
+    {Follow-up may include repeat testing after the acute illness and anticoagulant interference have resolved, factor V Leiden or prothrombin genetic testing, antiphospholipid antibodies, family-history review, and specialist thrombosis assessment.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item deep-vein thrombosis;\item pulmonary embolism;\item recurrent clots;\item clot before age 50 without a clear trigger;\item clot in an unusual site;\item recurrent pregnancy loss; or\item a strong family history of early thrombosis.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Anticardiolipin antibodies}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Anticardiolipin antibody testing is part of the evaluation for antiphospholipid syndrome, an autoimmune condition associated with thrombosis and selected pregnancy complications.}
+    {Antiphospholipid antibodies were recognized through investigations of lupus anticoagulants and unusual clotting reactions. Modern testing uses standardized immunoassays, but methods and units differ between laboratories.}
+    {A negative result lowers the likelihood of this antibody finding but does not exclude antiphospholipid syndrome. A positive result requires clinical context and persistent positivity on repeat testing at least 12 weeks later.}
+    {Follow-up may include lupus anticoagulant, anti-beta-2 glycoprotein I antibodies, repeat testing, platelet count, pregnancy assessment, and evaluation of documented thrombosis or pregnancy morbidity.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item unexplained venous or arterial clot;\item recurrent miscarriage;\item stillbirth;\item severe early preeclampsia;\item stroke at a young age;\item low platelets; or\item livedo-like skin changes.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Anti-beta-2 glycoprotein I antibodies}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Anti-beta-2 glycoprotein I antibodies are another major antiphospholipid antibody test. They are interpreted with anticardiolipin antibodies and lupus anticoagulant when antiphospholipid syndrome is suspected.}
+    {The antibody was characterized as part of the twentieth-century study of phospholipid-binding proteins and autoimmune clotting. Modern assays are immunoassays with method-specific cutoffs.}
+    {A negative result does not exclude antiphospholipid syndrome. A positive result is most meaningful when persistent on repeat testing and accompanied by a qualifying clotting or pregnancy-related clinical event.}
+    {Follow-up may include anticardiolipin antibodies, lupus anticoagulant, repeat testing after 12 weeks, platelet count, pregnancy evaluation, and specialist review.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item unexplained blood clot;\item repeated pregnancy loss;\item early severe preeclampsia;\item stroke or transient neurological symptoms;\item low platelets; or\item known autoimmune disease with clotting concern.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Copper and ceruloplasmin}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Blood copper and ceruloplasmin help assess copper transport and storage. They are used mainly when Wilson disease, copper deficiency, excess copper, or unexplained liver or neurological disease is suspected.}
+    {Ceruloplasmin was identified as a copper-carrying blood protein during twentieth-century protein chemistry. Modern evaluation combines ceruloplasmin with serum copper, urine copper, liver tests, and sometimes genetic or liver-tissue testing.}
+    {Low ceruloplasmin and copper can occur in Wilson disease, severe deficiency, malnutrition, or protein loss, but results vary with age, pregnancy, inflammation, and liver disease. High values can occur with inflammation, pregnancy, oestrogen exposure, cholestasis, or copper excess. Neither test alone diagnoses Wilson disease.}
+    {Follow-up may include 24-hour urine copper, liver tests, eye examination, genetic testing, liver imaging or biopsy in selected cases, blood counts, nutrition assessment, and specialist review.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item unexplained liver disease;\item tremor or movement problems;\item psychiatric or behavioural change;\item jaundice;\item anaemia or low white cells;\item malabsorption or severe malnutrition; or\item suspected occupational or supplement-related copper exposure.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Blood lead level}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A blood lead level measures recent or ongoing lead exposure. It is used for children with possible environmental exposure, workers, and people with symptoms or findings compatible with lead toxicity.}
+    {Lead measurement developed with early toxicology and atomic or spectrometric methods. Modern laboratories use trace-metal methods or validated blood-lead analysers. Regulatory requirements apply to the specific method and laboratory.}
+    {There is no beneficial lead level. A low or undetectable result reduces evidence of recent blood exposure but does not exclude past exposure or exposure to another metal. A high result indicates lead exposure and requires action based on age, level, symptoms, and public-health guidance.}
+    {Follow-up may include repeat venous testing, environmental inspection, CBC and iron studies, kidney tests, neurological assessment, public-health notification, and specialist treatment for severe exposure.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item abdominal pain or constipation;\item fatigue;\item headache;\item irritability or memory problems;\item developmental or learning concerns in a child;\item anaemia; or\item work, housing, water, pottery, battery, paint, or traditional-medicine exposure.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Acetaminophen level}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {An acetaminophen, also called paracetamol, level measures the drug in blood after a possible overdose. The result is interpreted with the time since ingestion and liver tests; it is an emergency test when overdose is possible. See \href{https://medlineplus.gov/lab-tests/acetaminophen-level/}{MedlinePlus}.}
+    {Acetaminophen measurement became clinically important with the recognition of dose-related liver toxicity and the development of therapeutic drug assays. FDA authorization applies to specific assays; treatment should not wait for a delayed result when a dangerous ingestion is strongly suspected.}
+    {A low level may occur because the sample was taken late, the dose was small, or treatment has reduced the concentration. A high or clinically significant level may predict liver injury, but timing, repeated ingestion, risk factors, and liver tests are essential.}
+    {Follow-up may include repeat level, AST, ALT, bilirubin, INR, creatinine, glucose, blood gas, toxicology consultation, and immediate antidote assessment according to the ingestion history.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item nausea or vomiting;\item abdominal pain;\item sweating or pallor;\item confusion;\item jaundice;\item an intentional or accidental overdose; or\item unexplained acute liver injury.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Salicylate level}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A salicylate level measures aspirin-related medicines in blood. It is used in suspected acute or repeated salicylate toxicity and is interpreted with symptoms, acid--base results, electrolytes, and the timing of ingestion.}
+    {Salicylate testing developed with clinical toxicology and chemical drug assays. Modern laboratories use validated quantitative methods. FDA authorization applies to specific assays; treatment decisions may require serial levels because absorption can be delayed.}
+    {A low result reduces evidence of a significant measured exposure but does not exclude a delayed rise or another toxin. A high or rising level may be dangerous, especially with metabolic acidosis, altered mental status, or kidney dysfunction.}
+    {Follow-up may include serial salicylate levels, blood gas, electrolytes, glucose, kidney tests, ECG, toxicology consultation, and urgent treatment when toxicity is suspected.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item ringing in the ears;\item nausea or vomiting;\item rapid or deep breathing;\item sweating or fever;\item dizziness or confusion;\item acid--base abnormality; or\item suspected aspirin overdose.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Epstein-Barr virus antibody panel}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {An Epstein--Barr virus (EBV) antibody panel helps distinguish a recent infection from past exposure in suspected infectious mononucleosis. It is interpreted with symptoms, CBC, liver tests, and sometimes a heterophile antibody test. See \href{https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/}{MedlinePlus}.}
+    {EBV antibody testing developed from twentieth-century study of infectious mononucleosis and viral serology. Modern panels commonly measure antibodies to viral capsid antigen and EBV nuclear antigen; each assay has its own authorization and interpretation.}
+    {A negative panel can occur early in infection or when another illness causes the symptoms. A positive EBV antibody pattern may show recent or past infection; antibodies alone do not prove that current symptoms are caused by EBV.}
+    {Follow-up may include repeat serology, CBC with smear, liver tests, testing for CMV or HIV when appropriate, throat testing, and assessment for complications such as marked liver or spleen enlargement.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item fever;\item severe fatigue;\item sore throat;\item swollen neck glands;\item headache;\item rash;\item enlarged spleen or liver; or\item unexplained atypical lymphocytosis.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Cytomegalovirus antibody panel}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A cytomegalovirus (CMV) antibody panel usually measures CMV IgM and IgG. It may help evaluate selected illness in pregnancy or people with weakened immunity, but a positive antibody result often indicates past exposure and does not by itself prove active disease. See \href{https://medlineplus.gov/lab-tests/cytomegalovirus-cmv-tests/}{MedlinePlus}.}
+    {CMV serology developed with twentieth-century virology and antibody methods. Modern interpretation may use repeat serology, avidity, or molecular testing in selected cases. FDA authorization applies to specific assays and intended populations.}
+    {A negative result may occur early or before antibodies develop. IgG usually indicates previous exposure, while IgM can occur with recent or reactivated infection and is not sufficient alone to establish a primary infection.}
+    {Follow-up may include repeat antibodies, IgG avidity, CMV PCR, blood counts, liver tests, ultrasound or fetal assessment in pregnancy, and specialist evaluation for immunocompromised patients or newborns.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item fever;\item fatigue;\item swollen lymph nodes;\item sore throat;\item jaundice;\item abnormal liver tests;\item pregnancy with suspected primary infection; or\item transplant or severe immune suppression.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine albumin}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A urine albumin test checks for albumin leaking through the kidney filters. It can be performed as a dipstick screen or measured quantitatively; the albumin-to-creatinine ratio is the preferred routine quantitative approach. See \href{https://medlineplus.gov/lab-tests/microalbumin-creatinine-ratio/}{MedlinePlus}.}
+    {Urine albumin testing developed from early protein chemistry and became much more sensitive with reagent strips and immunoassays. There is no single FDA approval date for the analyte; authorization applies to specific strips and assays.}
+    {The expected result is negative or within the laboratory's low range. A low result is generally reassuring but does not exclude kidney disease without albumin loss. Fever, exercise, infection, menstruation, and high blood pressure can temporarily increase albumin.}
+    {Follow-up may include repeat UACR, urine protein-to-creatinine ratio, urinalysis, serum creatinine and eGFR, blood pressure, glucose testing, and kidney evaluation.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item diabetes;\item high blood pressure;\item swelling;\item foamy urine;\item blood in urine;\item pregnancy; or\item known kidney disease.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine red blood cell count}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A urine red blood cell count measures red cells seen by microscopy. It helps confirm whether a positive blood dipstick represents actual urinary bleeding. See \href{https://medlineplus.gov/lab-tests/blood-in-urine/}{MedlinePlus}.}
+    {Microscopic red-cell counting developed with routine urine sediment examination. Automated systems may count cells, but manual review is used when results are unexpected or clinically important.}
+    {Many laboratories report zero to a few red cells per high-power field as the expected range. Menstruation, exercise, stones, infection, kidney disease, trauma, and contamination can change the result.}
+    {Follow-up may include repeat clean-catch testing, urine culture, kidney function, imaging, urine protein or albumin, and urology or nephrology assessment when blood persists.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item visible blood in urine;\item painful urination;\item flank pain;\item fever;\item recurrent stones;\item unexplained anemia; or\item a positive blood dipstick.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine white blood cell count}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A urine white blood cell count measures inflammatory cells in urine. It supports evaluation of urinary infection or kidney inflammation and is usually reported as part of urine microscopy. See \href{https://www.medlineplus.gov/ency/article/003579.htm}{MedlinePlus}.}
+    {White-cell microscopy developed with routine urine sediment examination. Automated urine particle counters can assist, but manual review may be needed to identify casts or unusual cells.}
+    {A common adult report is none or a small number of cells per high-power field. High values may occur with infection, interstitial nephritis, stones, contamination, or inflammation outside the urinary tract.}
+    {Follow-up may include urine culture, repeat clean-catch testing, STI NAAT when indicated, kidney function, urine casts, imaging, and medication review.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item burning urination;\item frequency or urgency;\item fever;\item flank pain;\item pelvic pain;\item discharge; or\item abnormal leukocyte esterase.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine casts}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine casts are tube-shaped particles formed inside kidney tubules. Their composition can provide clues about kidney inflammation, tubular injury, chronic kidney disease, or bleeding from the kidney. See \href{https://medlineplus.gov/ency/article/003586.htm}{MedlinePlus}.}
+    {Casts were recognized through microscopic urine-sediment examination. Modern laboratories may use automated systems, but clinically important or unusual casts often need manual confirmation.}
+    {No significant casts or only occasional hyaline casts may be reported as expected, depending on the laboratory. Red-cell, white-cell, granular, epithelial, fatty, or waxy casts are abnormal findings with different implications.}
+    {Follow-up may include repeat microscopy, serum creatinine and eGFR, urine protein or albumin, blood pressure, autoimmune and infection testing, kidney imaging, and nephrology assessment.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item blood or protein in urine;\item swelling;\item reduced urine;\item high blood pressure;\item fever with kidney pain;\item rising creatinine; or\item suspected glomerulonephritis or tubular injury.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine crystals}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine crystal examination identifies mineral or drug crystals by microscopy. It can support evaluation of kidney stones, crystal-related kidney injury, and unusual metabolic or medicine-related conditions. See \href{https://medlineplus.gov/lab-tests/crystals-in-urine/}{MedlinePlus}.}
+    {Crystal examination developed with urine microscopy and the study of stone composition. Modern laboratories combine microscopy with chemical stone analysis and timed urine chemistry when stones recur.}
+    {Small numbers of some crystals can occur without disease, especially after a sample cools or becomes concentrated. The type, amount, urine pH, symptoms, and collection conditions determine significance.}
+    {Follow-up may include stone analysis, urine pH, calcium, oxalate, citrate, uric acid, phosphate, kidney function, imaging, medicine review, and dietary evaluation.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item flank pain;\item blood in urine;\item painful urination;\item recurrent stones;\item reduced urine; or\item suspected crystal-forming medicine or metabolic disorder.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine bacteria microscopy}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine bacteria microscopy records bacteria seen in an unstained urine sediment. It may support urinary infection, but contamination is common and culture is usually needed to identify the organism and guide antibiotics. See \href{https://medlineplus.gov/urinalysis.html}{MedlinePlus}.}
+    {Bacteria were among the earliest findings recognized by urine microscopy. Modern automated sediment systems can flag bacteria, but culture and clinical symptoms remain important for interpretation.}
+    {No bacteria or rare bacteria may be reported in a properly collected sample. Bacteria without white cells or symptoms may reflect contamination or asymptomatic bacteriuria rather than an infection requiring treatment.}
+    {Follow-up may include repeat clean-catch urine, urine culture and susceptibility testing, pregnancy assessment, kidney tests, and evaluation for kidney infection when systemic symptoms are present.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item burning urination;\item frequency or urgency;\item fever or chills;\item flank pain;\item nausea or vomiting; or\item an abnormal nitrite or leukocyte-esterase result.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine chloride}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine chloride measures chloride excretion and helps investigate selected fluid, acid--base, and electrolyte disorders. It is usually interpreted with urine sodium, potassium, serum electrolytes, and the clinical history.}
+    {Urine chloride became useful with quantitative electrolyte chemistry and timed urine collections. There is no single FDA approval date for the biological measurement; authorization applies to specific chemistry methods.}
+    {There is no universal normal value independent of salt intake, vomiting, diuretics, fluid status, kidney function, and collection timing. Low or high excretion is meaningful only with the matching blood results and clinical state.}
+    {Follow-up may include serum electrolytes, bicarbonate, urine sodium and potassium, urine volume, blood pressure, medication review, and assessment for vomiting, diuretic use, or renal salt-wasting disorders.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item weakness;\item muscle cramps;\item dizziness;\item persistent vomiting or diarrhea;\item abnormal blood chloride or bicarbonate; or\item difficult-to-explain metabolic alkalosis or acidosis.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine phosphate}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine phosphate measures phosphate excretion, usually in a timed collection. It can help evaluate phosphate wasting, parathyroid disorders, bone disease, and selected kidney-tubule problems. See \href{https://medlineplus.gov/lab-tests/phosphate-in-urine/}{MedlinePlus}.}
+    {Quantitative urine phosphate testing developed with mineral metabolism studies and chemical electrolyte analysis. It is often interpreted with blood phosphate, calcium, PTH, vitamin D, and kidney function.}
+    {The laboratory's timed-collection interval applies. Low or high urine phosphate can result from diet, medicines, PTH, vitamin D, kidney function, and the blood phosphate concentration.}
+    {Follow-up may include serum phosphate, calcium, PTH, vitamin D, creatinine and eGFR, urine calcium, bone assessment, and evaluation for renal tubular phosphate loss.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item bone pain or fractures;\item muscle weakness;\item abnormal blood phosphate;\item recurrent kidney stones;\item suspected hyperparathyroidism; or\item unexplained rickets or osteomalacia.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine magnesium}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine magnesium measures magnesium loss through the kidneys. It is used when low blood magnesium persists or when excessive renal magnesium loss is suspected.}
+    {Urine magnesium testing developed with quantitative electrolyte chemistry and timed urine collection. There is no single FDA approval date for the biological measurement; authorization applies to specific chemistry methods.}
+    {Results depend on diet, supplements, medicines, kidney function, and collection duration. Low urine magnesium can occur with low intake or conservation by the kidneys; high excretion may indicate diuretics, tubular disease, or medication effect.}
+    {Follow-up may include serum magnesium, potassium, calcium, kidney function, medication review, ECG when severe, and evaluation for gastrointestinal loss or renal tubular disorders.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item muscle cramps;\item tremor;\item weakness;\item abnormal heart rhythm;\item persistent low blood magnesium; or\item suspected diuretic or tubular kidney effect.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine amylase}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine amylase measures an enzyme released mainly by the pancreas and salivary glands. It can support selected evaluations of pancreatitis, although blood lipase is generally preferred for acute pancreatitis. See \href{https://medlineplus.gov/lab-tests/amylase-test/}{MedlinePlus}.}
+    {Urine amylase developed with early enzyme chemistry and pancreatic-disease testing. It may be measured in a clean-catch or timed urine sample. FDA authorization applies to specific amylase assays.}
+    {The laboratory's reference interval and collection method must be used. A low result is usually not diagnostic. A high result may occur with pancreatitis, salivary-gland disease, obstruction, kidney dysfunction, or other abdominal conditions.}
+    {Follow-up may include blood lipase and amylase, liver tests, kidney function, abdominal imaging, triglycerides, calcium, and assessment for pancreatitis or another abdominal emergency.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item severe upper-abdominal pain;\item pain radiating to the back;\item nausea or vomiting;\item abdominal tenderness;\item salivary-gland swelling; or\item suspected pancreatitis.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine protein dipstick}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A urine protein dipstick is a quick screening test for excess protein in urine. It is useful for detecting a possible kidney abnormality, but it does not measure albumin or total protein as accurately as a urine albumin-to-creatinine or protein-to-creatinine ratio. See \href{https://medlineplus.gov/urinalysis.html}{MedlinePlus}.}
+    {Protein dipsticks developed with reagent-strip chemistry and became a routine part of urinalysis. Modern strips are read visually or by automated analyzers. There is no single FDA approval date for the analyte; authorization applies to specific strips and analyzers.}
+    {The expected result is negative or trace according to the laboratory. Concentrated urine, alkaline urine, blood, fever, exercise, infection, and contamination can affect the result. A negative dipstick does not exclude low-level albuminuria.}
+    {Follow-up may include repeat clean-catch testing, UACR, protein-to-creatinine ratio, microscopy, serum creatinine, eGFR, blood pressure assessment, and kidney evaluation.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item foamy urine;\item swelling;\item high blood pressure;\item diabetes;\item blood in urine;\item pregnancy; or\item an abnormal routine urinalysis.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine glucose}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A urine glucose test checks whether glucose is being excreted into urine. It is a simple screening result, but blood glucose and HbA1c are preferred for diagnosing and monitoring diabetes. See \href{https://medlineplus.gov/lab-tests/diabetes-tests/}{MedlinePlus}.}
+    {Urine glucose testing preceded modern blood-glucose meters and is now usually performed by reagent strip as part of urinalysis. There is no single FDA approval date for the analyte; authorization applies to specific strips and analyzers.}
+    {The expected result is negative. A negative urine glucose result does not rule out diabetes because the kidney threshold and urine dilution vary. Low or absent urine glucose is usually not clinically important.}
+    {Follow-up may include blood glucose, HbA1c, oral glucose tolerance testing, kidney function, medication review, and assessment for proximal tubular disorders when blood glucose is normal but urine glucose persists.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item excessive thirst;\item frequent urination;\item unexplained weight loss;\item blurred vision;\item pregnancy screening;\item abnormal blood glucose; or\item glucose found during routine urinalysis.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine ketones}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A urine ketone test detects ketone bodies produced when the body uses fat for energy. It is simple and useful for screening, but blood beta-hydroxybutyrate is usually more useful when diabetic ketoacidosis is suspected. See \href{https://medlineplus.gov/lab-tests/ketones-in-blood/}{MedlinePlus}.}
+    {Urine ketone reagent strips developed from bedside chemical testing and are widely available in hospitals and homes. FDA authorization applies to specific strips and meters.}
+    {The expected result is negative. Ketones may appear after fasting, vomiting, prolonged exercise, pregnancy, low-carbohydrate intake, alcohol use, or diabetes. A negative urine result can occur after ketones have moved from urine into blood or after fluids and treatment.}
+    {Follow-up may include blood beta-hydroxybutyrate, glucose, blood gas, bicarbonate, anion gap, electrolytes, kidney function, and urgent treatment when ketoacidosis is possible.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item nausea or vomiting;\item abdominal pain;\item deep or rapid breathing;\item excessive thirst;\item dehydration;\item diabetes with illness; or\item prolonged fasting.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine blood or hemoglobin}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A urine blood pad detects heme from red blood cells, free hemoglobin, or myoglobin. It is a screening result and must be interpreted with urine microscopy and the clinical setting. See \href{https://medlineplus.gov/urinalysis.html}{MedlinePlus}.}
+    {Chemical detection of blood in urine developed with reagent-strip testing. Modern dipsticks detect heme activity but cannot by themselves distinguish intact red cells from hemoglobin or myoglobin.}
+    {The expected result is negative. A positive result can occur with urinary bleeding, haemolysis, muscle injury, exercise, menstruation, or contamination. A negative result does not exclude intermittent bleeding.}
+    {Follow-up may include repeat clean-catch urinalysis, microscopy, urine culture, kidney function, CK when muscle injury is possible, imaging, and urology assessment for persistent unexplained blood.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item red or brown urine;\item painful urination;\item flank pain;\item fever;\item muscle pain or weakness;\item recent strenuous exercise; or\item unexplained anemia.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine bilirubin and urobilinogen}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine bilirubin and urobilinogen are dipstick findings that may provide clues about bilirubin handling, bile flow, and red-cell breakdown. They are supportive results, not stand-alone liver diagnoses. See \href{https://medlineplus.gov/urinalysis.html}{MedlinePlus}.}
+    {These tests developed with reagent-strip chemistry for detecting bile pigments and their metabolites. Modern liver assessment relies mainly on blood tests and imaging, with urine findings providing additional clues.}
+    {Urine bilirubin is normally negative. Urobilinogen is usually present in a small amount. Results are affected by light exposure, specimen age, medicines, and liver or biliary disease.}
+    {Follow-up may include total and direct bilirubin, ALT, AST, ALP, GGT, hemolysis tests, hepatitis testing, abdominal imaging, and assessment for bile-duct obstruction or liver disease.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item jaundice;\item dark urine;\item pale stools;\item abdominal pain;\item itching;\item nausea; or\item abnormal liver blood tests.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine pH}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine pH measures how acidic or alkaline urine is. It helps interpret urinary infection, kidney-stone risk, acid-base disorders, and some medicines. See \href{https://www.medlineplus.gov/ency/article/003579.htm}{MedlinePlus}.}
+    {Urine pH was among the earliest routine chemical measurements and is now commonly obtained by reagent strip or pH meter. There is no single FDA approval date for the biological measurement; authorization applies to specific strips or analyzers.}
+    {A common adult urine pH range is about 4.5--8, but diet, collection delay, medicines, infection, and the laboratory method matter. Persistently low or high pH may alter the risk of particular kidney stones.}
+    {Follow-up may include urine microscopy and culture, serum electrolytes and bicarbonate, stone-risk testing, stone analysis, dietary review, and evaluation for renal tubular or metabolic disease.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item painful urination;\item recurrent urinary infection;\item flank pain;\item recurrent kidney stones;\item unexplained metabolic acidosis; or\item abnormal urinalysis.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine specific gravity}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine specific gravity estimates how concentrated urine is. It helps assess hydration and the kidney's ability to concentrate or dilute urine. See \href{https://www.medlineplus.gov/ency/article/003579.htm}{MedlinePlus}.}
+    {Specific-gravity testing developed from simple physical measurement and was incorporated into routine urine chemistry. Modern analyzers may use reagent strips or refractometry.}
+    {A common adult range is about 1.005--1.030, but fluid intake and the laboratory method strongly affect it. Low values may reflect excess water or impaired concentration; high values may reflect dehydration, glucose, protein, or other dissolved substances.}
+    {Follow-up may include urine osmolality, serum sodium and osmolality, glucose, kidney function, urine volume, medication review, and evaluation for diabetes insipidus or kidney concentrating problems.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item excessive thirst;\item frequent or large-volume urination;\item dehydration;\item swelling;\item abnormal sodium; or\item suspected kidney concentrating disorder.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine leukocyte esterase}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine leukocyte esterase is a dipstick marker of an enzyme released by many white blood cells. It supports the possibility of urinary inflammation or infection, but it is not a culture and does not identify the organism. See \href{https://medlineplus.gov/urinalysis.html}{MedlinePlus}.}
+    {Leukocyte-esterase reagent strips developed from urine chemistry and are now routine in hospital urinalysis. FDA authorization applies to specific strips and analyzers.}
+    {The expected result is negative. A positive result may occur with urinary infection, kidney inflammation, contamination, or inflammation without infection. False negatives can occur with dilute urine, some medicines, or low white-cell numbers.}
+    {Follow-up may include urine microscopy, urine culture, chlamydia or gonorrhea NAAT when indicated, repeat clean-catch collection, kidney tests, and assessment for pyelonephritis or glomerular disease.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item burning urination;\item frequency or urgency;\item fever;\item flank pain;\item pelvic pain;\item vaginal or urethral discharge; or\item an abnormal routine urinalysis.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine nitrite}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine nitrite is a dipstick test for nitrate-reducing bacteria. A positive result supports some bacterial urinary infections, but a negative result does not exclude infection. See \href{https://medlineplus.gov/urinalysis.html}{MedlinePlus}.}
+    {Nitrite reagent-strip testing became part of routine urinalysis after the chemistry of bacterial nitrate reduction was applied to urine diagnosis. FDA authorization applies to specific strips and analyzers.}
+    {The expected result is negative. A positive result supports bacteriuria, while a negative result may occur with non-nitrate-reducing organisms, frequent urination, low dietary nitrate, or insufficient bladder contact time.}
+    {Follow-up may include urine microscopy, culture and susceptibility testing, repeat clean-catch testing, pregnancy assessment, kidney tests, and urgent evaluation for kidney infection when fever or flank pain is present.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item burning urination;\item frequency or urgency;\item fever or chills;\item flank pain;\item nausea or vomiting;\item pregnancy with urinary symptoms; or\item recurrent urinary infection.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine creatinine}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine creatinine measures creatinine excreted in a spot or timed urine sample. It is used to calculate urine ratios, assess whether a timed collection is complete, and support selected kidney evaluations.}
+    {Urine creatinine measurement developed alongside serum creatinine and quantitative kidney testing. Modern laboratories use the same broad chemistry methods as for blood, with urine-specific calibration and reporting.}
+    {A spot urine value varies widely with concentration, muscle mass, diet, and timing. A low value may indicate dilute urine or incomplete collection; a high value may reflect concentrated urine. The value alone is not a kidney filtration measurement.}
+    {Follow-up may include serum creatinine and eGFR, UACR, protein-to-creatinine ratio, repeat timed collection, urine volume, and review of collection instructions.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item suspected kidney disease;\item protein or albumin in urine;\item abnormal urine concentration;\item evaluation of a 24-hour collection; or\item an unexplained urine ratio.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine calcium}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine calcium measures calcium excreted in urine. It is used mainly for recurrent kidney stones, suspected excessive urinary calcium, selected parathyroid disorders, and some bone or kidney evaluations.}
+    {Urine calcium testing became useful with quantitative study of mineral metabolism and kidney stones. It may be measured in a spot ratio or timed collection.}
+    {Results depend on diet, sodium, vitamin D, medicines, kidney function, and collection timing. High urinary calcium can increase stone risk; low urinary calcium can occur with low intake, malabsorption, or altered parathyroid and vitamin-D states.}
+    {Follow-up may include serum calcium, phosphate, PTH, vitamin D, kidney function, stone analysis, urine oxalate and citrate, imaging, medication review, and repeat timed urine testing.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item recurrent kidney stones;\item flank pain;\item blood in urine;\item high blood calcium;\item suspected hyperparathyroidism; or\item a family history of calcium stones.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine uric acid}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine uric acid measures urate excretion and helps evaluate recurrent uric-acid or mixed kidney stones and selected disorders of urate handling.}
+    {Urine uric-acid testing developed with early chemical studies of gout and purine metabolism. Modern timed urine chemistry is usually interpreted with stone analysis and serum urate.}
+    {There is no single useful value independent of urine volume, diet, kidney function, and collection duration. High uric-acid excretion can increase stone risk; low excretion may accompany reduced kidney clearance or some metabolic patterns.}
+    {Follow-up may include serum uric acid, kidney function, urine volume, pH, calcium, oxalate, citrate, stone analysis, imaging, dietary review, and repeat urine testing after prevention measures.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item recurrent kidney stones;\item flank pain;\item blood in urine;\item gout with suspected uric-acid stones;\item chemotherapy with tumour-lysis risk; or\item a family history of uric-acid stones.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Complete urinalysis}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A complete urinalysis examines urine by appearance, dipstick chemistry, and microscopy. It can detect blood, protein, glucose, ketones, bilirubin, white cells, bacteria, casts, and crystals. It is commonly used for urinary infection, kidney disease, diabetes, and unexplained urinary symptoms. See \href{https://medlineplus.gov/urinalysis.html}{MedlinePlus}.}
+    {Urinalysis grew from nineteenth-century chemical testing and microscopy. Modern urine analysers combine reagent strips with automated sediment examination, but a microscope review may still be needed. There is no single FDA approval date for urinalysis as a whole; authorization applies to specific strips, analysers, and laboratory methods.}
+    {A normal result does not exclude every kidney or urinary-tract problem. Hydration, collection technique, menstruation, exercise, medicines, and delay in testing can affect results. A clean-catch sample and the laboratory's own reporting limits are important.}
+    {Follow-up may include repeat clean-catch urinalysis, urine microscopy, urine culture, urine albumin-to-creatinine ratio, protein-to-creatinine ratio, kidney blood tests, pregnancy testing, imaging, or specialist review depending on the abnormal finding.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item pain or burning when urinating;\item frequent or urgent urination;\item visible or suspected blood in urine;\item flank or lower-abdominal pain;\item swelling or foamy urine;\item fever or chills;\item unexplained high blood glucose; or\item routine assessment, pregnancy, hospital admission, or preoperative evaluation.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine microscopy}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine microscopy examines cells, casts, crystals, and microorganisms in urine. It can help distinguish bleeding, infection, stones, and kidney inflammation when a dipstick result needs clarification. See \href{https://www.medlineplus.gov/ency/article/003579.htm}{MedlinePlus}.}
+    {Microscopic urine examination became practical with the development of light microscopy and standardized sediment examination. Automated particle analysers now assist many laboratories, but results may require confirmation by manual microscopy.}
+    {The meaning of red cells depends on their number and appearance. Casts can provide clues about kidney origin, while crystals may reflect stones, medicines, or sample conditions. Contamination can produce epithelial cells or bacteria without infection.}
+    {Follow-up may include repeat microscopy, urine culture, urine protein or albumin measurement, kidney function tests, stone imaging, serology, or nephrology/urology assessment.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item blood in urine;\item painful urination;\item fever;\item flank pain;\item swelling;\item foamy urine;\item reduced urine output; or\item an abnormal dipstick result.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine culture}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A urine culture tries to grow microorganisms from urine. It can support a diagnosis of urinary tract infection and allows susceptibility testing when a clinically important organism grows.}
+    {Urine culture developed from the general growth of clinical microbiology and became more useful with quantitative colony counting and standardized susceptibility testing. FDA authorization applies to specific culture media, instruments, and identification systems.}
+    {No growth lowers the likelihood of a bacterial urinary infection but does not exclude infection after antibiotics, with poor collection, or with organisms not detected by the method. Mixed growth often suggests contamination, although interpretation depends on symptoms and collection.}
+    {Follow-up may include repeat culture with a properly collected sample, susceptibility testing, urinalysis, blood tests, imaging, and assessment for kidney infection or obstruction. Treatment should be guided by symptoms and the clinician's interpretation rather than culture alone.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item burning or pain with urination;\item urinary frequency or urgency;\item fever or chills;\item flank or back pain;\item nausea or vomiting;\item pregnancy with suspected infection; or\item recurrent or complicated urinary infection.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine albumin-to-creatinine ratio}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {The urine albumin-to-creatinine ratio (UACR) estimates how much albumin is being lost in urine while correcting partly for urine concentration. It is a key test for kidney damage, especially in diabetes and hypertension. See \href{https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis}{NIDDK}.}
+    {Albumin measurement and creatinine correction developed as laboratory methods for detecting early kidney damage. The spot UACR made testing easier than collecting urine for a full day. There is no single FDA approval date for the concept; authorization applies to specific assays and analysers.}
+    {A UACR of less than 30 mg/g is commonly considered normal, 30--300 mg/g moderately increased, and above 300 mg/g severely increased, although the laboratory and current guideline should be used. A single abnormal result should usually be confirmed because exercise, fever, infection, menstruation, and high blood pressure can temporarily raise albumin.}
+    {Follow-up may include one or two repeat UACR measurements, urinalysis, eGFR, blood pressure assessment, glucose testing, medication review, and evaluation for glomerular disease. Persistent albuminuria helps stage kidney disease and monitor treatment.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item diabetes;\item high blood pressure;\item swelling of the feet or eyelids;\item foamy urine;\item blood in urine;\item known kidney disease; or\item a family history of kidney disease.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine protein-to-creatinine ratio}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {The urine protein-to-creatinine ratio estimates total protein loss in a spot urine sample. It measures more than albumin alone and is useful when significant proteinuria or a glomerular disorder is suspected.}
+    {The ratio became useful when laboratories combined quantitative urine protein measurement with urine creatinine to reduce the effect of dilution. There is no single FDA approval date for the biological measurement; authorization applies to specific assays.}
+    {Many laboratories consider a result below about 150 mg/g to be within the adult reference range, but units and cutoffs vary. Protein can rise temporarily with fever, exercise, infection, dehydration, or pregnancy. Persistent or marked proteinuria is more important than one isolated result.}
+    {Follow-up may include repeat testing, UACR, urinalysis and sediment examination, serum creatinine and eGFR, albumin, blood pressure, serologic tests, kidney imaging, and nephrology review.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item foamy urine;\item swelling;\item high blood pressure;\item blood in urine;\item reduced kidney function;\item diabetes; or\item suspected preeclampsia or glomerulonephritis.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine pregnancy test}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A urine pregnancy test detects human chorionic gonadotropin (hCG). It is a convenient first test for pregnancy, but it gives less information about pregnancy timing or complications than a quantitative blood beta-hCG test. See \href{https://medlineplus.gov/lab-tests/pregnancy-test/}{MedlinePlus}.}
+    {Pregnancy testing developed after hCG was recognized as a pregnancy-associated hormone. Modern home and laboratory tests use antibody-based methods. FDA authorization applies to specific test kits and their intended use, not to one universal pregnancy-test approval date.}
+    {The expected result is negative when hCG is not detected. A false-negative result can occur when testing is too early, urine is dilute, or instructions are not followed. A positive result usually indicates pregnancy, but hCG-producing conditions and some medicines can rarely interfere.}
+    {Follow-up may include a quantitative serum beta-hCG, repeat testing, pelvic ultrasound, blood group and antibody testing, and urgent assessment for pain, fainting, or heavy bleeding.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item missed menstrual period;\item nausea or vomiting;\item breast tenderness;\item pelvic pain;\item vaginal bleeding;\item pregnancy before a medicine or procedure; or\item fertility or pregnancy monitoring.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine osmolality}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine osmolality measures how concentrated the urine is. It helps assess water balance and the kidney's ability to concentrate or dilute urine. It is often interpreted with blood sodium, serum osmolality, urine volume, and hydration.}
+    {Osmolality measurements developed from physical chemistry and freezing-point or vapour-pressure methods. Modern analysers use validated osmometry systems; there is no single FDA approval date for the biological measurement.}
+    {A commonly used adult urine interval is broad, roughly 50--1200 mOsm/kg, because the result changes greatly with fluid intake and hormones. Low urine osmolality may occur with excess water intake or impaired concentration. High urine osmolality may occur with dehydration, excess antidiuretic hormone, or a high solute load.}
+    {Follow-up may include serum osmolality, sodium, glucose, urea, urine sodium, urine volume, medication review, water-deprivation or desmopressin testing in selected cases, and endocrine or kidney evaluation.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item excessive thirst;\item very frequent or large-volume urination;\item confusion;\item headache;\item dehydration;\item abnormal blood sodium; or\item suspected diabetes insipidus or inappropriate antidiuretic hormone secretion.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine electrolytes}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine electrolyte testing measures substances such as sodium, potassium, and chloride being excreted by the kidneys. It is mainly used to investigate abnormal blood electrolytes, volume problems, kidney salt loss, and the effects of diuretics.}
+    {Urine electrolyte measurement developed with quantitative chemical analysis and became more useful with timed and spot collections. There is no single FDA approval date for the biological measurements; authorization applies to specific chemistry methods.}
+    {There is no single normal value independent of diet, fluid intake, medicines, kidney function, and the timing of collection. A high or low urine sodium or potassium must be interpreted alongside the corresponding blood value and clinical volume status.}
+    {Follow-up may include repeat spot or timed urine testing, serum electrolytes, osmolality, kidney function, blood pressure assessment, medication review, and evaluation for endocrine or tubular kidney disorders.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item weakness or muscle cramps;\item confusion;\item dizziness or low blood pressure;\item swelling;\item persistent vomiting or diarrhea;\item unexplained low or high blood sodium or potassium; or\item suspected diuretic effect or kidney salt wasting.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Twenty-four-hour urine protein}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A twenty-four-hour urine protein test measures the total amount of protein excreted over a full day. It is useful when a timed total is needed, although a spot protein-to-creatinine ratio is often more convenient.}
+    {Timed urine collections became established with quantitative chemical measurement of protein and kidney function. The test is a collection method rather than one FDA-approved product; laboratories use validated protein assays.}
+    {Many adult laboratories use less than about 150 mg of protein per 24 hours as a reference value, but collection completeness and the laboratory method matter. An incomplete collection can make the result falsely low. High values may be temporary or may indicate persistent kidney disease.}
+    {Follow-up may include urine creatinine to assess collection adequacy, repeat protein-to-creatinine or albumin-to-creatinine ratio, urinalysis, serum albumin, eGFR, blood pressure, kidney imaging, and nephrology assessment.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item foamy urine;\item swelling;\item high blood pressure;\item blood in urine;\item abnormal kidney function;\item suspected glomerular disease; or\item pregnancy with suspected preeclampsia.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Kidney-stone urine profile}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A kidney-stone urine profile measures substances such as urine volume, calcium, oxalate, citrate, uric acid, sodium, and pH to identify factors that promote or prevent recurrent stones.}
+    {Stone analysis and urine chemistry developed alongside the recognition that different crystals require different prevention strategies. Modern profiles combine timed urine chemistry with analysis of a passed stone when available.}
+    {There is no single normal profile because values depend on urine volume, diet, collection time, kidney function, and the type of stone. High calcium, oxalate, uric acid, sodium, or low citrate can increase risk in particular settings; interpretation should use the laboratory's stone-prevention targets.}
+    {Follow-up may include stone analysis, repeat timed urine after dietary or medicine changes, kidney function tests, serum calcium and uric acid, imaging, hydration advice, and specialist assessment.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item recurrent kidney stones;\item severe flank pain;\item blood in urine;\item painful urination;\item nausea or vomiting with suspected stone;\item a family history of stones; or\item a childhood or unusual stone.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine cytology}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine cytology examines shed urinary-tract cells for abnormal or cancerous features. It can help evaluate selected patients with blood in urine or monitor known urothelial cancer, but it does not reliably rule out every tumour.}
+    {Urine cytology developed from microscopic examination of cells and the growth of exfoliative cytology in the twentieth century. Modern review may include expert cytopathology and molecular tests in selected cases. FDA authorization applies to specific cytology or molecular devices, not to cytology as one universal test.}
+    {The usual report is negative, atypical, suspicious, or positive for malignant cells. A negative result does not exclude cancer, especially low-grade tumours. Inflammation, infection, stones, and instrumentation can make interpretation difficult.}
+    {Follow-up may include repeat cytology, urinalysis, urine culture, CT or ultrasound, cystoscopy, biopsy, and urology referral according to risk and symptoms.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item visible blood in urine;\item persistent microscopic blood;\item irritative urinary symptoms;\item previous bladder or urinary-tract cancer;\item unexplained abnormal imaging; or\item occupational or smoking-related urothelial-cancer risk.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine drug screen}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A urine drug screen looks for selected medicines, illicit drugs, or their metabolites. It is used in specific clinical, emergency, workplace, forensic, addiction-treatment, and monitoring situations. Screening results are presumptive and may need confirmation. See \href{https://medlineplus.gov/lab-tests/drug-testing/}{MedlinePlus}.}
+    {Urine toxicology developed from analytical chemistry and immunoassay screening, followed by confirmatory chromatography and mass spectrometry. FDA authorization applies to specific assays and intended uses, not to every drug panel.}
+    {A negative screen does not prove that no drug was taken: the substance may not be included, the collection may be too early or late, or the concentration may be below the cutoff. A positive screen can be caused by cross-reactivity and should be confirmed when the result has important consequences.}
+    {Follow-up may include confirmatory mass-spectrometry testing, prescription and supplement review, repeat specimen collection, assessment for overdose or withdrawal, and treatment or safeguarding support when clinically needed.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item unexplained drowsiness or confusion;\item abnormal breathing;\item suspected overdose;\item withdrawal symptoms;\item unexplained agitation;\item medication-monitoring requirement; or\item a documented occupational, legal, or treatment-program indication.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine chlamydia and gonorrhea NAAT}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A urine nucleic-acid amplification test (NAAT) detects genetic material from Chlamydia trachomatis and Neisseria gonorrhoeae. CDC recommends NAATs for urogenital infection; first-catch urine is commonly used, especially for men. See \href{https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm}{CDC chlamydia guidance} and \href{https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm}{CDC gonorrhea guidance}.}
+    {NAATs developed from molecular amplification methods that made sensitive detection possible without growing the organism. FDA clearance depends on the assay and specimen type; a urine result should not automatically be generalized to throat or rectal infection.}
+    {A negative result lowers the likelihood of infection at the sampled site but does not exclude infection at another site or infection acquired very recently. A positive result supports infection and requires treatment, partner management, and prevention counselling.}
+    {Follow-up may include treatment, partner testing, repeat testing when indicated, HIV and syphilis testing, pregnancy assessment, culture and susceptibility testing for suspected gonorrhea treatment failure, and testing of throat or rectal sites when exposed.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item burning urination;\item urethral or vaginal discharge;\item pelvic or testicular pain;\item bleeding after sex;\item lower-abdominal pain;\item no symptoms but sexual exposure or screening indication; or\item suspected treatment failure.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urinary free cortisol}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urinary free cortisol measures the amount of unbound cortisol excreted in a timed urine collection. It is one of the tests used to investigate suspected cortisol excess, such as Cushing syndrome. See \href{https://www.niddk.nih.gov/health-information/endocrine-diseases/cushings-syndrome/diagnosis}{NIDDK}.}
+    {Urinary cortisol testing became possible after cortisol was isolated and steroid chemistry methods were developed. Modern laboratories use immunoassay or mass spectrometry. There is no single FDA approval date for urinary cortisol as a biological measurement; authorization applies to specific assays.}
+    {Reference intervals depend on collection duration and method. A low result is usually not the purpose of this test and may reflect incomplete collection. A high result may support cortisol excess but can occur with stress, depression, alcohol use, obesity, illness, or medicines.}
+    {Follow-up may include repeat urine collection, late-night salivary cortisol, dexamethasone suppression testing, morning cortisol and ACTH, electrolyte testing, endocrine imaging, and specialist evaluation.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item progressive weight gain;\item easy bruising or thin skin;\item purple stretch marks;\item muscle weakness;\item high blood pressure;\item diabetes or high glucose; or\item menstrual or sexual-function changes.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urinary metanephrines}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urinary metanephrines measure breakdown products of adrenaline-like hormones. They are used when a pheochromocytoma or paraganglioma is suspected. Plasma or urine testing may be selected according to the clinical situation and laboratory method.}
+    {Metanephrine testing developed from biochemical study of catecholamines and became clinically useful with chromatography and mass spectrometry. There is no single FDA approval date for the biological measurement; authorization applies to specific assays.}
+    {Normal results make a catecholamine-producing tumour less likely but do not eliminate every possibility. High results can be caused by a tumour, severe stress, acute illness, caffeine, nicotine, medicines, or collection and preparation problems.}
+    {Follow-up may include repeat testing under controlled conditions, plasma free metanephrines, medication review, endocrine consultation, genetic assessment, and CT or MRI only after biochemical evidence is evaluated.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item repeated episodes of headache;\item heavy sweating;\item pounding heartbeat;\item sudden high blood pressure;\item tremor or pallor;\item unexplained panic-like episodes; or\item an adrenal mass found on imaging.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Urine porphobilinogen and porphyrins}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Urine porphobilinogen and porphyrin testing assesses heme-production chemicals when an acute porphyria or porphyrin disorder is suspected. These are specialist tests and are not routine screening tests.}
+    {Porphyrin disorders were recognized through the study of unusual urine colour, photosensitivity, and heme metabolism. Modern testing uses biochemical fractionation and, when needed, genetic confirmation. There is no single FDA approval date for the category; authorization applies to specific assays.}
+    {Results depend on the analyte, timing, light protection, symptoms, medicines, and laboratory method. High porphobilinogen during a compatible acute attack supports acute hepatic porphyria, but a normal result during symptoms can make that diagnosis less likely.}
+    {Follow-up may include repeat protected samples during symptoms, urine or stool porphyrin fractions, blood tests, medication review, biochemical specialist assessment, and genetic testing when appropriate.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item severe unexplained abdominal pain;\item vomiting or constipation;\item dark or reddish urine;\item anxiety, confusion, or seizures;\item weakness or nerve symptoms;\item sun-sensitive skin blistering; or\item recurrent attacks triggered by medicines, fasting, or illness.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Apolipoprotein A1 (ApoA1)}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {ApoA1 is the main protein component of HDL particles. It may be measured with ApoB as an additional lipoprotein-risk marker, but it is not required for every routine lipid evaluation. See \href{https://professional.heart.org/en/archive/lipids--lipoproteins--and-apolipoproteins-as-risk-markers-of-myocardial-infarcti}{American Heart Association}.}
+    {ApoA1 measurement developed with lipoprotein separation and immunochemical methods. There is no single FDA approval date for the biological measurement; authorization applies to specific assays.}
+    {ApoA1 is interpreted with HDL-C, ApoB, non-HDL cholesterol, triglycerides, Lp(a), and overall cardiovascular risk. A high ApoA1 is not a guarantee of protection, and treatment decisions should not rely on this result alone.}
+    {Follow-up may include a standard lipid panel, ApoB, Lp(a), diabetes assessment, blood-pressure assessment, family-history review, and risk-based prevention planning.}
+    {Situations include:\begin{enumerate}[leftmargin=*]\item unexplained or inherited lipid abnormality;\item strong family history of premature cardiovascular disease;\item discordance between HDL-C and other lipids;\item advanced lipid assessment; or\item monitoring a selected lipid disorder.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{HIV viral load}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {HIV viral load measures HIV genetic material in blood. It is mainly used after diagnosis to guide and monitor antiretroviral treatment, not as the routine first screening test. See \href{https://medlineplus.gov/lab-tests/hiv-viral-load/}{MedlinePlus}.}
+    {HIV viral-load testing developed with nucleic-acid amplification methods. There is no single FDA approval date for the biological measurement; authorization applies to specific molecular assays.}
+    {The goal of treatment is an undetectable viral load, but undetectable does not mean cured. Results should be compared using the same assay when possible and interpreted with treatment history and adherence.}
+    {Follow-up may include repeat viral load, CD4 count, resistance testing, medication review, kidney and liver tests, and assessment for opportunistic infections.}
+    {Situations include:\begin{enumerate}[leftmargin=*]\item newly diagnosed HIV;\item starting or changing therapy;\item routine HIV treatment monitoring;\item suspected treatment failure;\item recent high-risk exposure with early symptoms; or\item pregnancy or newborn assessment.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{CD4 lymphocyte count}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A CD4 count measures CD4 T lymphocytes, immune cells that HIV can destroy. It is mainly used to assess immune-system health and monitor people with HIV, and it may be used in selected transplant or immune disorders. See \href{https://medlineplus.gov/lab-tests/cd4-lymphocyte-count/}{MedlinePlus}.}
+    {CD4 measurement developed from lymphocyte immunology and flow-cytometry methods that identify cell-surface markers. There is no single FDA approval date for the biological count; authorization applies to specific instruments and reagents.}
+    {CD4 counts vary with infection, medicines, time of day, stress, and laboratory method. The trend and CD4 percentage may be more useful than one isolated count.}
+    {Follow-up may include HIV viral load, repeat CD4 count, resistance testing, vaccination review, prophylaxis decisions, and evaluation for opportunistic infection.}
+    {Situations include:\begin{enumerate}[leftmargin=*]\item known HIV infection;\item suspected advanced immune deficiency;\item monitoring antiretroviral therapy;\item organ transplantation;\item immunosuppressive treatment; or\item selected lymphocyte or immune disorders.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Hepatitis B DNA}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {HBV DNA testing measures hepatitis B virus genetic material and helps assess current viral replication. It is used with hepatitis B serology and liver tests, especially when chronic infection is known or treatment is being considered. See \href{https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html}{CDC}.}
+    {HBV DNA testing developed with nucleic-acid amplification methods used in viral diagnostics. There is no single FDA approval date for the biological measurement; authorization applies to specific molecular assays.}
+    {HBV DNA is not a substitute for HBsAg, anti-HBc, and anti-HBs. Viral load fluctuates and must be interpreted with ALT, fibrosis or cirrhosis status, medicines, and treatment guidelines.}
+    {Follow-up may include repeat HBV DNA, HBsAg and the complete serologic panel, ALT and AST, bilirubin, fibrosis assessment, ultrasound when indicated, and antiviral-treatment review.}
+    {Situations include:\begin{enumerate}[leftmargin=*]\item known chronic hepatitis B;\item reactive HBsAg or anti-HBc pattern;\item elevated liver enzymes;\item before immunosuppressive treatment;\item monitoring antiviral therapy; or\item suspected perinatal or blood exposure.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{ABO and Rh blood typing}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {ABO and Rh typing identifies the main red-cell antigens used for transfusion and pregnancy care. It is essential before transfusion and is used with antibody screening and crossmatching. See \href{https://www.medlineplus.gov/ency/article/003345.htm}{MedlinePlus}.}
+    {ABO blood groups were described in the early twentieth century, followed by discovery of the Rh system and modern transfusion compatibility testing. Blood typing is not one FDA-approved analyte; authorization and standards apply to specific reagents and blood-bank systems.}
+    {ABO and Rh type alone do not detect every clinically important red-cell antibody. Antibody screening and crossmatching remain necessary when transfusion compatibility is being assessed.}
+    {Follow-up may include an RBC antibody screen, crossmatch, direct antiglobulin testing, repeat specimen confirmation, and special antigen matching in selected patients.}
+    {Situations include:\begin{enumerate}[leftmargin=*]\item planned transfusion;\item pregnancy or prenatal care;\item major bleeding;\item organ or stem-cell transplantation;\item blood donation; or\item transfusion-reaction investigation.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Red blood cell antibody screen}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {An RBC antibody screen looks for antibodies that could react with transfused red cells or fetal red cells. It is important before transfusion and during pregnancy. See \href{https://medlineplus.gov/lab-tests/red-blood-cell-antibody-screen/}{MedlinePlus}.}
+    {Antiglobulin methods made it possible to detect clinically important red-cell antibodies during twentieth-century transfusion medicine. There is no single FDA approval date for the biological screening concept; authorization applies to specific blood-bank reagents and systems.}
+    {A positive screen requires antibody identification and selection of compatible blood. In pregnancy, the result may indicate risk of hemolytic disease of the fetus or newborn; the result is not interpreted like an ordinary infection antibody test.}
+    {Follow-up may include antibody identification, titration or monitoring when indicated, paternal or fetal assessment, compatible-unit selection, and repeat testing according to transfusion or pregnancy guidance.}
+    {Situations include:\begin{enumerate}[leftmargin=*]\item pregnancy;\item planned surgery;\item transfusion;\item prior pregnancy or transfusion;\item unexplained anemia; or\item suspected transfusion reaction.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Blood culture}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {A blood culture attempts to grow bacteria or fungi from blood. It is used when bloodstream infection or sepsis is suspected and can help guide antimicrobial treatment.}
+    {Blood-culture methods developed from nineteenth-century microbiology and were refined with sterile collection, culture media, automated detection, and identification systems. FDA authorization applies to specific culture bottles and instruments.}
+    {A positive culture may represent true bloodstream infection or contamination from skin organisms. A negative culture does not exclude infection if antibiotics were given, the organism is difficult to grow, or the sample volume is inadequate.}
+    {Follow-up may include repeat cultures, organism identification and susceptibility testing, CBC, lactate, kidney and liver tests, imaging to find the source, and urgent treatment when sepsis is suspected.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item fever or chills;\item low blood pressure;\item confusion;\item fast heart rate or breathing;\item severe weakness;\item suspected endocarditis; or\item sepsis risk after surgery, infection, or an invasive procedure.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Therapeutic drug level monitoring}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Therapeutic drug monitoring measures selected medicines in blood to keep exposure effective but not toxic. Common examples include lithium, valproate, phenytoin, digoxin, vancomycin, aminoglycosides, tacrolimus, and cyclosporine. See \href{https://medlineplus.gov/lab-tests/therapeutic-drug-monitoring/}{MedlinePlus}.}
+    {Therapeutic drug monitoring developed as pharmacology and analytical chemistry made drug concentrations measurable. There is no single FDA approval date for TDM as a category; authorization applies to each assay and intended use.}
+    {Timing is critical: many levels must be collected as a trough or at a specified time after dosing. The therapeutic range is medicine-specific and patient-specific; a number outside it is not interpreted without dose, timing, kidney/liver function, and symptoms.}
+    {Follow-up may include repeat level at the correct time, kidney and liver tests, medication-interaction review, ECG or drug-specific toxicity assessment, and dose adjustment by the prescribing clinician.}
+    {Situations include:\begin{enumerate}[leftmargin=*]\item starting or changing a monitored medicine;\item suspected toxicity;\item treatment failure;\item kidney or liver-function change;\item pregnancy or major illness; or\item possible drug interaction or nonadherence.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Prostate-specific antigen (PSA)}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {PSA measures a protein made by prostate tissue. It may help evaluate prostate symptoms, support selected screening decisions after informed discussion, and monitor known prostate cancer; it is not specific for cancer.}
+    {PSA measurement became possible with immunoassays developed for prostate-related proteins. There is no single FDA approval date for PSA as a biological measurement; authorization applies to specific assays and intended uses.}
+    {PSA can rise with benign prostate enlargement, prostatitis, urinary retention, ejaculation, instrumentation, and cancer. Age, prostate size, medicines, prior procedures, and the trend over time matter. PSA alone cannot diagnose or exclude cancer.}
+    {Follow-up may include repeat PSA, digital rectal examination, urine or infection assessment, free-to-total PSA or other risk tools, prostate MRI, and biopsy only when clinically indicated.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item difficulty urinating;\item weak or interrupted urine stream;\item blood in urine or semen;\item pelvic or back pain;\item family history or inherited risk; or\item monitoring diagnosed prostate cancer.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Blood ammonia}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Blood ammonia measures ammonia, a nitrogen-containing waste product normally cleared mainly by the liver. It may help investigate unexplained altered mental status or monitor selected liver and metabolic disorders, but sample handling and clinical context are crucial.}
+    {Ammonia measurement developed from biochemical investigation of hepatic detoxification and inherited urea-cycle disorders. There is no single FDA approval date for the biological measurement; authorization applies to specific assays.}
+    {Ammonia can be falsely high from delayed processing, difficult collection, exercise, medicines, kidney failure, gastrointestinal bleeding, or other conditions. The concentration does not reliably grade hepatic encephalopathy by itself.}
+    {Follow-up may include repeat correctly handled ammonia, liver tests, glucose, electrolytes, blood gas, infection assessment, medication review, imaging, and metabolic or genetic testing when indicated.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item confusion or unusual sleepiness;\item personality or behavior change;\item vomiting;\item tremor or abnormal movements;\item seizures;\item severe liver disease; or\item suspected inherited metabolic disease.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Anti-double-stranded DNA antibody (anti-dsDNA)}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Anti-dsDNA testing detects antibodies directed against double-stranded DNA. It is mainly used with symptoms and other tests to support or monitor systemic lupus erythematosus. See \href{https://medlineplus.gov/lab-tests/autoantibody-testing/}{MedlinePlus}.}
+    {Anti-dsDNA testing developed from immunologic research into lupus antibodies. There is no single FDA approval date for the biological marker; authorization applies to individual assays.}
+    {A positive result supports lupus more than a positive ANA alone, but assay specificity and clinical context matter. Levels may change with disease activity in some people, especially kidney involvement, but not in every person.}
+    {Follow-up may include ANA, complement C3 and C4, urinalysis, urine protein, creatinine, CBC, anti-Smith antibody, and assessment for organ involvement.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item persistent joint pain or swelling;\item rash or sun sensitivity;\item mouth ulcers;\item chest pain with breathing;\item swelling or abnormal urine; or\item known or suspected lupus.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Antineutrophil cytoplasmic antibodies (ANCA)}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {ANCA testing detects antibodies associated with some small-vessel vasculitides. It can support evaluation of diseases such as granulomatosis with polyangiitis and microscopic polyangiitis, but a positive result does not establish vasculitis. See \href{https://medlineplus.gov/lab-tests/autoantibody-testing/}{MedlinePlus}.}
+    {ANCA patterns and antigen targets were characterized through immunofluorescence and immunoassay research in vasculitis. There is no single FDA approval date for ANCA as a biological measurement; authorization applies to specific assays.}
+    {ANCA results must be combined with symptoms, organ findings, urinalysis, kidney function, imaging, and sometimes biopsy. Infection, medicines, and other autoimmune conditions can produce positive results.}
+    {Follow-up may include MPO-ANCA and PR3-ANCA, CBC, creatinine, urinalysis, urine protein, inflammatory markers, chest or sinus imaging, infection testing, and specialist evaluation.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item blood or protein in urine;\item coughing blood or breathlessness;\item chronic sinus disease or nose damage;\item rash or nerve symptoms;\item unexplained fever or weight loss; or\item suspected systemic vasculitis.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Tissue transglutaminase IgA (tTG-IgA)}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {tTG-IgA is an antibody test used to screen for celiac disease. It is usually interpreted with total IgA because IgA deficiency can make an IgA-based result falsely negative. See \href{https://medlineplus.gov/lab-tests/autoantibody-testing/}{MedlinePlus}.}
+    {tTG antibody testing developed from the discovery of disease-specific autoantibodies in celiac disease. There is no single FDA approval date for the biological marker; authorization applies to specific assays.}
+    {Testing is most useful while the person is eating gluten; starting a gluten-free diet before testing can reduce sensitivity. A positive result usually requires medical confirmation and, in many adults, endoscopic biopsy rather than diagnosis from the antibody alone.}
+    {Follow-up may include total IgA, tTG-IgG or deamidated gliadin peptide IgG, gastroenterology review, endoscopy with biopsy, nutritional tests, and bone-health assessment.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item chronic diarrhea or bloating;\item weight loss;\item iron-deficiency anemia;\item abdominal pain;\item dermatitis herpetiformis;\item poor growth; or\item a first-degree relative with celiac disease.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Serum protein electrophoresis and immunofixation}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Serum protein electrophoresis separates blood proteins into groups, and immunofixation identifies an abnormal monoclonal protein when present. These tests help investigate monoclonal gammopathy, multiple myeloma, some kidney disease, and unexplained protein abnormalities. See \href{https://medlineplus.gov/lab-tests/protein-electrophoresis-by-immunofixation-blood-test/}{MedlinePlus}.}
+    {Protein electrophoresis developed from twentieth-century methods for separating proteins by charge and size. Immunofixation later improved identification of immunoglobulin types. There is no single FDA approval date for the calculation or category; authorization applies to specific systems.}
+    {A monoclonal band is a laboratory finding, not automatically cancer. Interpretation requires the size and type of the protein, blood count, calcium, kidney function, symptoms, and sometimes urine studies and imaging.}
+    {Follow-up may include quantitative immunoglobulins, serum free light chains, CBC, calcium, creatinine, urine protein electrophoresis, imaging, and hematology assessment.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item unexplained anemia;\item bone or back pain;\item kidney dysfunction;\item high calcium;\item recurrent infections;\item weight loss or fatigue; or\item unexplained high total protein.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Serum free light chains}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Serum free light-chain testing measures free kappa and lambda light chains and their ratio. It helps detect or monitor plasma-cell disorders such as myeloma, amyloidosis, and monoclonal gammopathy. See \href{https://medlineplus.gov/lab-tests/free-light-chains/}{MedlinePlus}.}
+    {Free-light-chain testing followed the characterization of immunoglobulin light chains and development of sensitive immunoassays. There is no single FDA approval date for the biological measurement; authorization applies to specific assays.}
+    {Kidney disease can raise free light chains and alter the ratio, so kidney function must be considered. The test is usually interpreted with electrophoresis and immunofixation rather than alone.}
+    {Follow-up may include serum and urine electrophoresis, immunofixation, quantitative immunoglobulins, CBC, calcium, creatinine, imaging, and hematology review.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item bone pain or fractures;\item anemia or fatigue;\item recurrent infections;\item kidney dysfunction;\item high calcium;\item unexplained protein abnormality; or\item monitoring a known plasma-cell disorder.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Haptoglobin}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Haptoglobin binds free hemoglobin released when red cells break down. A low level can support intravascular hemolysis, but liver disease, inflammation, and other conditions can change it. See \href{https://medlineplus.gov/lab-tests/haptoglobin-hp-test/}{MedlinePlus}.}
+    {Haptoglobin testing developed with biochemical study of plasma proteins and hemolytic anemia. There is no single FDA approval date for the biological measurement; authorization applies to specific assays.}
+    {Low haptoglobin is most useful when combined with high LDH, indirect bilirubin, reticulocytosis, and a compatible blood smear. A normal result does not exclude all hemolysis, and severe liver disease may lower haptoglobin without hemolysis.}
+    {Follow-up may include CBC, reticulocyte count, bilirubin fractions, LDH, blood smear, direct antiglobulin test, G6PD testing, and assessment for bleeding or inherited hemolysis.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item jaundice;\item dark urine;\item fatigue or pallor;\item rapid heartbeat or breathlessness;\item unexplained anemia; or\item suspected transfusion reaction.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Direct antiglobulin test (DAT)}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {The direct antiglobulin test checks whether antibodies or complement are attached to a person's red blood cells. It helps investigate immune hemolysis and some transfusion reactions.}
+    {The antiglobulin, or Coombs, test was developed in the mid-twentieth century to detect red-cell-bound antibodies. There is no single FDA approval date for the biological test; authorization applies to specific reagents and systems. See \href{https://www.medlineplus.gov/ency/article/003344.htm}{MedlinePlus}.}
+    {A positive DAT shows immune coating of red cells, not the cause or severity by itself. Results must be interpreted with hemolysis markers, transfusion history, medicines, and clinical findings.}
+    {Follow-up may include antibody identification, eluate testing, blood-bank consultation, CBC, reticulocytes, bilirubin, LDH, haptoglobin, and review for autoimmune disease, medicines, or transfusion reaction.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item jaundice or dark urine;\item unexplained anemia;\item fever or back pain during transfusion;\item shortness of breath;\item recent transfusion; or\item suspected autoimmune hemolytic anemia.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Hepatitis C antibody}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {The hepatitis C antibody test checks whether the person has been exposed to HCV. A reactive result does not by itself prove current infection because antibodies may remain after the virus has cleared. See \href{https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html}{CDC}.}
+    {HCV antibody tests developed after hepatitis C was identified and serologic assays became available. There is no single FDA approval date for ``HCV antibody testing''; authorization applies to each assay.}
+    {CDC recommends an FDA-approved antibody test followed by HCV RNA testing when reactive. Recent exposure may require RNA testing even when antibody is not yet detectable.}
+    {Follow-up may include reflex HCV RNA, liver enzymes, hepatitis A and B immunity assessment, fibrosis evaluation, and treatment referral when RNA is detected.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item routine adult screening;\item jaundice or dark urine;\item fatigue or nausea;\item abnormal liver enzymes;\item injection or blood exposure; or\item pregnancy or a known HCV-infected contact.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Hepatitis C RNA}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {HCV RNA testing detects genetic material from hepatitis C virus and identifies current infection. Quantitative testing can measure viral load for treatment planning and follow-up. See \href{https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html}{CDC}.}
+    {HCV RNA testing followed the development of molecular amplification methods. There is no single FDA approval date for HCV RNA as a biological measurement; authorization applies to specific nucleic-acid tests.}
+    {A detectable result indicates current infection in the appropriate setting. Viral load does not measure the amount of liver damage and is not a stand-alone measure of treatment success without the recommended timing and clinical assessment.}
+    {Follow-up may include repeat RNA, ALT and AST, fibrosis assessment, medication review, HIV and hepatitis B testing, and direct-acting antiviral treatment evaluation.}
+    {Situations include:\begin{enumerate}[leftmargin=*]\item reactive HCV antibody;\item recent HCV exposure;\item unexplained liver-enzyme elevation;\item monitoring antiviral treatment; or\item suspected reinfection.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Hepatitis B surface antibody (anti-HBs)}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Anti-HBs detects antibodies to hepatitis B surface antigen. It helps show immunity after vaccination or recovery from infection, but it must be interpreted with HBsAg and total anti-HBc. See \href{https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html}{CDC}.}
+    {Anti-HBs testing developed with hepatitis B serology and vaccine-response monitoring. There is no single FDA approval date for the biological marker; authorization applies to specific assays.}
+    {A positive anti-HBs generally supports immunity, but the threshold and meaning depend on vaccination, past infection, timing, immune status, and the rest of the hepatitis B panel. Anti-HBs alone cannot diagnose current infection.}
+    {Follow-up may include HBsAg, total anti-HBc, IgM anti-HBc when acute infection is considered, HBV DNA, vaccination review, and repeat post-vaccination testing in selected groups.}
+    {Situations include:\begin{enumerate}[leftmargin=*]\item hepatitis B vaccination assessment;\item pregnancy or occupational exposure;\item blood or body-fluid exposure;\item suspected past hepatitis B; or\item monitoring immunocompromised patients.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Hepatitis B core antibody (total anti-HBc)}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Total anti-HBc detects antibodies to the hepatitis B core antigen. It usually indicates previous or current natural infection and is not produced by vaccination alone. See \href{https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html}{CDC}.}
+    {Core-antibody testing developed as hepatitis B serologic markers were characterized. There is no single FDA approval date for the biological marker; authorization applies to specific assays.}
+    {Total anti-HBc cannot by itself distinguish acute, chronic, resolved, or occult infection. IgM anti-HBc, HBsAg, anti-HBs, HBV DNA, and liver tests determine the pattern.}
+    {Follow-up may include the complete HBV triple panel, IgM anti-HBc, HBV DNA, ALT and AST, and assessment before immunosuppressive treatment because reactivation risk can matter.}
+    {Situations include:\begin{enumerate}[leftmargin=*]\item hepatitis screening;\item abnormal liver enzymes;\item prior vaccination or infection uncertainty;\item pregnancy;\item blood exposure; or\item planned chemotherapy or immunosuppression.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Syphilis RPR}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {RPR is a nontreponemal blood test used to screen for syphilis and to follow treatment response. A reactive result needs a treponemal test because RPR can be positive for reasons other than syphilis. See \href{https://medlineplus.gov/lab-tests/syphilis-tests/}{MedlinePlus}.}
+    {RPR evolved from early complement-fixation and flocculation tests for syphilis. Modern assays are regulated as specific diagnostic products; there is no single FDA approval date for the biological reaction.}
+    {The RPR titer can fall after effective treatment, so it is useful for follow-up. Very early infection, late infection, previous treatment, pregnancy, and other illnesses can affect results.}
+    {Follow-up may include a treponemal antibody test, repeat quantitative RPR, examination for sores or rash, HIV testing, partner evaluation, and treatment based on stage.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item painless genital or oral sore;\item rash, especially on palms or soles;\item swollen lymph nodes;\item neurologic or eye symptoms;\item pregnancy; or\item sexual exposure or another STI.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Dengue test}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Dengue blood testing looks for dengue virus genetic material or antibodies. The appropriate test depends on the day of illness: molecular tests are useful early, while antibodies become useful later. See \href{https://medlineplus.gov/lab-tests/dengue-fever-test/}{MedlinePlus}.}
+    {Dengue testing developed after the virus was identified, using serology and later molecular methods. FDA authorization applies to specific dengue assays; there is no single approval date for ``dengue testing.''}
+    {A negative result does not exclude dengue if the sample was collected at the wrong time or the illness is early. Results must be interpreted with fever duration, travel or local exposure, platelet count, hematocrit, and warning signs.}
+    {Follow-up may include CBC with platelet count and hematocrit, repeat or alternate dengue testing, liver tests, hydration assessment, and evaluation for other febrile illnesses.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item sudden fever;\item severe headache or pain behind the eyes;\item muscle, bone, or joint pain;\item nausea or vomiting;\item rash;\item bleeding or abdominal pain; or\item recent mosquito exposure in an affected area.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Malaria blood test}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Malaria blood testing looks for Plasmodium parasites or parasite antigens. Microscopy and rapid diagnostic tests help diagnose malaria, but a single negative test may miss low parasite levels. See \href{https://medlineplus.gov/lab-tests/parasite-tests/}{MedlinePlus}.}
+    {Malaria diagnosis began with microscopic examination of blood parasites and later added antigen and molecular tests. There is no single FDA approval date for the category; authorization applies to individual assays.}
+    {The test choice and repeat timing depend on travel or residence, fever pattern, prior antimalarial treatment, and local transmission. Severe malaria can progress quickly, so a negative initial result may require repeat testing when suspicion remains.}
+    {Follow-up may include repeat thick and thin smears, rapid antigen or PCR testing, CBC, glucose, kidney and liver tests, and urgent treatment when malaria is suspected.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item fever or chills;\item sweating;\item headache;\item muscle aches;\item nausea or vomiting;\item confusion or weakness; or\item recent travel or residence in a malaria-risk area.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Thyroglobulin antibody (TgAb)}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {TgAb detects antibodies against thyroglobulin, a protein used to make thyroid hormone. It can support autoimmune thyroid disease and may interfere with thyroglobulin tumor-marker measurement. See \href{https://medlineplus.gov/lab-tests/thyroid-antibodies/}{MedlinePlus}.}
+    {TgAb testing developed with immunoassays for thyroid autoimmunity and thyroid-cancer follow-up. There is no single FDA approval date for the biological marker; authorization applies to individual assays.}
+    {A positive TgAb may support Hashimoto disease but is not a measure of thyroid hormone function. In thyroid-cancer follow-up, TgAb can make thyroglobulin results harder to interpret, so the same laboratory method and trends matter.}
+    {Follow-up may include TSH, free T4, anti-TPO, thyroglobulin measurement when indicated, ultrasound, and review of thyroid-cancer history.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item abnormal TSH or thyroid hormones;\item goiter or thyroid nodule;\item fatigue or weight change;\item heat or cold intolerance;\item monitoring differentiated thyroid cancer; or\item pregnancy with thyroid disease.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Serum beta-hCG}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Serum beta-hCG detects human chorionic gonadotropin in blood. It is used to detect pregnancy and, when clinically indicated, to assess pregnancy timing, ectopic pregnancy, miscarriage, or hCG-producing conditions. See \href{https://medlineplus.gov/lab-tests/pregnancy-test/}{MedlinePlus}.}
+    {hCG was identified as a pregnancy-associated hormone in twentieth-century reproductive endocrinology. Immunoassays later made blood and urine pregnancy testing practical. FDA authorization applies to specific assays and devices, not to one universal approval date.}
+    {A single hCG value cannot determine pregnancy location or viability. Trends, ultrasound, menstrual timing, and symptoms are essential. hCG can also be present after pregnancy, with some tumors, or from medicines containing hCG.}
+    {Follow-up may include repeat quantitative hCG, pelvic ultrasound, blood group and antibody testing, CBC, and urgent assessment for pain, fainting, or heavy bleeding.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item missed period;\item nausea or breast tenderness;\item pelvic pain or vaginal bleeding;\item suspected ectopic pregnancy or miscarriage;\item pregnancy before a medicine or procedure; or\item monitoring a known hCG-producing condition.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Estradiol (E2)}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Estradiol is the main estrogen measured in many reproductive and endocrine evaluations. It helps assess ovarian function, menstrual disorders, fertility treatment, puberty, menopause, and selected estrogen-producing tumors. See \href{https://medlineplus.gov/lab-tests/estrogen-levels-test/}{MedlinePlus}.}
+    {Estradiol measurement developed from hormone extraction and later immunoassay and mass-spectrometry methods. There is no single FDA approval date for the biological measurement; authorization applies to specific assays.}
+    {Estradiol changes greatly across the menstrual cycle, pregnancy, age, sex, and hormone treatment. One result is rarely meaningful without cycle day, medication history, and related hormones.}
+    {Follow-up may include FSH, LH, progesterone, prolactin, TSH, pregnancy testing, pelvic ultrasound, semen or ovarian assessment, and specialist review.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item irregular or absent periods;\item infertility;\item hot flashes or vaginal symptoms;\item abnormal puberty;\item unexplained breast development or bleeding; or\item monitoring fertility or hormone treatment.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Progesterone}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Progesterone helps prepare and maintain the uterine lining after ovulation. Blood testing can help assess ovulation, infertility treatment, pregnancy support, and selected pregnancy complications. See \href{https://medlineplus.gov/lab-tests/progesterone-test/}{MedlinePlus}.}
+    {Progesterone was isolated and characterized during twentieth-century steroid-hormone research. Immunoassays later made routine measurement possible. There is no single FDA approval date for the biological measurement; authorization applies to specific assays.}
+    {Timing is central: progesterone changes across the cycle and rises during pregnancy. A result cannot be interpreted without the cycle day, pregnancy status, medicines, and the reason for testing.}
+    {Follow-up may include repeat progesterone at the correct cycle time, beta-hCG, estradiol, FSH, LH, pelvic ultrasound, and assessment for bleeding or ectopic pregnancy when relevant.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item infertility;\item irregular periods;\item suspected failure to ovulate;\item early-pregnancy bleeding or pain;\item recurrent miscarriage; or\item monitoring assisted reproduction or hormone treatment.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Hemoglobin electrophoresis}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Hemoglobin electrophoresis separates hemoglobin types in blood. It helps detect hemoglobin variants and disorders such as sickle-cell disease and thalassemia. See \href{https://medlineplus.gov/lab-tests/hemoglobin-electrophoresis/}{MedlinePlus}.}
+    {Electrophoresis became a practical way to separate proteins during twentieth-century laboratory science and was adapted to hemoglobin variants. There is no single FDA approval date for the method as a category; authorization applies to specific systems.}
+    {Interpretation depends on age, transfusion history, iron status, ethnicity or family history, and the laboratory method. Recent transfusion and severe iron deficiency can complicate interpretation. Some alpha-thalassemia traits may require genetic testing because electrophoresis can be normal.}
+    {Follow-up may include CBC and indices, ferritin and iron studies, reticulocyte count, blood smear, molecular testing, genetic counselling, and testing of relatives when appropriate.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item unexplained microcytosis or anemia;\item jaundice or dark urine;\item recurrent pain episodes;\item family history of a hemoglobin disorder;\item abnormal newborn screen; or\item preconception or prenatal assessment.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{G6PD activity}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {G6PD activity measures an enzyme that protects red blood cells from oxidative damage. It helps investigate inherited G6PD deficiency and unexplained hemolysis, especially before or after exposure to a possible trigger. See \href{https://medlineplus.gov/lab-tests/g6pd-test/}{MedlinePlus}.}
+    {G6PD deficiency was recognized through studies of drug- and infection-related hemolytic anemia. Enzyme assays and later molecular tests made diagnosis possible. There is no single FDA approval date for the biological measurement; authorization applies to specific assays.}
+    {Testing during or soon after hemolysis can be falsely normal because young red cells have more G6PD. A normal result during an episode may need repeat testing after recovery. Sex, genetics, transfusion, and assay method affect interpretation.}
+    {Follow-up may include CBC, reticulocyte count, bilirubin, LDH, haptoglobin, blood smear, direct antiglobulin test, repeat G6PD testing, and review of medicines and infections.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item jaundice;\item pale skin or fatigue;\item rapid heartbeat or breathlessness;\item dark urine;\item hemolysis after infection, fava beans, or a medicine; or\item persistent neonatal jaundice.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Random blood glucose}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Random blood glucose is a single measurement taken without requiring an overnight fast. It is useful when a person is ill, has symptoms of high or low glucose, or cannot complete fasting testing. It is not interchangeable with HbA1c. See \href{https://medlineplus.gov/lab-tests/blood-glucose-test/}{MedlinePlus} and \href{https://www.cdc.gov/diabetes/diabetes-testing/index.html}{CDC}.}
+    {Blood glucose measurement developed from chemical tests for reducing sugars and later enzymatic and electrode-based methods. There is no single FDA approval date for the biological measurement; FDA authorization applies to particular meters, reagents, and laboratory systems.}
+    {A high result may reflect diabetes, stress illness, medicines, or endocrine disease; a low result may reflect glucose-lowering treatment, prolonged fasting, alcohol, severe illness, or endocrine disease. Diagnosis depends on the test type, timing, repeat confirmation, and symptoms.}
+    {Follow-up may include repeat fasting glucose, HbA1c, an oral glucose-tolerance test, medication review, and urgent treatment of symptomatic hypoglycemia.}
+    {Symptoms and situations that may lead to testing include:\begin{enumerate}[leftmargin=*]\item thirst or frequent urination;\item blurred vision;\item fatigue or unexplained weight loss;\item sweating, shaking, confusion, or fainting;\item acute illness or steroid treatment; or\item monitoring known diabetes.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Two-hour postprandial glucose}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Two-hour postprandial glucose measures blood glucose after a meal, usually two hours after the beginning of eating. It can show how the body handles a meal and may help monitor diabetes, but it is affected by the meal, timing, medicines, and activity. See \href{https://medlineplus.gov/lab-tests/blood-glucose-test/}{MedlinePlus}.}
+    {Post-meal glucose testing became practical as chemical and enzymatic glucose methods improved. There is no single FDA approval date for the biological measurement; authorization applies to specific laboratory or point-of-care systems.}
+    {The result must be interpreted with the exact meal and collection time. A high value may support impaired glucose regulation, but a single post-meal result is not sufficient for every diagnosis. HbA1c and standardized glucose testing are often more comparable.}
+    {Follow-up may include fasting glucose, HbA1c, an oral glucose-tolerance test, review of meal timing and medicines, and home glucose monitoring when appropriate.}
+    {Situations that may lead to testing include:\begin{enumerate}[leftmargin=*]\item high fasting glucose or HbA1c;\item thirst or frequent urination;\item diabetes monitoring;\item pregnancy-related glucose assessment; or\item suspected glucose excursions after meals.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Cystatin C}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Cystatin C is a small protein used to estimate kidney filtration. Unlike creatinine, it is less dependent on muscle mass, so it can help when creatinine-based eGFR may be misleading. See \href{https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/}{MedlinePlus} and \href{https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis}{NIDDK}.}
+    {Cystatin C was identified as a low-molecular-weight protein and later developed into a kidney-filtration marker. There is no single FDA approval date for cystatin C as a biological measurement; authorization applies to specific assays and eGFR equations.}
+    {Cystatin-C eGFR can improve assessment when muscle mass, diet, amputation, or other factors make creatinine less reliable. It can also be affected by inflammation, thyroid disease, corticosteroids, and other non-kidney factors, so it is not automatically superior in every person.}
+    {Follow-up may include repeat creatinine and cystatin C, combined eGFR, urine albumin-to-creatinine ratio, urinalysis, blood pressure assessment, and review of medicines and kidney-risk conditions.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item swelling;\item foamy or bloody urine;\item reduced urine;\item fatigue, nausea, or itching;\item diabetes or hypertension; or\item unusual muscle mass or an unexplained creatinine result.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Arterial blood gas (ABG)}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {An arterial blood gas measures oxygen, carbon dioxide, pH, and often bicarbonate in arterial blood. It assesses breathing and acid--base balance and is mainly used in serious illness or oxygen-treatment decisions. See \href{https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/}{MedlinePlus}.}
+    {Blood-gas analysis developed from chemical measurement of blood gases and pH, followed by electronic analysers used in hospitals. There is no single FDA approval date for ABG as a test category; authorization applies to specific analysers and cartridges.}
+    {ABG interpretation requires pH, PaCO$_2$, bicarbonate, PaO$_2$, oxygen saturation, temperature, inspired oxygen, and clinical context. A result can show respiratory or metabolic disturbance but does not identify the cause by itself.}
+    {Follow-up may include repeat blood gas, electrolytes, lactate, chest imaging, pulse oximetry, pulmonary assessment, kidney testing, and treatment of the underlying respiratory or metabolic problem.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item severe breathlessness;\item low oxygen or cyanosis;\item confusion or drowsiness;\item shock or severe infection;\item suspected acid--base disorder; or\item mechanical ventilation or oxygen therapy.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Blood lactate}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Blood lactate measures lactic acid in blood. A high level can signal impaired oxygen delivery, severe infection, shock, seizures, liver dysfunction, or certain medicines, but lactate alone does not identify the cause. See \href{https://medlineplus.gov/lab-tests/lactate-test/}{MedlinePlus}.}
+    {Lactate testing developed from biochemical methods for measuring lactic acid and became important in critical-care analysers. There is no single FDA approval date for the biological measurement; authorization applies to specific laboratory systems.}
+    {The meaning of lactate depends on perfusion, exercise, seizures, tourniquet time, medicines, liver clearance, and acid--base status. Persistent or markedly high lactate is more concerning than a brief increase after exertion.}
+    {Follow-up may include repeat lactate, blood gas, glucose, kidney and liver tests, cultures, CBC, imaging, and assessment for shock, sepsis, seizures, hypoxia, or medication effects.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item rapid breathing;\item low blood pressure or fainting;\item confusion;\item fever or suspected sepsis;\item severe weakness;\item seizures; or\item shock, trauma, or prolonged strenuous exercise.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Thyroid peroxidase antibody (anti-TPO)}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {Anti-TPO testing detects antibodies against thyroid peroxidase. It helps identify autoimmune thyroid disease, especially Hashimoto disease, when thyroid function tests are abnormal or the clinical question concerns cause rather than hormone level. See \href{https://medlineplus.gov/lab-tests/thyroid-antibodies/}{MedlinePlus}.}
+    {Anti-TPO testing developed from immunologic methods used to identify organ-specific thyroid antibodies. There is no single FDA approval date for the biological marker; authorization applies to specific antibody assays.}
+    {A positive result supports autoimmune thyroid disease but does not by itself show current thyroid function or determine treatment. Antibody levels may remain positive after the diagnosis is clear.}
+    {Follow-up may include TSH, free T4, thyroid ultrasound when indicated, review of pregnancy status and medicines, and clinical monitoring rather than repeated antibody testing alone.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item fatigue or weight change;\item heat or cold intolerance;\item palpitations or tremor;\item constipation or diarrhea;\item goiter;\item irregular periods; or\item pregnancy with thyroid-risk history.\end{enumerate}}
+  \fi
+}{}%
+\IfSubStr{#1}{Thyrotropin receptor antibody (TRAb)}{%
+  \ifparameterdetail\else
+    \parameterdetailtrue
+    \additionaltestdetail
+    {TRAb testing detects antibodies that act at the TSH receptor. It is mainly used to support Graves disease, assess some cases of hyperthyroidism, and help evaluate fetal risk in selected pregnancies. TSI is one type of TSH-receptor antibody. See \href{https://medlineplus.gov/lab-tests/thyroid-antibodies/}{MedlinePlus}.}
+    {TSH-receptor antibodies were characterized as thyroid-stimulating immune factors during twentieth-century research into Graves disease. There is no single FDA approval date for the marker; authorization applies to individual assays.}
+    {A positive result supports Graves disease in the appropriate setting, but the result must be interpreted with TSH, free T4, T3, examination, and sometimes imaging. Antibody tests do not replace assessment of thyroid function.}
+    {Follow-up may include TSH, free T4, T3, thyroid imaging, pregnancy assessment, and specialist review when eye disease, severe thyrotoxicosis, or pregnancy is present.}
+    {Symptoms and situations include:\begin{enumerate}[leftmargin=*]\item weight loss despite appetite;\item fast or irregular heartbeat;\item tremor or anxiety;\item heat intolerance or sweating;\item eye bulging or eye irritation;\item goiter; or\item pregnancy with current or previous Graves disease.\end{enumerate}}
   \fi
 }{}%
 \IfSubStr{#1}{Eosinophils}{%
@@ -3774,7 +4771,7 @@
 }
 
 \title{Common Laboratory Tests from Blood\\
-\large Initial Draft: 100 Common Parameters}
+\large 100 Core Parameters plus Important Additions}
 \author{Medical Reference Team}
 \date{\today}
 
@@ -3789,7 +4786,8 @@
 \clearpage
 
 \chapter*{Book Summary}
-This initial draft lists 100 commonly reported blood-test measurements. Some
+This working draft lists 100 core commonly reported blood-test measurements
+plus important additional blood tests. Some
 use whole blood, while others use the liquid part of blood called serum or
 plasma. It is written as a plain-language reference for patients, students,
 and health professionals. It covers blood cells, clotting, body chemistry,
@@ -4880,6 +5878,97 @@ Key official references for this section are the
 \href{https://www.gov.uk/government/publications/in-vitro-diagnostic-medical-devices-guidance-on-legislation}{MHRA IVD guidance},
 and \href{https://health.ec.europa.eu/medical-devices-vitro-diagnostics_en}{European Commission IVDR information}.
 
+\parameterentry{101. Random blood glucose}{Measures blood glucose at the time of collection without requiring an overnight fast. See \href{https://medlineplus.gov/lab-tests/blood-glucose-test/}{MedlinePlus}.}{No single fasting reference range applies; interpretation depends on timing, symptoms, and the laboratory's interval.}{Low glucose may cause neuroglycopenic and autonomic symptoms and may result from treatment or serious illness.}{A high result may occur with diabetes, stress illness, medicines, or endocrine disease.}
+\parameterentry{102. Two-hour postprandial glucose}{Measures glucose about two hours after the start of a meal. The exact meal and collection time must be recorded. See \href{https://medlineplus.gov/lab-tests/blood-glucose-test/}{MedlinePlus}.}{The laboratory and clinical protocol determine the reference or decision limit; a casual post-meal result is not the same as a standardized oral glucose-tolerance test.}{A low result may reflect glucose-lowering treatment, delayed eating, or other causes of hypoglycemia.}{A high result may support impaired glucose regulation but requires interpretation with fasting glucose, HbA1c, symptoms, and timing.}
+\parameterentry{103. Cystatin C}{Measures a small blood protein that can be used to estimate kidney filtration. See \href{https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/}{MedlinePlus}.}{The laboratory's cystatin-C interval and the equation used for eGFR must be reported.}{A low cystatin C is usually not a kidney diagnosis and may reflect biological or analytical variation.}{A high cystatin C may indicate reduced filtration but can also be affected by inflammation, thyroid disease, corticosteroids, and other factors.}
+\parameterentry{104. Arterial blood gas (ABG)}{Measures arterial pH, oxygen, carbon dioxide, and often bicarbonate to assess oxygenation and acid--base balance. See \href{https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/}{MedlinePlus}.}{Illustrative values include pH 7.35--7.45, PaO$_2$ 75--100 mmHg, PaCO$_2$ 35--45 mmHg, and bicarbonate 22--26 mEq/L; oxygen targets depend on the clinical setting.}{Low pH, oxygen, or bicarbonate may indicate respiratory or metabolic compromise.}{High carbon dioxide, pH, oxygen, or bicarbonate may indicate a different respiratory or metabolic disturbance or excessive oxygen treatment; interpretation is pattern-based.}
+\parameterentry{105. Blood lactate}{Measures lactic acid in blood and can indicate impaired oxygen delivery or altered metabolism. See \href{https://medlineplus.gov/lab-tests/lactate-test/}{MedlinePlus}.}{Often about 0.5--2.2 mmol/L, but method, collection, exercise, and clinical setting affect the range.}{A low lactate is usually not clinically concerning.}{A high lactate may occur with shock, severe infection, seizures, hypoxia, liver dysfunction, medicines, or strenuous exercise.}
+\parameterentry{106. Thyroid peroxidase antibody (anti-TPO)}{Detects antibodies against thyroid peroxidase and helps identify autoimmune thyroid disease. See \href{https://medlineplus.gov/lab-tests/thyroid-antibodies/}{MedlinePlus}.}{Usually reported as negative or positive using an assay-specific cutoff.}{A negative result makes autoimmune thyroid disease less likely but does not exclude it.}{A positive result supports autoimmune thyroid disease but does not measure current thyroid function by itself.}
+\parameterentry{107. Thyrotropin receptor antibody (TRAb)}{Detects antibodies directed at the TSH receptor and supports evaluation of Graves disease. See \href{https://medlineplus.gov/lab-tests/thyroid-antibodies/}{MedlinePlus}.}{Usually reported as negative or positive using an assay-specific cutoff.}{A negative result does not exclude Graves disease.}{A positive result supports Graves disease in the correct clinical and thyroid-hormone context.}
+\parameterentry{108. Thyroglobulin antibody (TgAb)}{Detects antibodies against thyroglobulin and can help assess autoimmune thyroid disease or interpret thyroglobulin during selected thyroid-cancer follow-up. See \href{https://medlineplus.gov/lab-tests/thyroid-antibodies/}{MedlinePlus}.}{Usually reported as negative or positive using an assay-specific cutoff.}{A negative result does not exclude all thyroid autoimmunity.}{A positive result may support autoimmune thyroid disease and may interfere with thyroglobulin interpretation.}
+\parameterentry{109. Serum beta-hCG}{Measures human chorionic gonadotropin in blood to detect pregnancy and evaluate selected pregnancy-related conditions. See \href{https://medlineplus.gov/lab-tests/pregnancy-test/}{MedlinePlus}.}{A nonpregnant result is usually negative or below the assay's limit; pregnancy ranges depend strongly on gestational age.}{A low or falling value may occur with a very early pregnancy, failed pregnancy, or an abnormal pregnancy, but one value is not diagnostic.}{A high value may occur with pregnancy, multiple gestation, incorrect dates, hCG-containing medicines, or selected tumors.}
+\parameterentry{110. Estradiol (E2)}{Measures a principal estrogen used in reproductive, fertility, puberty, and selected endocrine evaluations. See \href{https://medlineplus.gov/lab-tests/estrogen-levels-test/}{MedlinePlus}.}{Ranges vary substantially by sex, age, menstrual-cycle phase, pregnancy, medicines, and method.}{Low estradiol may occur with ovarian insufficiency, hypothalamic or pituitary disease, menopause, undernutrition, or excessive exercise.}{High estradiol may occur with pregnancy, ovarian stimulation, estrogen treatment, obesity, liver disease, or selected tumors.}
+\parameterentry{111. Progesterone}{Measures a hormone produced mainly after ovulation and during pregnancy. See \href{https://medlineplus.gov/lab-tests/progesterone-test/}{MedlinePlus}.}{The expected range depends on cycle day, pregnancy, sex, medicines, and assay.}{Low progesterone at the expected post-ovulation time may suggest absent ovulation or inadequate luteal activity, but timing is essential.}{High progesterone may occur during pregnancy, after ovulation, with hormone treatment, or in selected ovarian or adrenal disorders.}
+\parameterentry{112. Hemoglobin electrophoresis}{Separates hemoglobin types to detect variants and disorders such as sickle-cell disease and thalassemia. See \href{https://medlineplus.gov/lab-tests/hemoglobin-electrophoresis/}{MedlinePlus}.}{A normal pattern depends on age, pregnancy, transfusion history, ethnicity, and method; the laboratory report should be used.}{An absent or reduced expected fraction may support a hemoglobin disorder or altered production, but interpretation requires the complete pattern.}{An abnormal hemoglobin fraction may indicate a variant, thalassemia, sickle-cell disease, persistence of fetal hemoglobin, or recent transfusion.}
+\parameterentry{113. G6PD activity}{Measures glucose-6-phosphate dehydrogenase activity in red blood cells. See \href{https://medlineplus.gov/lab-tests/g6pd-test/}{MedlinePlus}.}{The laboratory's age-, sex-, and method-specific interval must be used.}{Low activity supports G6PD deficiency, although testing during hemolysis or after transfusion can be misleading.}{A high activity is usually not a diagnosis and may reflect reticulocytosis or assay variation.}
+\parameterentry{114. Hepatitis C antibody}{Screens for antibodies showing previous exposure to hepatitis C virus. See \href{https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html}{CDC}.}{Nonreactive.}{A nonreactive result usually means no antibody was detected, but very recent exposure may require HCV RNA testing.}{A reactive result shows exposure but does not distinguish current infection from cleared past infection.}
+\parameterentry{115. Hepatitis C RNA}{Detects hepatitis C viral RNA and identifies current infection. See \href{https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html}{CDC}.}{Not detected.}{An undetectable result generally means no detectable circulating HCV RNA at collection, but timing and treatment history matter.}{A detectable result indicates current infection and requires clinical evaluation and treatment planning.}
+\parameterentry{116. Hepatitis B surface antibody (anti-HBs)}{Detects antibody to hepatitis B surface antigen and helps assess immunity. See \href{https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html}{CDC}.}{Reported as nonreactive or reactive, with a quantitative cutoff defined by the assay.}{A negative result may indicate susceptibility, loss of measurable antibody, or an incomplete interpretation without the rest of the HBV panel.}{A positive result usually supports immunity from vaccination or resolved infection, but the source of immunity requires HBsAg and anti-HBc.}
+\parameterentry{117. Hepatitis B core antibody (total anti-HBc)}{Detects antibodies to hepatitis B core antigen and indicates previous or current natural infection. See \href{https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html}{CDC}.}{Nonreactive.}{A nonreactive result usually means no evidence of prior natural infection, but very early infection and immunosuppression require clinical context.}{A reactive result may occur with acute, chronic, resolved, or occult infection and must be interpreted with HBsAg, anti-HBs, and sometimes IgM anti-HBc or HBV DNA.}
+\parameterentry{118. Syphilis RPR}{Screens for syphilis using a nontreponemal antibody reaction and can help follow treatment response. See \href{https://medlineplus.gov/lab-tests/syphilis-tests/}{MedlinePlus}.}{Nonreactive; reactive titers are interpreted with a treponemal test.}{A nonreactive result may occur in very early or late infection and does not exclude syphilis in a high-risk clinical setting.}{A reactive result may indicate syphilis but also false-positive reactions; confirmation with a treponemal test is required.}
+\parameterentry{119. Dengue test}{Detects dengue virus by molecular testing or antibodies in blood; the useful method depends on illness day. See \href{https://medlineplus.gov/lab-tests/dengue-fever-test/}{MedlinePlus}.}{Not detected or negative, according to the assay and timing.}{A negative result may occur when testing is too early or late, or when another illness is present.}{A positive result supports dengue in the correct clinical and epidemiological setting; platelet count and warning signs remain important.}
+\parameterentry{120. Malaria blood test}{Looks for malaria parasites or parasite antigens in blood by microscopy, rapid testing, or molecular methods.}{No parasites or malaria antigen detected.}{A negative initial result does not always exclude malaria when parasite density is low or testing is early.}{A positive result identifies malaria and requires species assessment, parasite-density assessment when applicable, and prompt treatment.}
+\parameterentry{121. Anti-double-stranded DNA antibody (anti-dsDNA)}{Detects antibodies associated with systemic lupus erythematosus and is interpreted with ANA and organ findings. See \href{https://medlineplus.gov/lab-tests/autoantibody-testing/}{MedlinePlus}.}{Negative; method-specific units and cutoffs apply.}{A negative result does not exclude lupus.}{A positive result supports lupus in the right clinical context and may be associated with kidney involvement, but it is not diagnostic alone.}
+\parameterentry{122. Antineutrophil cytoplasmic antibodies (ANCA)}{Detects antibodies that may support evaluation of selected small-vessel vasculitides. See \href{https://medlineplus.gov/lab-tests/autoantibody-testing/}{MedlinePlus}.}{Negative; antigen-specific results may be reported for MPO and PR3.}{A negative result does not exclude vasculitis.}{A positive result may support vasculitis but can occur in other autoimmune disease, infection, or medicine exposure.}
+\parameterentry{123. Tissue transglutaminase IgA (tTG-IgA)}{Screens for celiac disease and is interpreted with total IgA and the person's gluten intake. See \href{https://medlineplus.gov/lab-tests/autoantibody-testing/}{MedlinePlus}.}{Negative using the assay-specific cutoff.}{A negative result may be misleading with IgA deficiency or after avoiding gluten.}{A positive result supports celiac disease but usually requires medical confirmation and, in many adults, biopsy.}
+\parameterentry{124. Serum protein electrophoresis and immunofixation}{Separates serum proteins and identifies monoclonal immunoglobulins when present. See \href{https://medlineplus.gov/lab-tests/protein-electrophoresis-by-immunofixation-blood-test/}{MedlinePlus}.}{No monoclonal band; fractions are laboratory dependent.}{Low protein fractions may occur with loss, malnutrition, or reduced production.}{A monoclonal band may occur with MGUS, myeloma, lymphoma, or other conditions and requires clinical correlation.}
+\parameterentry{125. Serum free light chains}{Measures free kappa and lambda light chains and their ratio to assess plasma-cell disorders. See \href{https://medlineplus.gov/lab-tests/free-light-chains/}{MedlinePlus}.}{Kappa, lambda, and ratio intervals are method and kidney-function dependent.}{Low values are usually interpreted with the ratio and other protein studies rather than alone.}{High or imbalanced results may support a plasma-cell disorder, but kidney disease can also alter concentrations and the ratio.}
+\parameterentry{126. ABO and Rh blood typing}{Identifies major blood-group antigens for transfusion, donation, transplantation, and pregnancy care. See \href{https://www.medlineplus.gov/ency/article/003345.htm}{MedlinePlus}.}{A valid ABO group and Rh-positive or Rh-negative result.}{There is no low or high value; an invalid or discrepant result requires repeat testing.}{A blood-group result determines compatibility planning but does not replace antibody screening and crossmatching.}
+\parameterentry{127. Red blood cell antibody screen}{Detects antibodies that may react with transfused or fetal red blood cells. See \href{https://medlineplus.gov/lab-tests/red-blood-cell-antibody-screen/}{MedlinePlus}.}{Negative or no clinically significant antibody detected.}{A negative screen does not exclude every antibody or a future antibody response.}{A positive screen requires antibody identification and compatible blood selection; in pregnancy it may indicate fetal risk.}
+\parameterentry{128. Blood culture}{Attempts to grow bacteria or fungi from blood when bloodstream infection is suspected.}{No growth.}{No growth lowers the evidence for bloodstream infection but does not exclude infection after antibiotics or with difficult-to-grow organisms.}{Growth of a clinically significant organism supports bloodstream infection, while contamination is also possible.}
+\parameterentry{129. Therapeutic drug level monitoring}{Measures selected medicines in blood to guide safe and effective dosing. See \href{https://medlineplus.gov/lab-tests/therapeutic-drug-monitoring/}{MedlinePlus}.}{The therapeutic range is medicine-specific, patient-specific, and timing-specific.}{A low level may be ineffective or reflect incorrect timing, nonadherence, increased clearance, or an interaction.}{A high level may cause toxicity or reflect reduced clearance, an interaction, an excessive dose, or incorrect timing.}
+\parameterentry{130. Prostate-specific antigen (PSA)}{Measures a protein made by prostate tissue and is used in selected prostate evaluation and cancer follow-up.}{Age, prostate size, medicines, and laboratory method affect the reference range; no single cutoff applies to everyone.}{A low PSA is generally reassuring but does not completely exclude prostate cancer.}{A high PSA may occur with cancer, benign enlargement, prostatitis, urinary retention, ejaculation, or instrumentation.}
+\parameterentry{131. Blood ammonia}{Measures ammonia, a waste product normally cleared mainly by the liver.}{Often about 15--45 $\mu$g/dL, but specimen handling and laboratory method matter.}{A low value is usually not clinically important.}{A high value may occur with severe liver dysfunction, gastrointestinal bleeding, medicines, kidney failure, seizures, or inherited metabolic disease; a result alone does not diagnose encephalopathy.}
+\parameterentry{132. Haptoglobin}{Measures a liver-produced protein that binds free hemoglobin released during red-cell destruction. See \href{https://medlineplus.gov/lab-tests/haptoglobin-hp-test/}{MedlinePlus}.}{The laboratory's age-specific interval must be used.}{Low haptoglobin may support intravascular hemolysis, but it may also occur with liver disease or other conditions.}{High haptoglobin may occur with inflammation or infection and is not usually used alone to diagnose a disease.}
+\parameterentry{133. Direct antiglobulin test (DAT)}{Detects antibodies or complement attached to a person's red blood cells and helps investigate immune hemolysis. See \href{https://www.medlineplus.gov/ency/article/003344.htm}{MedlinePlus}.}{Negative or no red-cell coating detected.}{A negative DAT does not exclude every form of immune hemolysis.}{A positive DAT may occur with autoimmune hemolytic anemia, transfusion reaction, newborn hemolysis, medicines, infection, or other conditions.}
+\parameterentry{134. Apolipoprotein A1 (ApoA1)}{Measures the main protein component of HDL particles and may add information to selected lipid-risk evaluations. See \href{https://professional.heart.org/en/archive/lipids--lipoproteins--and-apolipoproteins-as-risk-markers-of-myocardial-infarcti}{American Heart Association}.}{The laboratory's sex- and method-specific interval must be used; there is no universal treatment target.}{A low ApoA1 may accompany low HDL-C and an adverse lipid pattern, but it is not interpreted alone.}{A high ApoA1 may occur with higher HDL-particle protein and is not a guarantee of low cardiovascular risk.}
+\parameterentry{135. HIV viral load}{Measures HIV genetic material in blood and is mainly used to monitor HIV treatment. See \href{https://medlineplus.gov/lab-tests/hiv-viral-load/}{MedlinePlus}.}{Undetectable or below the assay's lower limit of quantification.}{A low or undetectable result generally indicates effective viral suppression, but it does not mean HIV has been cured.}{A high or rising result may indicate untreated infection, poor adherence, resistance, an interaction, or treatment failure.}
+\parameterentry{136. CD4 lymphocyte count}{Counts CD4 T lymphocytes and helps assess immune-system health in people with HIV or selected immune disorders. See \href{https://medlineplus.gov/lab-tests/cd4-lymphocyte-count/}{MedlinePlus}.}{Adult ranges vary; many laboratories report approximately 500--1500 cells/$\mu$L, with age and method dependence.}{A low count indicates reduced immune reserve but can fluctuate with acute illness and medicines.}{A high count is usually not a disease diagnosis and must be interpreted with the total lymphocyte count and clinical context.}
+\parameterentry{137. Hepatitis B DNA}{Measures hepatitis B virus genetic material and helps assess viral replication. See \href{https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html}{CDC}.}{Not detected or below the assay's quantification limit.}{An undetectable result does not by itself prove that hepatitis B has cleared or that treatment can stop.}{A detectable or rising result may indicate active replication and requires interpretation with HBsAg, liver tests, fibrosis, and treatment history.}
+\parameterentry{138. Complete urinalysis}{Examines urine appearance, dipstick chemistry, and microscopic findings for blood, protein, glucose, ketones, cells, casts, crystals, and microorganisms. See \href{https://medlineplus.gov/urinalysis.html}{MedlinePlus}.}{Usually clear, with no blood, excess protein, glucose, ketones, bilirubin, nitrite, or significant cells; the laboratory's own reporting limits apply.}{Abnormal findings may include blood, protein, glucose, ketones, bilirubin, leukocyte esterase, nitrite, casts, crystals, or bacteria. Each finding has different causes and requires context.}{A pattern of abnormalities may support urinary infection, kidney disease, diabetes, stones, liver disease, or specimen contamination.}
+\parameterentry{139. Urine microscopy}{Examines urine sediment for red cells, white cells, epithelial cells, casts, crystals, bacteria, and yeast. See \href{https://www.medlineplus.gov/ency/article/003579.htm}{MedlinePlus}.}{No or very few cells, casts, crystals, or organisms, according to the laboratory's method and reference interval.}{Low counts are usually not clinically important. A very low result does not exclude disease if the sample is poor or the abnormality is intermittent.}{Red cells, white cells, casts, crystals, or organisms may support bleeding, infection, stones, kidney inflammation, or contamination.}
+\parameterentry{140. Urine culture}{Attempts to grow microorganisms from urine and may provide antibiotic susceptibility testing.}{No clinically significant growth.}{No growth lowers the likelihood of bacterial urinary infection but does not exclude infection after antibiotics or with poor collection.}{Significant growth may support urinary infection; mixed growth may indicate contamination, and the result must be interpreted with symptoms and collection quality.}
+\parameterentry{141. Urine albumin-to-creatinine ratio}{Estimates albumin loss in urine and is a key marker of kidney damage. See \href{https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis}{NIDDK}.}{Less than 30 mg/g is commonly considered normal; the laboratory and current guideline should be used.}{A low value is generally reassuring but does not exclude every kidney disorder.}{Persistent values above 30 mg/g indicate albuminuria and may support chronic kidney disease, especially when confirmed on repeat testing.}
+\parameterentry{142. Urine protein-to-creatinine ratio}{Estimates total urine protein loss from a spot sample.}{Often below about 150 mg/g in adults, but units and laboratory cutoffs vary.}{A low value is generally reassuring; it does not exclude kidney disease without albuminuria or other urine abnormalities.}{A high value may indicate proteinuria from glomerular disease, diabetes, hypertension, pregnancy-related disease, or a temporary illness.}
+\parameterentry{143. Urine pregnancy test}{Detects human chorionic gonadotropin in urine. See \href{https://medlineplus.gov/lab-tests/pregnancy-test/}{MedlinePlus}.}{Negative or below the test's detection limit.}{A negative result may be false when testing is too early or urine is dilute.}{A positive result usually indicates pregnancy, but rare hCG-producing conditions and some medicines can interfere.}
+\parameterentry{144. Urine osmolality}{Measures urine concentration and helps assess water balance and kidney concentrating ability.}{A broad adult interval is roughly 50--1200 mOsm/kg, depending strongly on fluid intake and clinical state.}{Low urine osmolality may occur with excess water intake or impaired concentrating ability.}{High urine osmolality may occur with dehydration, excess antidiuretic hormone, or a high solute load.}
+\parameterentry{145. Urine electrolytes}{Measures urinary sodium, potassium, chloride, and sometimes other electrolytes.}{There is no single normal value independent of diet, medicines, fluid status, kidney function, and collection timing.}{Low or high excretion may indicate altered intake, vomiting or diarrhea, diuretic effect, kidney salt loss, or hormonal disease; the matching blood result is essential.}{High or low excretion can help explain abnormal blood electrolytes but is not diagnostic by itself.}
+\parameterentry{146. Twenty-four-hour urine protein}{Measures total protein excreted over a full day.}{Often below about 150 mg per 24 hours, but collection completeness and laboratory method matter.}{A low result may be falsely reassuring if the collection is incomplete.}{High protein excretion may indicate persistent kidney disease, pregnancy-related proteinuria, or a temporary condition such as fever or strenuous exercise.}
+\parameterentry{147. Kidney-stone urine profile}{Measures urine volume, calcium, oxalate, citrate, uric acid, sodium, pH, and other stone-related factors.}{Targets depend on the stone type, laboratory, diet, kidney function, and prevention plan.}{Low urine volume or low citrate may increase stone risk; interpretation is analyte-specific.}{High calcium, oxalate, uric acid, sodium, or other abnormalities may increase recurrent stone risk.}
+\parameterentry{148. Urine cytology}{Examines shed urinary-tract cells for abnormal or malignant features.}{Negative for malignant cells.}{A negative result does not exclude cancer, particularly low-grade urothelial tumours.}{Atypical, suspicious, or malignant cells may require repeat cytology, cystoscopy, imaging, or biopsy.}
+\parameterentry{149. Urine drug screen}{Screens urine for selected medicines, illicit drugs, or metabolites. See \href{https://medlineplus.gov/lab-tests/drug-testing/}{MedlinePlus}.}{Negative for the substances included in the panel, using that assay's cutoff.}{A negative screen does not prove that no drug was taken; the substance may not be included or may be below the detection limit.}{A positive screen is presumptive and may reflect a prescribed medicine, cross-reactivity, or a drug exposure; important results should be confirmed.}
+\parameterentry{150. Urine chlamydia and gonorrhea NAAT}{Detects genetic material from Chlamydia trachomatis and Neisseria gonorrhoeae. See \href{https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm}{CDC}.}{Not detected.}{A negative result lowers the likelihood of infection at the sampled site but does not exclude a recent infection or infection at another site.}{A detected result supports infection and requires treatment, partner management, and prevention counselling.}
+\parameterentry{151. Urinary free cortisol}{Measures unbound cortisol excreted in a timed urine collection and helps evaluate suspected cortisol excess. See \href{https://www.niddk.nih.gov/health-information/endocrine-diseases/cushings-syndrome/diagnosis}{NIDDK}.}{Method- and collection-dependent; the laboratory's interval must be used.}{A low result may reflect incomplete collection and is not usually the primary question in suspected Cushing syndrome.}{A high result may support cortisol excess but can also occur with stress, illness, alcohol use, obesity, or medicines.}
+\parameterentry{152. Urinary metanephrines}{Measures breakdown products of adrenaline-like hormones when pheochromocytoma or paraganglioma is suspected.}{Within the age- and method-specific laboratory interval.}{Normal results make a catecholamine-producing tumour less likely but do not eliminate every possibility.}{High results may occur with a tumour, severe stress, acute illness, caffeine, nicotine, medicines, or collection problems.}
+\parameterentry{153. Urine porphobilinogen and porphyrins}{Assesses heme-production chemicals when acute porphyria or another porphyrin disorder is suspected.}{Within the analyte- and method-specific interval, with correct light-protected collection.}{A normal result during symptoms makes acute porphyria less likely, but timing and handling matter.}{High porphobilinogen or porphyrins may support porphyria or another disorder and require specialist interpretation.}
+\parameterentry{154. Oral glucose tolerance test (OGTT)}{Measures blood glucose before and after a glucose drink for selected diabetes and gestational-diabetes evaluations. See \href{https://medlineplus.gov/lab-tests/diabetes-tests/}{MedlinePlus}.}{Time-point-specific limits depend on pregnancy status, protocol, and guideline.}{A low value may occur with excessive insulin or other causes of hypoglycaemia.}{High fasting or post-drink values may support prediabetes or diabetes, but the applicable diagnostic criteria and sampling times must be used.}
+\parameterentry{155. Beta-hydroxybutyrate}{Measures the main circulating ketone body in suspected diabetic ketoacidosis or other serious ketosis. See \href{https://medlineplus.gov/lab-tests/ketones-in-blood/}{MedlinePlus}.}{Low or negative according to the method.}{A low result makes substantial ketone accumulation less likely, but timing and treatment matter.}{A high result indicates increased ketone production and must be interpreted with glucose, pH, bicarbonate, and anion gap.}
+\parameterentry{156. Fructosamine}{Estimates average blood glucose over roughly the previous two to three weeks.}{The laboratory's method-specific interval must be used.}{A low result may occur with low albumin or rapid protein loss and may not reflect low glucose.}{A high result generally indicates higher recent average glucose, but liver disease, thyroid disease, albumin changes, and protein turnover can affect it.}
+\parameterentry{157. Serum osmolality}{Measures the concentration of dissolved particles in blood and helps assess fluid balance and abnormal sodium. See \href{https://medlineplus.gov/lab-tests/osmolality-tests/}{MedlinePlus}.}{Often about 275--295 mOsm/kg in adults, but the laboratory interval applies.}{Low osmolality may occur with excess water or low sodium.}{High osmolality may occur with dehydration, high sodium, high glucose, kidney dysfunction, or unmeasured osmoles.}
+\parameterentry{158. Free triiodothyronine (free T3)}{Measures unbound T3 and may help evaluate selected cases of suspected hyperthyroidism.}{Method- and age-dependent; use the laboratory's interval.}{Low free T3 may occur with severe illness, starvation, or hypothyroidism and is not diagnostic alone.}{High free T3 may support T3-predominant hyperthyroidism, but assay interference and medicines must be considered.}
+\parameterentry{159. Aldosterone and renin}{Measures two hormones involved in blood-pressure and potassium regulation, often reported as an aldosterone-renin ratio. See \href{https://medlineplus.gov/lab-tests/aldosterone-test/}{MedlinePlus}.}{Posture, time, salt intake, potassium, medicines, and laboratory method determine the interval.}{Low aldosterone or renin may occur in selected adrenal, kidney, or medicine-related states.}{A high aldosterone-renin ratio may suggest primary aldosteronism, but confirmatory testing is required.}
+\parameterentry{160. Protein C and Protein S}{Measures natural anticoagulants when selected unexplained or recurrent blood clots raise concern for thrombophilia. See \href{https://medlineplus.gov/lab-tests/protein-c-and-protein-s-tests/}{MedlinePlus}.}{Activity and antigen ranges are assay-specific.}{Low activity or amount may be inherited or acquired through liver disease, vitamin K deficiency, pregnancy, acute illness, or anticoagulants.}{High values are generally not used to diagnose thrombophilia; interpretation focuses on deficiency and clinical history.}
+\parameterentry{161. Anticardiolipin antibodies}{Measures one group of antiphospholipid antibodies associated with selected clotting and pregnancy complications.}{Negative or below the method-specific cutoff.}{A negative result does not exclude antiphospholipid syndrome.}{A positive result requires clinical correlation and persistent positivity on repeat testing, usually at least 12 weeks later.}
+\parameterentry{162. Anti-beta-2 glycoprotein I antibodies}{Measures another major antiphospholipid antibody group.}{Negative or below the method-specific cutoff.}{A negative result does not exclude antiphospholipid syndrome.}{A positive result is important mainly when persistent and accompanied by a qualifying clotting or pregnancy-related clinical event.}
+\parameterentry{163. Copper and ceruloplasmin}{Assesses copper transport and storage in selected liver, neurological, nutritional, and toxicology evaluations.}{Age-, pregnancy-, inflammation-, and method-dependent intervals apply.}{Low results may occur in Wilson disease, deficiency, malnutrition, or protein loss.}{High results may occur with inflammation, pregnancy, oestrogen exposure, cholestasis, or copper excess; neither test alone diagnoses Wilson disease.}
+\parameterentry{164. Blood lead level}{Measures recent or ongoing lead exposure.}{No beneficial exposure level; interpretation uses age, exposure, symptoms, and public-health guidance.}{A low or undetectable result reduces evidence of recent blood exposure but does not exclude past exposure.}{A high result indicates lead exposure and requires source control, repeat testing, and clinical assessment.}
+\parameterentry{165. Acetaminophen level}{Measures paracetamol or acetaminophen in blood after possible overdose. See \href{https://medlineplus.gov/lab-tests/acetaminophen-level/}{MedlinePlus}.}{The level must be interpreted against time since ingestion and the appropriate treatment nomogram when applicable.}{A low level may occur after a small dose, late sampling, or treatment and does not always exclude liver injury.}{A clinically significant level may predict liver injury and requires urgent interpretation with timing and liver tests.}
+\parameterentry{166. Salicylate level}{Measures aspirin-related medicines in suspected toxicity.}{Below the laboratory detection or toxicity threshold, interpreted with timing and symptoms.}{A low level reduces evidence of measured exposure but does not exclude delayed absorption or another toxin.}{A high or rising level may cause acid-base disturbance, neurological symptoms, and serious toxicity.}
+\parameterentry{167. Epstein-Barr virus antibody panel}{Uses EBV antibodies to help distinguish recent infection from past exposure in suspected infectious mononucleosis. See \href{https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/}{MedlinePlus}.}{The antibody pattern is negative or consistent with no evidence of infection.}{A negative early panel may occur before antibodies develop or when another illness is responsible.}{Different antibody patterns may indicate recent or past infection; antibodies alone do not prove current symptoms are caused by EBV.}
+\parameterentry{168. Cytomegalovirus antibody panel}{Usually measures CMV IgM and IgG in selected pregnancy, transplant, immune-deficiency, or congenital-infection evaluations. See \href{https://medlineplus.gov/lab-tests/cytomegalovirus-cmv-tests/}{MedlinePlus}.}{Negative or an interpretable antibody pattern according to the assay.}{Negative antibodies may occur early in infection.}{IgG usually indicates previous exposure; IgM can occur with recent or reactivated infection and does not alone prove primary active disease.}
+\parameterentry{169. Urine protein dipstick}{Screens for excess protein in urine as part of routine urinalysis. See \href{https://medlineplus.gov/urinalysis.html}{MedlinePlus}.}{Negative or trace according to the laboratory.}{A low or negative result does not exclude low-level albuminuria.}{A positive result may occur with kidney disease, fever, exercise, infection, concentrated urine, or contamination and should be confirmed when persistent.}
+\parameterentry{170. Urine glucose}{Checks whether glucose is being excreted into urine.}{Negative.}{Absent urine glucose is usually not clinically important and does not rule out diabetes.}{Urine glucose may occur with high blood glucose or impaired kidney tubular reabsorption and should be followed by blood-glucose testing.}
+\parameterentry{171. Urine ketones}{Detects ketone bodies in urine.}{Negative.}{A negative result does not always exclude clinically important blood ketones.}{Positive ketones may occur with diabetes, fasting, vomiting, pregnancy, low-carbohydrate intake, or alcohol use; blood beta-hydroxybutyrate is preferred for suspected ketoacidosis.}
+\parameterentry{172. Urine blood or hemoglobin}{Detects heme from red cells, free hemoglobin, or myoglobin.}{Negative.}{A negative result does not exclude intermittent urinary bleeding.}{A positive result may occur with urinary bleeding, haemolysis, muscle injury, exercise, menstruation, or contamination and should be interpreted with microscopy.}
+\parameterentry{173. Urine bilirubin and urobilinogen}{Provides dipstick clues about bilirubin handling, bile flow, and red-cell breakdown.}{Urine bilirubin negative; small amounts of urobilinogen may be reported as expected.}{Low or absent urobilinogen is usually not interpreted alone.}{Urine bilirubin or abnormal urobilinogen may support liver disease, bile-duct obstruction, or altered red-cell breakdown and requires blood-test correlation.}
+\parameterentry{174. Urine pH}{Measures how acidic or alkaline urine is.}{Approximately 4.5--8, depending on diet, timing, and method.}{Persistently low pH may increase risk of some uric-acid stones.}{Persistently high pH may occur with some urinary infections, diet, medicines, or renal tubular disorders and may alter stone risk.}
+\parameterentry{175. Urine specific gravity}{Estimates urine concentration.}{Approximately 1.005--1.030 in many adults, but fluid intake and method affect the result.}{Low specific gravity may occur with excess water intake or impaired kidney concentration.}{High specific gravity may occur with dehydration, glucose, protein, or other dissolved substances.}
+\parameterentry{176. Urine leukocyte esterase}{Detects an enzyme associated with many white blood cells.}{Negative.}{A negative result does not exclude urinary infection or kidney inflammation.}{A positive result may support urinary inflammation or infection but may also reflect contamination; microscopy and culture provide more information.}
+\parameterentry{177. Urine nitrite}{Detects nitrite produced by some nitrate-reducing bacteria.}{Negative.}{A negative result does not exclude infection because some organisms do not produce nitrite or urine may not have remained in the bladder long enough.}{A positive result supports bacteriuria in the right setting and should be interpreted with symptoms, microscopy, and culture.}
+\parameterentry{178. Urine creatinine}{Measures creatinine in a spot or timed urine sample for ratios and collection assessment.}{Highly variable; the laboratory method, muscle mass, concentration, and collection timing apply.}{A low result may indicate dilute urine or an incomplete timed collection.}{A high result often reflects concentrated urine; the result alone is not a measure of kidney filtration.}
+\parameterentry{179. Urine calcium}{Measures calcium excreted in urine, mainly for recurrent stones and selected mineral or parathyroid disorders.}{Collection- and laboratory-dependent; diet, sodium, medicines, and kidney function affect the result.}{Low urinary calcium may occur with low intake, malabsorption, or selected vitamin-D and parathyroid disorders.}{High urinary calcium can increase calcium-stone risk and may require evaluation of serum calcium, PTH, vitamin D, and diet.}
+\parameterentry{180. Urine uric acid}{Measures urate excretion in selected kidney-stone and urate-handling evaluations.}{No single value applies independently of urine volume, diet, kidney function, and collection duration.}{Low excretion may accompany reduced kidney clearance or selected metabolic patterns.}{High uric-acid excretion may increase uric-acid or mixed kidney-stone risk and should be interpreted with urine pH and stone analysis.}
+\parameterentry{181. Urine albumin}{Screens for albumin leakage from the kidney filters; quantitative assessment is usually reported as UACR. See \href{https://medlineplus.gov/lab-tests/microalbumin-creatinine-ratio/}{MedlinePlus}.}{Negative or within the laboratory's low range.}{A low result is generally reassuring but does not exclude kidney disease without albumin loss.}{Persistent albumin in urine may indicate kidney damage and should be confirmed with UACR or repeat testing.}
+\parameterentry{182. Urine red blood cell count}{Counts red cells seen by urine microscopy. See \href{https://medlineplus.gov/lab-tests/blood-in-urine/}{MedlinePlus}.}{Usually zero to a few cells per high-power field, depending on the laboratory.}{A low count is usually not clinically important.}{An increased count may occur with urinary infection, stones, kidney disease, trauma, exercise, menstruation, or contamination.}
+\parameterentry{183. Urine white blood cell count}{Counts white cells in urine sediment.}{Usually none or a small number per high-power field.}{A low count does not exclude infection or kidney inflammation.}{An increased count may support infection or inflammation but may also reflect contamination.}
+\parameterentry{184. Urine casts}{Identifies tube-shaped particles formed inside kidney tubules. See \href{https://medlineplus.gov/ency/article/003586.htm}{MedlinePlus}.}{None or occasional hyaline casts, depending on the laboratory.}{The absence of casts does not exclude kidney disease.}{Red-cell, white-cell, granular, epithelial, fatty, or waxy casts may indicate different forms of kidney injury.}
+\parameterentry{185. Urine crystals}{Identifies crystals in urine sediment and helps assess stones, medicines, and metabolic conditions. See \href{https://medlineplus.gov/lab-tests/crystals-in-urine/}{MedlinePlus}.}{None or a small amount of some crystals may be reported as expected.}{No crystals is generally reassuring but does not exclude a stone.}{The type and amount of crystals may indicate stone risk, concentrated urine, medicine effects, or a metabolic disorder.}
+\parameterentry{186. Urine bacteria microscopy}{Records bacteria seen in urine sediment. See \href{https://medlineplus.gov/urinalysis.html}{MedlinePlus}.}{None or rare bacteria in a properly collected sample.}{No bacteria does not exclude infection.}{Bacteria may support infection but can also reflect contamination or asymptomatic bacteriuria; culture is often needed.}
+\parameterentry{187. Urine chloride}{Measures chloride excretion in a spot or timed urine sample.}{No universal value; interpretation depends on salt intake, medicines, fluid status, kidney function, and collection timing.}{Low excretion may occur with chloride depletion, vomiting, or volume contraction.}{High excretion may occur with diuretic use, renal salt loss, or selected acid--base disorders.}
+\parameterentry{188. Urine phosphate}{Measures phosphate excretion, usually over 24 hours. See \href{https://medlineplus.gov/lab-tests/phosphate-in-urine/}{MedlinePlus}.}{Collection- and method-specific interval.}{Low excretion may occur with low intake or altered mineral regulation.}{High excretion may indicate renal phosphate wasting, parathyroid effects, medicines, or high intake.}
+\parameterentry{189. Urine magnesium}{Measures magnesium excretion and helps assess renal magnesium loss.}{Collection- and laboratory-specific interval.}{Low excretion may reflect low intake or kidney conservation.}{High excretion may occur with diuretics, tubular disease, or medication effects and should be interpreted with serum magnesium.}
+\parameterentry{190. Urine amylase}{Measures amylase excreted into urine in selected pancreatic or salivary-gland evaluations. See \href{https://medlineplus.gov/lab-tests/amylase-test/}{MedlinePlus}.}{Method- and collection-specific interval.}{A low result is usually not diagnostic.}{A high result may occur with pancreatitis, salivary-gland disease, abdominal disease, or reduced kidney clearance.}
+
 \section{Reliable Sources Used}
 
 The clinical explanations in this draft are based on government, regulatory,
@@ -4914,6 +6003,21 @@ or treatment decisions.
   \item \textbf{MedlinePlus, Rheumatoid Factor Test and Rheumatoid Arthritis:} Explains the limits of RF and the role of RF, anti-CCP, inflammation tests, and imaging in rheumatoid arthritis evaluation. \url{https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/}
   \item \textbf{CDC, Getting Tested for HIV:} Describes laboratory antigen/antibody tests, nucleic-acid tests, window periods, and follow-up after a reactive or recent-exposure result. \url{https://www.cdc.gov/hiv/testing/index.html}
   \item \textbf{CDC, Hepatitis B Diagnosis and Testing:} Describes the three-test hepatitis B serologic panel and the interpretation of HBsAg, anti-HBc, and anti-HBs. \url{https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html}
+  \item \textbf{MedlinePlus, Blood Glucose Test and GFR Test:} Describes random glucose interpretation and cystatin-C-based kidney filtration estimates. \url{https://medlineplus.gov/lab-tests/blood-glucose-test/} \url{https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/}
+  \item \textbf{MedlinePlus, Arterial Blood Gas and Lactate Tests:} Describes oxygen, carbon dioxide, acid--base balance, lactate, and the limits of interpreting these results alone. \url{https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/} \url{https://medlineplus.gov/lab-tests/lactate-test/}
+  \item \textbf{MedlinePlus, Thyroid Antibodies, Pregnancy, Estrogen, Progesterone, and Hemoglobin Electrophoresis:} Provides patient-level explanations of these blood tests and their context-dependent interpretation. \url{https://medlineplus.gov/lab-tests/thyroid-antibodies/} \url{https://medlineplus.gov/lab-tests/pregnancy-test/} \url{https://medlineplus.gov/lab-tests/estrogen-levels-test/} \url{https://medlineplus.gov/lab-tests/progesterone-test/} \url{https://medlineplus.gov/lab-tests/hemoglobin-electrophoresis/}
+  \item \textbf{MedlinePlus, G6PD, Haptoglobin, and Coombs Tests:} Describes red-cell enzyme deficiency, hemolysis markers, and direct or indirect antiglobulin testing. \url{https://medlineplus.gov/lab-tests/g6pd-test/} \url{https://medlineplus.gov/lab-tests/haptoglobin-hp-test/} \url{https://www.medlineplus.gov/ency/article/003344.htm}
+  \item \textbf{CDC and MedlinePlus, Hepatitis C, Syphilis, Dengue, and Malaria Testing:} Describes screening algorithms, window periods, timing, confirmatory testing, and blood-based diagnosis. \url{https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html} \url{https://medlineplus.gov/lab-tests/syphilis-tests/} \url{https://medlineplus.gov/lab-tests/dengue-fever-test/} \url{https://medlineplus.gov/lab-tests/malaria-tests/}
+  \item \textbf{MedlinePlus, Autoantibody, Protein Electrophoresis, Free Light-Chain, Blood-Bank, and Therapeutic-Drug Tests:} Describes selected autoimmune, monoclonal-protein, transfusion, and medicine-level investigations. \url{https://medlineplus.gov/lab-tests/autoantibody-testing/} \url{https://medlineplus.gov/lab-tests/protein-electrophoresis-by-immunofixation-blood-test/} \url{https://medlineplus.gov/lab-tests/free-light-chains/} \url{https://medlineplus.gov/lab-tests/red-blood-cell-antibody-screen/} \url{https://medlineplus.gov/lab-tests/therapeutic-drug-monitoring/}
+  \item \textbf{MedlinePlus, Urinalysis and Drug Testing:} Describes urine appearance, dipstick chemistry, microscopy, cells, casts, crystals, bacteria, and the limits of urine drug screens. \url{https://medlineplus.gov/urinalysis.html} \url{https://www.medlineplus.gov/ency/article/003579.htm} \url{https://medlineplus.gov/lab-tests/drug-testing/}
+  \item \textbf{MedlinePlus, Diabetes Tests, Osmolality Tests, and Urinalysis:} Supports the interpretation of urine glucose and ketones, serum and urine concentration, and routine urine dipstick findings such as protein, blood, bilirubin, pH, and specific gravity. \url{https://medlineplus.gov/lab-tests/diabetes-tests/} \url{https://medlineplus.gov/lab-tests/osmolality-tests/} \url{https://medlineplus.gov/urinalysis.html}
+  \item \textbf{MedlinePlus, Urine Sediment, Phosphate, Crystals, and Amylase:} Describes urinary red and white cells, casts, bacteria, crystals, phosphate excretion, and urine amylase. \url{https://www.medlineplus.gov/ency/article/003579.htm} \url{https://medlineplus.gov/ency/article/003586.htm} \url{https://medlineplus.gov/lab-tests/crystals-in-urine/} \url{https://medlineplus.gov/lab-tests/phosphate-in-urine/} \url{https://medlineplus.gov/lab-tests/amylase-test/}
+  \item \textbf{NIDDK, Urine Albumin and Kidney Testing:} Describes UACR, albuminuria, eGFR, repeat confirmation, and the role of urine albumin in chronic kidney disease. \url{https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis}
+  \item \textbf{CDC, Chlamydia and Gonorrhea Testing:} Describes NAATs, first-catch urine, specimen-site limits, treatment follow-up, and susceptibility testing when gonorrhea treatment failure is suspected. \url{https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm} \url{https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm}
+  \item \textbf{NIDDK, Cushing Syndrome Diagnosis:} Describes 24-hour urinary free cortisol among the tests used to evaluate cortisol excess. \url{https://www.niddk.nih.gov/health-information/endocrine-diseases/cushings-syndrome/diagnosis}
+  \item \textbf{MedlinePlus, Diabetes, Ketone, Osmolality, and Endocrine Tests:} Describes oral glucose tolerance testing, blood ketones, serum osmolality, aldosterone, and renin. \url{https://medlineplus.gov/lab-tests/diabetes-tests/} \url{https://medlineplus.gov/lab-tests/ketones-in-blood/} \url{https://medlineplus.gov/lab-tests/osmolality-tests/} \url{https://medlineplus.gov/lab-tests/aldosterone-test/} \url{https://medlineplus.gov/lab-tests/renin-test/}
+  \item \textbf{MedlinePlus, Protein C and Protein S, Antiphospholipid, Copper, Lead, and Toxicology Tests:} Describes selected thrombophilia, autoimmune clotting, copper, lead, acetaminophen, and drug-exposure investigations. \url{https://medlineplus.gov/lab-tests/protein-c-and-protein-s-tests/} \url{https://medlineplus.gov/lab-tests/acetaminophen-level/} \url{https://medlineplus.gov/lab-tests/copper-test/} \url{https://medlineplus.gov/lab-tests/lead-poisoning-tests/}
+  \item \textbf{MedlinePlus, Epstein--Barr Virus and Cytomegalovirus Tests:} Describes antibody testing, recent versus past infection, and the limits of interpreting IgM or IgG alone. \url{https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/} \url{https://medlineplus.gov/lab-tests/cytomegalovirus-cmv-tests/}
 \end{itemize}
 
 These sources support general education, not individualized diagnosis. A result
