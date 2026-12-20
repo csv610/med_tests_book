@@ -18,7 +18,7 @@ Anemia means your blood is not carrying enough oxygen. It is the most common blo
 Your CBC shows a low hemoglobin or hematocrit. The first question: \emph{is this real?}
 
 \begin{itemize}
-    \item If you were dehydrated when the blood was drawn, your hemoglobin may look falsely low. If you were overhydrated, it may look falsely normal.
+    \item If you were severely \textbf{overhydrated} (excess fluid), your hemoglobin may look falsely \emph{low} (hemodilution). If you were \textbf{dehydrated}, your hemoglobin may look falsely \emph{high} (hemoconcentration) --- potentially masking true anemia!
     \item Repeat the CBC to confirm.
 \end{itemize}
 
@@ -100,7 +100,7 @@ Troponin is the gold standard blood test for detecting heart muscle damage. It i
 
 \begin{itemize}
     \item \textbf{Troponin negative, ECG normal:} ACS is unlikely but not completely ruled out. Continue observation and repeat troponin.
-    \item \textbf{Troponin positive:} Heart muscle damage is occurring. The cardiologist is called. You are going to the catheterization lab.
+    \item \textbf{Troponin positive:} Heart muscle injury is occurring. Your care team will assess your symptoms, ECG changes, and repeat troponin trend to distinguish a heart attack (ACS) from other causes of troponin elevation (such as heart failure, pulmonary embolism, sepsis, or severe kidney disease) and decide whether urgent cardiology evaluation or catheterization is needed.
 \end{itemize}
 
 \subsection{Step 3: Risk Stratification}
@@ -144,7 +144,7 @@ If you have chest pain, \textbf{do not drive yourself to the hospital.} Call 911
 
 Diabetes screening is one of the most important preventive health measures. Here is how the diagnosis works.
 
-\subsection{Understanding Your Results}
+\subsection{Diagnostic Thresholds}
 
 \begin{longtable}{@{}lll@{}}
 \toprule
@@ -157,7 +157,7 @@ Random glucose & $\geq$200 mg/dL with symptoms & --- \\
 \bottomrule
 \end{longtable}
 
-\subsection{Understanding Your Results}
+\subsection{Step-by-Step Interpretation}
 
 \begin{enumerate}
     \item \textbf{Fasting glucose 70--99:} Normal. Rescreen in 3 years if you have risk factors (family history, obesity, sedentary lifestyle, certain ethnicities).
@@ -168,7 +168,7 @@ Random glucose & $\geq$200 mg/dL with symptoms & --- \\
     \item \textbf{Random glucose $\geq$200 with symptoms:} Diabetes. No repeat test needed.
 \end{enumerate}
 
-\subsection{Understanding Your Results}
+\subsection{What Happens Next}
 
 If you are diagnosed with prediabetes, \textbf{this is a wake-up call, not a death sentence.} The Diabetes Prevention Program study showed that lifestyle intervention (7\% weight loss + 150 minutes of exercise per week) reduced the progression to diabetes by 58\% --- more effective than metformin.
 
@@ -209,7 +209,7 @@ Low & Normal & Subclinical hyperthyroidism & Monitor, check for atrial fibrillat
     \item \textbf{Thyroid antibodies (TPO, TgAb):} If TSH is elevated, these antibodies suggest Hashimoto's thyroiditis (autoimmune hypothyroidism) --- the most common cause of hypothyroidism in iodine-sufficient regions.
     \item \textbf{TRAb (TSH receptor antibodies):} If TSH is low and T4 is high, these antibodies suggest Graves' disease (autoimmune hyperthyroidism).
     \item \textbf{Thyroid ultrasound:} If a nodule is felt on examination or if hyperthyroidism is confirmed.
-    \item \textbf{Radioactive iodine uptake:} Distinguishes between different causes of hyperthyroidism.
+    \item \textbf{Radioactive iodine uptake scan:} Distinguishes between different causes of hyperthyroidism (not performed during pregnancy or breastfeeding).
 \end{itemize}
 
 \subsection{Understanding Your Results}
@@ -261,7 +261,7 @@ Isolated bilirubin elevation & Gilbert syndrome (benign) or hemolysis \\
 
 \subsection{Understanding Your Results}
 
-Mildly elevated liver enzymes (1--3$\times$ normal) are extremely common and are often caused by fatty liver disease (non-alcoholic fatty liver disease, or NAFLD), obesity, alcohol, and medications. Your doctor should investigate, but do not panic. The most important thing you can do for your liver is maintain a healthy weight, limit alcohol, and avoid unnecessary medications and supplements.
+Mildly elevated liver enzymes (1--3$\times$ normal) are extremely common and are often caused by metabolic dysfunction-associated steatotic liver disease (MASLD, formerly called non-alcoholic fatty liver disease or NAFLD), obesity, alcohol, and medications. Your doctor should investigate, but do not panic. The most important thing you can do for your liver is maintain a healthy weight, limit alcohol, and avoid unnecessary medications and supplements.
 
 \clearpage
 \section{Thyroid Nodules --- You Have a Lump in Your Thyroid}
@@ -285,11 +285,11 @@ Higher TI-RADS scores require fine needle aspiration (FNA) biopsy.
 
 \subsection{Step 3: FNA Biopsy}
 
-If the nodule is large enough and suspicious enough, a thin needle is inserted into the nodule under ultrasound guidance to collect cells for examination. Results are reported using the Bethesda system:
+If the nodule is large enough and suspicious enough, a thin needle is inserted into the nodule under ultrasound guidance to collect cells for examination. Results are reported using the 6-category \textbf{Bethesda System} (simplified into three main groups here):
 \begin{itemize}
-    \item \textbf{Benign:} No cancer. Follow with ultrasound.
-    \item \textbf{Malignant:} Cancer confirmed. Surgery.
-    \item \textbf{Indeterminate:} Cannot determine. May need molecular testing or diagnostic surgery.
+    \item \textbf{Benign (Bethesda II):} No cancer seen. Usually followed with periodic ultrasound.
+    \item \textbf{Indeterminate (Bethesda III--V):} Cannot confirm or rule out cancer from cells alone. May need repeat FNA, molecular testing, or diagnostic surgery.
+    \item \textbf{Malignant (Bethesda VI):} Cancer confirmed. Surgical consultation is recommended.
 \end{itemize}
 
 \subsection{Understanding Your Results}
@@ -358,14 +358,15 @@ The key to diagnosing the cause is checking insulin, C-peptide, and proinsulin d
 
 \begin{longtable}{@{}p{2.0cm}p{2.5cm}p{9.0cm}@{}}
 \toprule
-\textbf{Insulin} & \textbf{C-Peptide} & \textbf{Diagnosis} \\
+\textbf{Insulin} & \textbf{C-Peptide} & \textbf{Likely Cause (confirm with sulfonylurea screen \& beta-hydroxybutyrate)} \\
 \midrule
-High & High & Insulinoma (insulin-producing tumor) or sulfonylurea use \\
-High & Low & Exogenous insulin injection (someone is injecting insulin) \\
-High & High & Sulfonylurea ingestion (check drug levels) \\
-Low & Low & Non-islet cell tumor, adrenal insufficiency, severe illness \\
+High & High & Endogenous insulin excess: insulinoma (insulin-producing tumor) or sulfonylurea/meglitinide medication use \\
+High & Low & Exogenous insulin injection (insulin injected from outside the body suppresses natural C-peptide) \\
+Low & Low & Non-islet cell tumor, adrenal insufficiency, severe liver/kidney illness, alcohol, or prolonged fasting \\
 \bottomrule
 \end{longtable}
+
+Note: In people \emph{without} diabetes, endocrinologists typically pursue this formal workup when glucose falls below 55 mg/dL (3.0 mmol/L) with Whipple's triad. For people \emph{with} diabetes, below 70 mg/dL (3.9 mmol/L) is the clinical alert threshold.
 
 \subsection{Understanding Your Results}
 

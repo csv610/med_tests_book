@@ -150,12 +150,12 @@ Free T4 & 84439 & Endocrinology \\
 Free T3 & 84481 & Endocrinology \\
 Cortisol & 82533 & Chemistry \\
 \textbf{Tumor Markers} & & \\
-PSA (total) & 86300 & Tumor marker \\
-PSA (free) & 86316 & Tumor marker \\
+PSA (total, diagnostic) & 84153 & Tumor marker \\
+PSA (free) & 84154 & Tumor marker \\
 \textbf{Immunology} & & \\
 CRP (high-sensitivity) & 86141 & Immunology \\
 ANA & 86038 & Immunology \\
-Anti-dsDNA & 86200 & Immunology \\
+Anti-dsDNA & 86225 & Immunology \\
 RF (rheumatoid factor) & 86431 & Immunology \\
 Anti-CCP & 86200 & Immunology \\
 \textbf{Infectious Disease} & & \\
@@ -167,8 +167,9 @@ Blood culture & 87040 & Microbiology \\
 Urine culture & 87088 & Microbiology \\
 Gram stain & 87205 & Microbiology \\
 \textbf{Urinalysis} & & \\
-Urinalysis (dipstick) & 81001 & Urinalysis \\
-Urinalysis (microscopic) & 81015 & Urinalysis \\
+Urinalysis (automated, with microscopy) & 81001 & Urinalysis \\
+Urinalysis (automated, without microscopy) & 81003 & Urinalysis \\
+Urinalysis (microscopic only) & 81015 & Urinalysis \\
 Pregnancy test (urine) & 81025 & Urinalysis \\
 HCG (serum, quantitative) & 84702 & Endocrinology \\
 \bottomrule
@@ -216,15 +217,15 @@ Most lab tests are ordered as panels (groups of related tests) rather than indiv
 \toprule
 \textbf{Panel Name} & \textbf{CPT Code} & \textbf{Tests Included} \\
 \midrule
-Basic Metabolic Panel (BMP) & 80048 & Glucose, BUN, creatinine, sodium, potassium, chloride, CO$_2$ \\
-Comprehensive Metabolic Panel (CMP) & 80053 & BMP + calcium, total protein, albumin, bilirubin, AST, ALT, ALP \\
-Hepatic Function Panel & 80076 & Bilirubin, albumin, AST, ALT, ALP, GGT \\
+Basic Metabolic Panel (BMP) & 80048 & Glucose, BUN, creatinine, sodium, potassium, chloride, CO$_2$, calcium (8 tests) \\
+Comprehensive Metabolic Panel (CMP) & 80053 & BMP + total protein, albumin, total bilirubin, AST, ALT, ALP (14 tests) \\
+Hepatic Function Panel & 80076 & Total protein, albumin, total bilirubin, direct bilirubin, AST, ALT, ALP (7 tests) \\
 Lipid Panel & 80061 & Total cholesterol, LDL, HDL, triglycerides \\
 Thyroid Panel & 84443 + 84439 & TSH + Free T4 (sometimes Free T3) \\
 CBC with Differential & 85025 & WBC count, RBC, hemoglobin, hematocrit, platelets, indices, differential \\
 Coagulation Panel & 85610 + 85730 & PT/INR + aPTT (often ordered together) \\
 Iron Studies & 83540 + 83550 + 82728 & Iron, TIBC, ferritin (\% saturation is calculated) \\
-Urinalysis (complete) & 81001 + 81015 & Dipstick + microscopic examination \\
+Urinalysis (complete, automated with microscopy) & 81001 & Dipstick + microscopic examination (use 81003 + 81015 if billed separately) \\
 \bottomrule
 \end{longtable}
 
@@ -233,7 +234,7 @@ Urinalysis (complete) & 81001 + 81015 & Dipstick + microscopic examination \\
 
 You do not need a medical degree to have a productive conversation about lab tests. Here is a framework.
 
-\subsection{What Preparation Is Needed}
+\subsection{Before Your Appointment}
 
 \begin{enumerate}
     \item \textbf{Write down what symptoms you have and when they started.} This helps your doctor decide which tests to order.
