@@ -1,76 +1,123 @@
 \chapter{Antibiotic Sensitivity (Antimicrobial Susceptibility Testing)}
 
 \section*{What Is This Test?}
-Antimicrobial susceptibility testing (AST), often called antibiotic sensitivity testing, checks whether a cultured microorganism is inhibited by selected medicines. It is most often performed on bacteria and may also be performed on some yeasts or other fungi. The result helps clinicians choose treatment for a suspected or confirmed infection, but it does not show by itself whether the organism is causing disease or whether treatment will succeed.
+Antimicrobial susceptibility testing (AST), commonly called \textbf{antibiotic sensitivity testing}, checks whether a specific germ grown in the laboratory is stopped or killed by selected medicines. It is most often performed on \textbf{bacteria}, and can also be performed on certain yeasts or other fungi.
+
+The result helps clinicians pick the most targeted, effective medicine for an infection while avoiding unnecessary broad-spectrum antibiotics. However, AST by itself \textbf{does not prove} that the germ found is actually causing your illness, and a ``susceptible'' result \textbf{does not guarantee} that a medicine will cure the infection without considering your overall health and the site of infection.
 
 \section*{Alternative Names}
 \begin{itemize}
   \item Antimicrobial susceptibility testing (AST)
   \item Antibiotic susceptibility testing
-  \item Culture and susceptibility testing (C\&S), when ordered with a culture
+  \item Culture and sensitivity / culture and susceptibility (C\&S), when ordered together with a culture
 \end{itemize}
-A local antibiogram is different: it summarizes susceptibility patterns among organisms tested in a hospital, region, or other population. It is not an individual patient's test result.
+Note: A \textbf{local antibiogram} is different from your personal test result. An antibiogram is a yearly summary showing which antibiotics work best against common germs across an entire hospital or region; clinicians use it to choose initial treatments before individual lab results are ready.
 
-\section*{Principle}
-The laboratory tests a standardized amount of a cultured isolate against selected antimicrobial drugs using a validated method. Disk diffusion measures the zone where growth is inhibited around a drug-containing disk. Dilution methods measure the minimum inhibitory concentration (MIC), the lowest tested drug concentration that prevents visible growth under the test conditions. Some automated systems estimate an MIC or report an interpreted category. The laboratory uses current breakpoints for the organism, drug, method, and sometimes infection site and dosing exposure to interpret results \cite{clsi2026m100,eucast2026breakpoints}.
+\section*{How the Lab Measures It (Principle)}
+First, the lab isolates a pure sample (an \textbf{isolate}) of the germ from a specimen such as urine, blood, or a wound swab. Next, a standardized amount of that germ is exposed to carefully measured concentrations of selected antimicrobial drugs using validated methods \cite{clsi2026m100,eucast2026breakpoints}:
+\begin{itemize}
+  \item \textbf{Disk diffusion (Kirby--Bauer method):} Paper disks soaked with specific drugs are placed on a petri dish coated with bacteria. If a drug works, a clear ring---called a \textbf{zone of inhibition}---appears around the disk where bacteria cannot grow. The diameter is measured in \textbf{millimeters (mm)}.
+  \item \textbf{Broth or agar dilution:} The germ is exposed to step-by-step dilutions of a drug to find the \textbf{minimum inhibitory concentration (MIC)}---the lowest drug concentration that stops visible growth.
+  \item \textbf{Gradient diffusion strips (such as E-test):} Plastic strips containing a gradual range of drug concentrations are laid on a dish to read an MIC directly.
+  \item \textbf{Automated systems:} Modern instruments monitor bacterial growth in miniature wells over hours to calculate an estimated MIC or interpretive category.
+\end{itemize}
+MIC values are reported in \textbf{micrograms per milliliter ($\mu$g/mL)} (conventional units) or \textbf{milligrams per liter (mg/L)} (SI units). Conveniently, $1\text{ }\mu\text{g/mL} = 1\text{ mg/L}$. The laboratory translates each MIC or zone size into a category (such as Susceptible or Resistant) using standardized \textbf{breakpoints}---official cutoffs specific to that germ, drug, method, and sometimes the infection site and dose \cite{clsi2026m100,eucast2026breakpoints}.
+
+\section*{History}
+After antibiotics entered widespread use in the 1940s, bacteria quickly began developing resistance, creating an urgent need for reliable testing. In the 1960s, William Kirby, Alfred Bauer, and colleagues standardized the disk-diffusion method, laying the foundation for modern international standards published by groups such as the Clinical and Laboratory Standards Institute (CLSI) and the European Committee on Antimicrobial Susceptibility Testing (EUCAST).
 
 \section*{Why This Test Is Ordered}
-AST may be used to:
+AST is ordered to:
 \begin{itemize}
-  \item Help select or narrow treatment after a clinically significant organism has been identified.
-  \item Guide treatment when an infection persists or returns, or when drug resistance is a concern.
-  \item Support care for serious or invasive infections where knowing susceptibility could affect treatment.
+  \item \textbf{Target treatment:} Help clinicians switch from a broad, ``best-guess'' (empiric) antibiotic to the safest, narrowest medicine that treats the specific germ found.
+  \item \textbf{Guide difficult or recurring infections:} Used when an infection is not improving, keeps coming back, or involves bacteria known for drug resistance.
+  \item \textbf{Support serious or invasive infections:} Essential for bloodstream infections, severe pneumonia, meningitis, complicated urinary tract infections, or deep tissue infections.
 \end{itemize}
-Not every isolate needs testing against every available drug. The laboratory selects drugs based on the organism, clinical standards, and the specimen or infection being evaluated \cite{clsi2026m100,eucast2026breakpoints}.
+The lab does \textbf{not} test every available antibiotic against every germ. Labs follow \textbf{selective (cascade) reporting}: they test drugs appropriate for that organism and infection site, and may hold back reports on last-resort antibiotics unless the germ is resistant to safer first-choice options \cite{clsi2026m100,eucast2026breakpoints}.
 
-\section*{Primary vs Secondary Test}
-AST is usually performed after a culture has recovered and identified a clinically relevant organism. It does not replace culture, organism identification, or clinical judgment. Molecular tests can detect selected resistance genes or mutations more quickly, but they may not detect every resistance mechanism and do not always replace phenotypic AST \cite{clsi2026m100}.
+\section*{First-Line vs. Follow-Up Test}
+AST is a \textbf{second-step (follow-up) laboratory test}. It is performed only after a \textbf{culture} grows and identifies a germ that may be causing disease.
+\begin{itemize}
+  \item If a culture shows no growth, AST usually cannot be done.
+  \item Rapid \textbf{molecular tests} (such as PCR) can detect specific resistance genes faster than traditional culture-based AST, but they do not catch every possible resistance mechanism and do not always replace traditional susceptibility testing \cite{clsi2026m100}.
+\end{itemize}
 
 \section*{How This Test Is Performed}
-The patient provides a specimen suited to the suspected infection, such as urine, blood, sputum, or wound material. The laboratory cultures the specimen and may identify one or more organisms. If an organism is recovered and testing is appropriate, the laboratory performs AST on the isolate. When no organism grows, AST usually cannot be performed. The total turnaround time depends on the specimen, organism, and method; slow-growing organisms may take longer, and some validated rapid methods can provide results sooner.
+\begin{enumerate}
+  \item \textbf{Specimen collection:} You provide a sample from the suspected infection site, such as urine, blood, sputum (phlegm), a throat swab, or wound fluid.
+  \item \textbf{Culture and identification:} The lab places the sample in growth media to see if germs grow and identifies what they are.
+  \item \textbf{Susceptibility testing:} If a clinically relevant germ grows, the lab performs AST on it and translates the results into interpretive categories.
+\end{enumerate}
+Turnaround time varies: many routine bacterial cultures and AST results take \textbf{2 to 5 days}, though slow-growing organisms (such as certain fungi or mycobacteria) can take weeks. Some validated rapid blood-culture systems can deliver preliminary results sooner.
 
-\section*{What Preparation Is Needed}
-Preparation depends on the specimen. When safe and practical, specimens are collected before antimicrobial treatment starts, because treatment may reduce the chance of recovering the organism. Do not delay urgent treatment to collect a specimen.
+\section*{How to Prepare}
+Preparation depends on the type of specimen being collected (for example, cleaning the skin properly before a clean-catch urine sample).
+\begin{itemize}
+  \item \textbf{Before starting antibiotics:} When safe and practical, samples should be collected \textbf{before} starting antimicrobial treatment, because antibiotics already in your body can keep germs from growing in the lab.
+  \item \textbf{Do not delay urgent care:} If you are seriously ill, clinicians will start treatment immediately rather than waiting for a specimen or AST result.
+  \item \textbf{Do not stop prescribed antibiotics:} Never pause or stop an antibiotic you are already taking without asking your clinician first.
+\end{itemize}
 
-\section*{Contraindications and Precautions}
-Poor specimen collection, contamination, colonization, mixed growth, and prior antimicrobial treatment can make a result difficult to interpret. The clinical team considers whether the organism is likely to be causing the infection. A susceptible result does not guarantee treatment success; dose, drug exposure at the infection site, source control, adherence, immune status, and other factors matter.
-
-AST results depend on standardized methods and the laboratory's current breakpoints. Results from different standards or methods may not be interchangeable. A raw MIC should not be compared across different organisms or drugs without the relevant breakpoint and interpretation \cite{clsi2026m100,eucast2026breakpoints}.
+\section*{Precautions and Factors That Affect Results}
+\begin{itemize}
+  \item \textbf{Contamination or colonization:} Not every germ found in a sample is causing illness. Some bacteria live harmlessly on the skin or in the bladder without causing infection (\textbf{colonization}), and poor collection techniques can contaminate a sample.
+  \item \textbf{Prior antimicrobial use:} Recent antibiotics can prevent growth or hide the true infecting germ.
+  \item \textbf{Site of infection and dosing:} Some drugs work well in the urine (where they concentrate) but poorly in the brain, lungs, or bloodstream. Dose, immune status, medication adherence, and \textbf{source control} (such as draining an abscess or removing an infected catheter) all affect whether treatment succeeds.
+  \item \textbf{Intrinsic resistance:} Some bacteria are naturally immune to certain antibiotics regardless of testing; labs generally mark these as resistant or omit them.
+  \item \textbf{Do not compare raw MIC numbers across drugs:} An MIC of $0.5\text{ }\mu\text{g/mL}$ for one antibiotic is \textbf{not} automatically ``better'' than an MIC of $2\text{ }\mu\text{g/mL}$ for a different antibiotic, because each drug achieves very different levels in the body and has its own breakpoint \cite{clsi2026m100,eucast2026breakpoints}.
+\end{itemize}
 
 \section*{Risks}
-AST itself does not add risk beyond collecting the specimen. Specimen collection risks depend on the sample type, such as brief pain or bruising from a blood draw.
+AST itself is done entirely on the laboratory sample and adds \textbf{no risk} to the patient. Any minor risks come from collecting the original specimen (for example, brief stinging or bruising from a blood draw).
 
 \section*{What Happens After the Test}
-The report may list an MIC or inhibition zone and an interpretation for each drug tested. Follow the interpretive category and comments provided by the laboratory; do not apply a breakpoint from another organism, drug, or testing standard.
+Your clinician compares the AST report with your symptoms, allergies, kidney and liver function, pregnancy status (if applicable), and the location of the infection. If you were started on an empiric antibiotic, your clinician may:
+\begin{itemize}
+  \item Keep you on the same medicine if it matches a ``susceptible'' result and you are improving.
+  \item Switch to a narrower, safer, or oral medicine once the germ is confirmed susceptible.
+  \item Change immediately to a different active medicine if the germ turns out to be resistant.
+\end{itemize}
 
-CLSI and EUCAST use different category definitions. Under CLSI, reports may use categories such as susceptible, intermediate, susceptible dose-dependent, and resistant, depending on the organism and drug. Under EUCAST, the categories are susceptible at standard exposure (S), susceptible with increased exposure (I), and resistant (R). EUCAST's I category means the treatment is expected to work when drug exposure is increased, such as through the prescribed dose or concentration at the infection site; it is not equivalent to CLSI's intermediate category \cite{clsi2026m100,eucast2026definitions}.
-
-AST helps inform treatment but is considered with the type and site of infection, the patient's condition, and other test results. In severe infection, clinicians may begin empiric treatment before AST results are available and adjust treatment when more information is known.
+\textbf{When to seek urgent medical care:} Seek urgent or emergency medical care if you have an infection and develop signs of worsening illness or \textbf{sepsis} (a life-threatening reaction to infection), including:
+\begin{itemize}
+  \item High fever, shivering chills, or an unusually low body temperature
+  \item Confusion, extreme drowsiness, or difficulty waking up
+  \item Shortness of breath or rapid breathing
+  \item Fast heart rate, dizziness, or fainting
+  \item Severe, worsening pain, or a rapidly spreading red, warm, or swollen rash
+  \item Symptoms that get worse or do not improve after 48 to 72 hours of prescribed antibiotics
+\end{itemize}
 
 \section*{Understanding Results}
-\begin{itemize}
-  \item \textbf{Susceptible:} The organism is expected to respond when the drug is used according to the dosing and exposure assumptions for that breakpoint.
-  \item \textbf{Intermediate or susceptible with increased exposure:} The expected response depends on the standard used and may require a specific dosing regimen or drug exposure. Follow the laboratory's exact category and comments.
-  \item \textbf{Susceptible dose-dependent (when reported):} The likelihood of success depends on using the dose or regimen specified by the breakpoint standard.
-  \item \textbf{Resistant:} The result predicts a high chance that treatment with this drug will fail at clinically achievable exposure. A clinician may consider another active drug, guided by the infection and patient factors.
-\end{itemize}
-Some organism-drug pairs have no established clinical breakpoint, so the laboratory may not report a susceptible or resistant category. A result must be interpreted with the culture findings and the clinical picture, not in isolation \cite{clsi2026m100,eucast2026breakpoints}.
+Unlike routine blood tests that report ``high,'' ``low,'' or ``normal,'' AST reports an \textbf{interpretive category} for each antibiotic tested. Two major standards exist worldwide---CLSI (common in North America) and EUCAST (common in Europe and many other regions)---and their categories are \textbf{not identical} \cite{clsi2026m100,eucast2026definitions}:
 
-\section*{Follow-up Tests}
-Follow-up depends on the infection and the patient's response. It may include:
+\subsection*{Susceptible (S)}
+The tested antibiotic is expected to stop or kill the germ at standard recommended doses and typical body levels. This does not guarantee a cure on its own, but it generally makes the drug a viable treatment option depending on the infection site and your medical profile \cite{clsi2026m100,eucast2026breakpoints}.
+
+\subsection*{Intermediate (I) or Susceptible Dose-Dependent (SDD)}
+Read the laboratory's exact comment carefully, because the meaning depends on the standard used:
 \begin{itemize}
-  \item \textbf{Repeat culture and AST:} Considered when infection persists or returns, or when a new specimen is needed to guide treatment. Repeat testing is not needed for every infection that is improving.
-  \item \textbf{Additional identification or resistance testing:} May be used for unusual organisms, suspected resistance mechanisms, or results that need confirmation.
-  \item \textbf{Imaging or source evaluation:} May be needed to find an abscess, obstruction, infected device, or another problem that requires attention in addition to antimicrobial treatment.
+  \item \textbf{Under CLSI:} \textbf{Intermediate (I)} means the drug's effect is uncertain at standard doses or may only work if the drug concentrates well at the infection site (such as urine). \textbf{Susceptible Dose-Dependent (SDD)} means the drug is expected to work when a specific higher dose or extended infusion is used.
+  \item \textbf{Under EUCAST:} \textbf{I (Susceptible, increased exposure)} means there is a high likelihood of treatment success \textbf{when exposure to the drug is increased}---for example, by using a higher dose or relying on high natural drug concentration at the infection site. EUCAST's ``I'' is \textbf{not} equivalent to CLSI's ``Intermediate'' \cite{clsi2026m100,eucast2026definitions}.
 \end{itemize}
 
-\section*{References}
+\subsection*{Resistant (R)}
+The germ is able to grow despite clinically achievable concentrations of the drug. Treatment with that antibiotic has a high chance of failing, so clinicians usually choose an alternative drug that shows susceptibility \cite{clsi2026m100,eucast2026breakpoints}.
+
+\subsection*{No Breakpoint Reported}
+Some germ-drug combinations do not have an established official breakpoint. In those cases, the lab may report only a raw MIC (or leave the drug off the report) without an S/I/R label. Your clinician or an infectious disease specialist interprets these results carefully.
+
+\section*{Follow-Up Tests}
+Follow-up depends on the type of infection and how you respond to treatment:
+\begin{itemize}
+  \item \textbf{Repeat culture and AST:} Considered if symptoms persist, return after treatment, or involve a serious infection (like a bloodstream infection) where doctors need to confirm the germ has cleared. Routine repeat cultures are usually not needed for simple infections that are clearly improving.
+  \item \textbf{Confirmatory or specialized resistance testing:} Additional molecular or reference-lab tests may be ordered for unusual germs or suspected complex resistance mechanisms (such as carbapenem-resistant bacteria).
+  \item \textbf{Imaging or source evaluation:} An ultrasound, X-ray, or CT scan may be needed to look for an abscess, kidney stone, obstruction, or infected medical device that requires drainage or removal alongside antibiotics.
+  \item \textbf{Blood tests to track recovery:} Such as a complete blood count (CBC), C-reactive protein (CRP), or kidney and liver function tests, to monitor how your body is responding to both the infection and the antibiotic.
+\end{itemize}
+
 \bibliographystyle{unsrtnat}
 \bibliography{references}
 
-\clearpage
-\input{chapters/standard_test_followup.tex}
-
 \section*{Regulatory Status and Authorization Date}
 \input{chapters/standard_regulatory_status.tex}
-\clearpage
