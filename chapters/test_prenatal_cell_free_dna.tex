@@ -1,69 +1,135 @@
 \chapter{Prenatal Cell-Free DNA (cfDNA)}
 
 \section*{What Is This Test?}
-Prenatal cell-free DNA (cfDNA) screening, also known as noninvasive prenatal testing (NIPT) or noninvasive prenatal screening (NIPS), screens for fetal chromosomal aneuploidies by analyzing cell-free fetal DNA (cffDNA) circulating in maternal blood. During pregnancy, approximately 10--20\% of cell-free DNA in maternal plasma comes from the placenta (specifically from apoptosis of cytotrophoblast cells) and reflects the fetal chromosomal complement. cfDNA screening analyzes this mixture of maternal and placental cell-free DNA to detect trisomy 21 (Down syndrome, sensitivity >99\%, false-positive rate <0.1\%), trisomy 18 (Edwards syndrome, sensitivity 97\%, false-positive rate <0.1\%), trisomy 13 (Patau syndrome, sensitivity 90--95\%), and sex chromosome aneuploidies (monosomy X [Turner], 47,XXX, 47,XXY [Klinefelter], 47,XYY) \cite{gil2017analysis,norton2015cellfree}. Some expanded cfDNA panels also screen for microdeletion syndromes (22q11.2 deletion/DiGeorge syndrome, 5p deletion/Cri-du-chat, 15q11.2/Angelman/Prader-Willi) and rare autosomal trisomies. cfDNA screening is performed as early as 9--10 weeks of gestation (when the fetal fraction of placental DNA is $\geq$4\%) and is currently recommended by the American College of Obstetricians and Gynecologists (ACOG) as the most sensitive and specific screening test for fetal trisomies, offered to all pregnant women regardless of maternal age or baseline risk \cite{acog2020screening}.
+Prenatal cell-free DNA (cfDNA) screening---often called \textbf{noninvasive prenatal testing (NIPT)} or \textbf{noninvasive prenatal screening (NIPS)}---is a blood test taken during pregnancy to screen for certain chromosomal conditions in the baby.
+
+During pregnancy, tiny fragments of DNA float freely in the pregnant person's bloodstream. Roughly 10--20\% of this circulating DNA comes from the placenta (shed naturally by placental cells called \textit{cytotrophoblasts}). Because the placenta and baby usually share the same genetic makeup, analyzing this placental DNA gives a safe window into the baby's chromosomes \cite{gil2017analysis,norton2015cellfree}.
+
+cfDNA screening is most commonly used to check for \textbf{aneuploidies} (having an extra or missing chromosome):
+\begin{itemize}
+  \item \textbf{Trisomy 21 (Down syndrome):} An extra copy of chromosome 21. Sensitivity (detection rate) is above 99\%, with a false-positive rate under 0.1\%.
+  \item \textbf{Trisomy 18 (Edwards syndrome):} An extra copy of chromosome 18. Sensitivity is roughly 97\%, with a false-positive rate under 0.1\%.
+  \item \textbf{Trisomy 13 (Patau syndrome):} An extra copy of chromosome 13. Sensitivity is roughly 90--95\%.
+  \item \textbf{Sex chromosome differences (optional):} Such as monosomy X (Turner syndrome, a single X chromosome), 47,XXX, 47,XXY (Klinefelter syndrome), and 47,XYY. It can also optionally predict fetal sex.
+\end{itemize}
+
+Some expanded panels also screen for \textbf{microdeletions} (tiny missing pieces of a chromosome, such as 22q11.2 deletion/DiGeorge syndrome, 5p deletion/Cri-du-chat, and 15q11.2/Angelman or Prader-Willi syndromes) or rare extra chromosomes, though these expanded tests are generally less accurate and have higher false-positive rates than standard trisomy screening.
+
+cfDNA screening can be performed starting at \textbf{9--10 weeks of pregnancy} (depending on the laboratory), once enough placental DNA is present. The American College of Obstetricians and Gynecologists (ACOG) recommends offering cfDNA as the most sensitive and specific screening option to \textbf{all pregnant patients}, regardless of age or baseline risk \cite{acog2020screening}.
 
 \section*{Alternative Names}
 \begin{itemize}
-  \item NIPT
-  \item NIPS
-  \item Noninvasive Prenatal Testing/Screening
-  \item Cell-Free Fetal DNA
-  \item cffDNA
+  \item NIPT (Noninvasive Prenatal Testing)
+  \item NIPS (Noninvasive Prenatal Screening)
+  \item Cell-Free Fetal DNA (cffDNA)
   \item cfDNA Screening
   \item Maternal Plasma DNA Testing
   \item Prenatal Aneuploidy Screening
 \end{itemize}
-\section*{Principle}
-Maternal blood is collected into a specialized cfDNA collection tube (Streck or Roche cell-free DNA tube) that contains a preservative to stabilize nucleated blood cells and prevent maternal DNA release (and thus dilution of fetal cfDNA). Plasma is separated within 6--7 days. Cell-free DNA is extracted and analyzed by massively parallel shotgun sequencing (MPSS), which reads and counts millions of short DNA fragments from the entire genome. Each chromosome's representation is quantified. In a euploid pregnancy, the ratio of chromosome-specific sequence reads is proportional to the chromosome copy number. An overrepresentation of sequences from chromosome 21 (Z-score >3) indicates trisomy 21. An alternative method, targeted SNP-based sequencing (Panorama), uses multiplex PCR amplification of specific SNPs, followed by NGS and bioinformatics analysis using the Next-Generation Aneuploidy Test Using SNPs (NATUS) algorithm. A third method, microarray-based comparative genomic hybridization (CGH-array), is used in some platforms (Verifi, Illumina). The fetal fraction (FF) --- the percentage of cell-free DNA in maternal plasma that is of placental/fetal origin --- is calculated; an FF <4\% (insufficient fetal DNA) is reported as ``no call'' or ``test failure'' and requires a repeat draw.
+
+\section*{How the Lab Measures It (Principle)}
+Blood is drawn into a special stabilizing tube (such as a Streck or Roche cell-free DNA tube) that keeps the pregnant person's white blood cells intact so they do not burst and flood the sample with extra maternal DNA. Plasma (the liquid part of blood) is separated in the lab, and the tiny DNA fragments are extracted and analyzed using one of three main technologies:
+\begin{itemize}
+  \item \textbf{Massively parallel whole-genome sequencing (MPSS):} Reads and counts millions of DNA fragments from across all chromosomes. If chromosome 21 fragments appear significantly more often than expected (often expressed as a high statistical score, or Z-score), the result is flagged as high risk for trisomy 21.
+  \item \textbf{Targeted SNP-based sequencing:} Amplifies and reads specific single-letter DNA variations (called \textit{single nucleotide polymorphisms}, or SNPs) to tell apart maternal DNA from placental DNA and estimate the chance of an extra or missing chromosome.
+  \item \textbf{Targeted fragment counting / microarray readout:} Focuses sequencing or hybridization probes specifically on the chromosomes of interest (such as 21, 18, 13, X, and Y) to quantify their relative amounts.
+\end{itemize}
+
+Every lab also measures the \textbf{fetal fraction (FF)}---the percentage of total cell-free DNA in the blood sample that comes from the placenta. Most laboratories require a fetal fraction of at least \textbf{4\%} (thresholds vary slightly by assay) to issue a reliable result.
 
 \section*{History}
-The discovery of cell-free fetal DNA in maternal plasma by Dennis Lo and colleagues at Oxford University in 1997 revolutionized prenatal screening \cite{lo1997presence}. Initially, cffDNA was used for fetal sex determination and fetal RhD genotyping. The application of massively parallel sequencing for aneuploidy detection was pioneered by Fan, Chiu, and Lo in 2008, followed by multiple validation studies (Chiu et al., 2008; Palomaki et al., 2011; Bianchi et al., 2012) \cite{palomaki2011dnasequencing,bianchi2018sequencing}. NIPT became clinically available in the United States in late 2011 (MaterniT21 by Sequenom, Verifi by Illumina, Panorama by Natera, Harmony by Ariosa). In 2012, ACOG and the Society for Maternal-Fetal Medicine (SMFM) initially recommended NIPT for high-risk pregnancies (maternal age $\geq$35, abnormal ultrasound, abnormal serum screening). By 2020, NIPT is recommended for all pregnant women, regardless of risk. The FDA has not directly approved NIPT but classifies it as a laboratory-developed test (LDT). The 2019--2021 ACOG Practice Bulletins established NIPT as a first-tier screening test.
+In 1997, Dennis Lo and colleagues at Oxford University discovered cell-free DNA from the placenta circulating in the blood of pregnant women \cite{lo1997presence}. Early clinical uses focused on checking fetal sex and RhD blood type.
+
+In 2008, researchers demonstrated that high-throughput DNA sequencing could detect fetal trisomies from maternal blood. Large validation trials followed \cite{palomaki2011dnasequencing,bianchi2018sequencing}, and the first commercial cfDNA tests launched in the United States in late 2011. Initially, ACOG and the Society for Maternal-Fetal Medicine (SMFM) recommended cfDNA mainly for higher-risk pregnancies (such as maternal age 35 or older, abnormal ultrasound findings, or abnormal serum screening). In 2020, updated guidelines recommended offering cfDNA screening to all pregnant patients regardless of risk level.
 
 \section*{Why This Test Is Ordered}
-Screening for fetal aneuploidy (trisomy 21, 18, 13) and sex chromosome aneuploidy in all pregnant women, per ACOG 2020 recommendation. NIPT is the preferred first-trimester screening test, particularly for women of advanced maternal age. Screening for fetal sex and sex chromosome aneuploidy (optional). Screening for microdeletion syndromes (22q11.2, 5p, 15q) when expanded NIPT is requested, though positive predictive value (PPV) is significantly lower for microdeletions. Detection of fetal sex for X-linked disorders (optional). In RhD-negative women, cfDNA can detect the fetal RHD gene, guiding Rh immunoglobulin (RhoGAM) administration.
+\begin{itemize}
+  \item \textbf{Primary screening for common chromosomal conditions} (trisomy 21, trisomy 18, and trisomy 13) in any pregnancy.
+  \item \textbf{Optional screening for sex chromosome differences} or early prediction of fetal sex (including when checking risk for sex-linked genetic conditions).
+  \item \textbf{Optional expanded screening} for select microdeletion syndromes when requested after discussing limitations and lower accuracy with a clinician or genetic counselor.
+  \item \textbf{Fetal \textit{RHD} blood type testing} (available from select labs): Helps determine whether an RhD-negative pregnant patient carrying an RhD-positive baby needs Rh immune globulin (RhoGAM).
+\end{itemize}
 
-\section*{Primary vs Secondary Test}
-This is a primary screening test (NOT a diagnostic test). A positive cfDNA result MUST be confirmed by diagnostic testing (amniocentesis or CVS) before any irreversible clinical action is taken.
+\section*{First-Line vs. Follow-Up Test}
+cfDNA is a \textbf{first-line (primary) screening test}, \textbf{not a diagnostic test}. It can also be used as a follow-up (second-tier) screen after an abnormal first- or second-trimester blood screen. Because it is a screening test, \textbf{a high-risk (positive) cfDNA result must always be confirmed with a diagnostic test} (amniocentesis or chorionic villus sampling [CVS]) before making any irreversible pregnancy decisions.
 
 \section*{How This Test Is Performed}
-Maternal blood sample (10--20 mL) is collected in a specialized cfDNA collection tube between 10 weeks and term. The specimen must be maintained at room temperature and processed within 6--7 days.
+A healthcare worker collects a standard blood sample (usually 10--20 mL, about 1--2 tubes) from a vein in your arm into a specialized cfDNA tube. The sample is kept at room temperature (do not freeze) and shipped to the laboratory, where it is typically processed within 5--7 days.
 
-\section*{What Preparation Is Needed}
-No special preparation is required, and no fasting is necessary. The blood sample may be drawn at any time of day. Because the test relies on a sufficient proportion of circulating placental (fetal) DNA, it should not be performed before 10 weeks of gestation, when the fetal fraction may be too low for reliable analysis. In RhD-negative women undergoing fetal \textit{RHD} genotyping, no preparation is needed, and prior administration of Rh immune globulin (RhoGAM) does not interfere with the analysis.
-
-\section*{Contraindications and Precautions}
+\section*{How to Prepare}
 \begin{itemize}
-  \item There are no absolute contraindications to the blood draw. The test is not validated for all multiple gestations: most platforms can assess twin pregnancies, but higher-order multiples and some twin situations (e.g., egg donation, surrogacy) should be discussed with the laboratory. Precautions: cfDNA screening is a screening test, not a diagnostic test, and a positive result MUST be confirmed by chorionic villus sampling (CVS) or amniocentesis before any irreversible action is taken. Factors that lower the fetal fraction (maternal obesity with BMI >30--35, early gestational age, low-molecular-weight heparin therapy, maternal malignancy, autoimmune disease) increase the chance of a ``no call'' result or a false-negative result. Confined placental mosaicism and maternal copy-number variation or maternal sex chromosome mosaicism can produce discordant (false-positive or false-negative) results.
+  \item No fasting, special diet, or bladder preparation is needed. Blood can be drawn at any time of day.
+  \item Confirm your gestational age with your clinician first, because testing before \textbf{9--10 weeks} increases the chance of having too little placental DNA (``no call'' result).
+  \item Share important medical history with your provider before ordering, including whether you are carrying twins or multiples, used an egg donor or surrogate, had a prior blood transfusion or organ/bone marrow transplant, or take blood thinners.
+  \item Biotin supplements (vitamin B7) do \textbf{not} typically interfere with DNA-sequencing-based cfDNA tests, unlike certain hormone blood tests.
 \end{itemize}
+
+\section*{Precautions and Factors That Affect Results}
+\begin{itemize}
+  \item There are no medical contraindications to the blood draw itself.
+  \item \textbf{Multiple pregnancies and vanishing twins:} Most platforms can screen twin pregnancies, though accuracy for sex chromosome differences and microdeletions is limited. Higher-order multiples (triplets or more) and pregnancies with a \textit{vanishing twin} (an early twin that stopped growing) can cause false-positive results or incorrect fetal sex predictions.
+  \item \textbf{Egg donation or surrogacy:} Specialized lab setup is required (and some SNP-based platforms may not support these pregnancies).
+  \item \textbf{Low fetal fraction:} Factors that lower the proportion of placental DNA include testing too early, higher body mass index (BMI $>$30--35 kg/m$^2$), certain blood thinners (such as low-molecular-weight heparin), autoimmune conditions, and certain chromosomal conditions in the baby (especially trisomy 13, trisomy 18, and triploidy).
+  \item \textbf{Biological causes of inaccurate results:} \textit{Confined placental mosaicism} (a chromosomal change present only in the placenta, not the baby), maternal chromosomal differences (such as age-related loss of an X chromosome), maternal cancer, or a prior organ/bone marrow transplant can cause discordant results.
+  \item \textbf{What cfDNA does NOT test for:} It does \textbf{not} detect open neural tube defects (such as spina bifida or anencephaly), most structural birth defects (such as heart defects), or most single-gene disorders (unless a separate specialized test is ordered).
+\end{itemize}
+
 \section*{Risks}
-Minimal risk. The test requires only a standard maternal venipuncture and carries no risk of miscarriage or injury to the fetus, unlike invasive diagnostic procedures (chorionic villus sampling or amniocentesis). Slight pain, bruising, or, rarely, hematoma at the venipuncture site.
+\begin{itemize}
+  \item \textbf{Physical risk:} Minimal---only the minor risks of a routine blood draw (brief sting, bruising, or rarely lightheadedness).
+  \item \textbf{Safety for the baby:} Unlike invasive diagnostic tests (CVS or amniocentesis), cfDNA carries \textbf{zero risk of miscarriage or harm to the fetus}.
+\end{itemize}
 
 \section*{What Happens After the Test}
-Results are typically available within 5--10 days after the laboratory receives the sample. A negative (low-risk) result does not eliminate the need for second-trimester maternal serum alpha-fetoprotein (MSAFP) screening and the 18--22 week anatomy ultrasound, which detect open neural tube defects and structural anomalies not assessed by cfDNA. A positive (high-risk) result is followed by genetic counseling and confirmatory diagnostic testing (CVS or amniocentesis) before any irreversible decision is made.
+Results usually return in \textbf{5--10 business days} after the lab receives the sample.
+\begin{itemize}
+  \item If results are \textbf{low risk (negative)}, routine prenatal care continues---including second-trimester maternal serum alpha-fetoprotein (MSAFP) screening for neural tube defects and the 18--22 week anatomy ultrasound.
+  \item If results are \textbf{high risk (positive)} or repeatedly \textbf{``no call,''} your clinician will refer you to a \textbf{genetic counselor} and discuss confirmatory diagnostic testing (CVS or amniocentesis). Remember: never make an irreversible decision based on a screening result alone.
+\end{itemize}
 
 \section*{Understanding Results}
+Labs report results as ``low risk / negative,'' ``high risk / positive,'' or ``no call / indeterminate.'' Reporting formats and fetal fraction cutoffs vary by laboratory.
 
-\subsection*{Negative (Low Risk/Low Probability)}
-The test result is ``low risk'' or ``negative'' for the chromosomes tested. The probability of trisomy 21, 18, and 13 is very low. However, a negative result does NOT guarantee a chromosomally normal fetus. False negatives occur in 0.1--0.5\% for trisomy 21. Standard prenatal care continues per ACOG guidelines, including second-trimester maternal serum alpha-fetoprotein (MSAFP) screening for neural tube defects (which are NOT detected by cfDNA) and anatomy ultrasound at 18--22 weeks.
+\subsection*{Below Normal (Low Risk / Negative)}
+The chance that the baby has the screened chromosomal conditions (such as trisomy 21, 18, or 13) is very low. However, a low-risk result does \textbf{not} guarantee a completely normal pregnancy or rule out every genetic or physical condition. False-negative results are rare (roughly 0.1--0.5\% for trisomy 21) but possible.
 
-\subsection*{Positive (High Risk/High Probability)}
-The test result indicates a high probability of fetal chromosomal aneuploidy for a specific chromosome. Positive predictive value (PPV) varies: for trisomy 21, PPV is approximately 90--95\% in high-risk populations, 80--90\% in average-risk populations. For trisomy 18: PPV approximately 50--80\%. For trisomy 13: PPV approximately 30--60\%. For monosomy X (Turner): PPV approximately 25--50\% (lower due to confined placental mosaicism and maternal sex chromosome mosaicism/age-related X chromosome loss). Microdeletion (22q11.2): PPV 20--50\%. A positive result MUST be confirmed by diagnostic testing (chorionic villus sampling [CVS] at 10--13 weeks or amniocentesis at 15--20 weeks) with karyotype or chromosomal microarray analysis (CMA).
+\subsection*{Above Normal (High Risk / Positive)}
+Indicates an increased probability---not a certainty---that the baby has a specific chromosomal condition. The \textbf{positive predictive value (PPV)} (the chance that a high-risk result is truly positive) depends heavily on the condition \textit{and} the pregnant person's baseline risk (including age):
+\begin{itemize}
+  \item \textbf{Trisomy 21:} Often around 90--95\% PPV in older or higher-risk patients, and lower (roughly 50--80\%, varying with age) in younger, average-risk patients.
+  \item \textbf{Trisomy 18:} Roughly 50--80\% PPV.
+  \item \textbf{Trisomy 13:} Roughly 30--60\% PPV.
+  \item \textbf{Monosomy X (Turner syndrome):} Roughly 25--50\% PPV (lower because of placental mosaicism and maternal X-chromosome variations).
+  \item \textbf{Microdeletions (e.g., 22q11.2):} Often 20--50\% PPV or lower.
+\end{itemize}
+A high-risk result must always be followed up with genetic counseling and diagnostic testing (CVS or amniocentesis) if confirmation is desired.
 
-\subsection*{No Call/Test Failure}
-The fetal fraction (FF) is <4\%, or the test result is indeterminate. Occurs in 1--5\% of samples. Causes: early gestational age (<10 weeks), maternal obesity (BMI >30--35 decreases fetal fraction), aneuploidy (trisomy 13, 18, and triploidy are associated with low FF), maternal autoimmune disease, medications (low-molecular-weight heparin), maternal malignancy (tumor DNA dilutes fetal fraction). Repeat draw recommended. If repeat fails, diagnostic testing (CVS or amniocentesis) should be offered because low fetal fraction is associated with an increased risk of fetal aneuploidy.
+\subsection*{No Call / Test Failure (Indeterminate)}
+Occurs in roughly 1--5\% of samples, most often because the fetal fraction is too low (typically $<$4\%) or the DNA data are unclear.
+\begin{itemize}
+  \item Usually, your provider will offer a \textbf{repeat blood draw} (often successful, especially a week or two later).
+  \item If a repeat test also fails, ACOG recommends offering \textbf{genetic counseling and diagnostic testing} (CVS or amniocentesis), because persistently low fetal fraction is linked to a higher chance of certain chromosomal conditions (such as trisomy 18, trisomy 13, or triploidy).
+\end{itemize}
 
-\section*{Normal Results}
-Low risk/negative for trisomy 21, 18, and 13, and sex chromosome aneuploidy. Fetal fraction $\geq$4\% (sufficient for reliable analysis). cfDNA screening does NOT detect neural tube defects; MSAFP screening at 15--22 weeks and anatomy ultrasound at 18--22 weeks are still required.
+\subsection*{Normal Results}
+A typical normal report shows:
+\begin{itemize}
+  \item \textbf{Low risk / Negative} for trisomy 21, trisomy 18, and trisomy 13 (and sex chromosome differences, if included).
+  \item \textbf{Adequate fetal fraction} (typically $\geq$4\%, assay-dependent).
+\end{itemize}
+Even with normal cfDNA results, standard prenatal screenings---especially the \textbf{15--22 week MSAFP test} (for neural tube defects) and the \textbf{18--22 week detailed anatomy ultrasound}---remain essential.
 
-\section*{Follow-up Tests}
-Diagnostic testing (chorionic villus sampling [CVS] or amniocentesis) with karyotype or chromosomal microarray (CMA) to confirm a positive cfDNA result. Second-trimester MSAFP screening (at 15--22 weeks) for open neural tube defects (anencephaly, open spina bifida), which are NOT detected by cfDNA. Fetal anatomy ultrasound at 18--22 weeks. Genetic counseling to discuss results, implications, and follow-up options.
+\section*{Follow-Up Tests}
+\begin{itemize}
+  \item \textbf{Genetic counseling:} Helps explain your personalized PPV, limitations, and options in clear, supportive terms.
+  \item \textbf{Chorionic villus sampling (CVS):} Diagnostic test usually performed at 10--13 weeks (checks placental cells) with karyotype or chromosomal microarray analysis (CMA).
+  \item \textbf{Amniocentesis:} Diagnostic test usually performed at 15--20 weeks (checks amniotic fluid cells containing the baby's DNA) with karyotype or CMA.
+  \item \textbf{Second-trimester MSAFP blood test (15--22 weeks):} Screens for open neural tube defects (such as spina bifida), which cfDNA does not detect.
+  \item \textbf{Detailed fetal anatomy ultrasound (18--22 weeks):} Checks the baby's organs, heart, brain, spine, and growth.
+\end{itemize}
 
-\section*{References}
 \bibliographystyle{unsrtnat}
 \bibliography{references}
 
-\clearpage
 \section*{Regulatory Status and Authorization Date}
 \input{chapters/standard_regulatory_status.tex}
-\clearpage
