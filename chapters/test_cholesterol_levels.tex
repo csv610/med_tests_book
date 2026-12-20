@@ -1,64 +1,157 @@
 \chapter{Cholesterol Levels}
+
 \section*{What Is This Test?}
-The cholesterol test, commonly part of a fasting lipid panel, measures total cholesterol, low-density lipoprotein cholesterol (LDL-C), high-density lipoprotein cholesterol (HDL-C), and triglycerides. Total cholesterol = LDL-C + HDL-C + VLDL-C (where VLDL-C is estimated as triglycerides/5 when TG <400 mg/dL). LDL-C is calculated using the Friedewald equation: LDL-C = Total cholesterol --- HDL-C --- (Triglycerides/5) \cite{friedewald1972estimation}. This equation is invalid when triglycerides >400 mg/dL (direct LDL measurement or the Martin-Hopkins equation is used) \cite{martin2013comparison}. LDL-C is the main atherogenic lipoprotein and the main target of lipid-lowering therapy. Statin therapy intensity (high, moderate, low) is based on the degree of LDL-C lowering required. Per the 2018 ACC/AHA multisociety guideline on the management of blood cholesterol \cite{grundy2019guideline}, the following groups are candidates for statin therapy: (1) clinical atherosclerotic cardiovascular disease (ASCVD) --- high-intensity statin, (2) LDL-C $\geq$190 mg/dL --- high-intensity statin, (3) diabetes (age 40--75) with LDL-C 70--189 mg/dL --- moderate- to high-intensity statin, and (4) primary prevention (age 40--75, LDL-C 70--189 mg/dL, 10-year ASCVD risk $\geq$7.5\%) --- moderate- to high-intensity statin. HDL-C is inversely associated with ASCVD risk; HDL <40 mg/dL in men and <50 mg/dL in women is a risk factor.
+A cholesterol test---usually ordered as a \textbf{lipid panel}---measures the levels of different fats (lipids) circulating in your blood. Cholesterol is a waxy, fat-like substance that your body actually needs to build cell membranes, make hormones, and produce vitamin D. However, when certain types of cholesterol or blood fats build up in excess, they can gradually form fatty deposits (\textbf{plaque}) inside your artery walls, narrowing blood vessels and raising the risk of heart attack and stroke.
+
+A standard lipid panel includes four core measurements (and often a fifth calculated value):
+\begin{itemize}
+  \item \textbf{Total cholesterol:} The overall amount of cholesterol in your blood, combining LDL-C, HDL-C, and VLDL-C (very-low-density lipoprotein cholesterol, which carries triglycerides).
+  \item \textbf{LDL cholesterol (LDL-C, ``bad'' cholesterol):} Low-density lipoprotein cholesterol is the main particle that deposits cholesterol in artery walls. It is the primary target of cholesterol-lowering medications.
+  \item \textbf{HDL cholesterol (HDL-C, ``good'' cholesterol):} High-density lipoprotein cholesterol helps transport excess cholesterol away from tissues and back to the liver for removal. Higher HDL-C is generally linked with lower heart risk, though extremely low HDL-C (below 40 mg/dL in men or below 50 mg/dL in women) is considered a risk factor.
+  \item \textbf{Triglycerides (TG):} The main type of fat stored from extra calories in food. High triglycerides add to heart risk, and very high levels can inflame the pancreas (\textbf{acute pancreatitis}).
+  \item \textbf{Non-HDL cholesterol (often included):} Calculated as $\text{Total cholesterol} - \text{HDL-C}$. It captures \emph{all} potentially plaque-forming cholesterol particles combined.
+\end{itemize}
+
+When triglycerides are below 400 mg/dL (4.5 mmol/L), many labs estimate LDL-C using the classic \textbf{Friedewald equation} \cite{friedewald1972estimation}:
+\[
+  \text{LDL-C (mg/dL)} = \text{Total cholesterol} - \text{HDL-C} - \left(\frac{\text{Triglycerides}}{5}\right)
+\]
+Because this formula becomes inaccurate when triglycerides are very high---or when LDL-C is very low---modern laboratories often use updated formulas such as the \textbf{Martin-Hopkins equation} \cite{martin2013comparison} or \textbf{Sampson-NIH equation}, or measure LDL-C directly.
+
 \section*{Alternative Names}
 \begin{itemize}
-  \item Lipid Panel
-  \item Lipid Profile
-  \item Fasting Lipid Profile
-  \item Total Cholesterol
-  \item LDL
-  \item HDL
-  \item Triglycerides
+  \item Lipid panel or lipid profile
+  \item Fasting lipid profile
+  \item Cholesterol panel
+  \item Total cholesterol, LDL, HDL, and triglycerides
+  \item Coronary risk panel
 \end{itemize}
-\section*{Principle}
-Total cholesterol and triglycerides are measured by enzymatic colorimetric methods (cholesterol oxidase and glycerol kinase/lipase). HDL-C is measured by a direct homogeneous assay (polyanion/detergent selective solubilization) or after precipitation of apoB-containing lipoproteins. LDL-C is usually calculated (Friedewald equation, if TG <400) or measured by direct homogeneous assay.
+
+\section*{How the Lab Measures It (Principle)}
+On automated blood chemistry analyzers, laboratories measure each component separately using chemical reactions that produce a measurable color change (\textbf{enzymatic colorimetric assays}):
+\begin{itemize}
+  \item \textbf{Total cholesterol:} Measured with enzymes (cholesterol esterase and cholesterol oxidase) that convert cholesterol into a colored compound whose brightness is read by a light detector.
+  \item \textbf{Triglycerides:} Broken down by lipase enzymes, then converted by glycerol kinase and other enzymes into a colored product measured with light.
+  \item \textbf{HDL-C:} Measured with a \textbf{direct homogeneous assay} using special detergents or polymers that isolate HDL particles while blocking other lipoproteins, or after precipitating out non-HDL particles.
+  \item \textbf{LDL-C:} Usually calculated from total cholesterol, HDL-C, and triglycerides (using Friedewald, Martin-Hopkins, or Sampson-NIH formulas), or measured directly with a homogeneous assay when triglycerides are high.
+\end{itemize}
+
 \section*{History}
-The Framingham Heart Study, reporting from the late 1950s onward, established blood cholesterol as a major risk factor for coronary heart disease \cite{wilson1998prediction}. In 1972, Friedewald and colleagues introduced an equation that allowed LDL-C to be estimated from total cholesterol, HDL-C, and triglycerides without ultracentrifugation. The 1984 Lipid Research Clinics Coronary Primary Prevention Trial and the 1985 NIH Consensus Conference established cholesterol lowering as a therapeutic goal, and the first statin, lovastatin, was approved in 1987. The Scandinavian Simvastatin Survival Study (4S, 1994) demonstrated that statin therapy reduced mortality in secondary prevention, reshaping guideline strategy. The 2013 ACC/AHA guideline shifted from fixed LDL targets to statin intensity based on calculated risk, and the 2018 ACC/AHA multisociety guideline refined this framework, incorporating non-HDL cholesterol and newer evidence.
+Starting in the late 1950s, landmark data from the \textbf{Framham Heart Study} proved that high blood cholesterol is a major risk factor for coronary heart disease \cite{wilson1998prediction}. In 1972, William Friedewald and colleagues introduced their simple equation so clinics could estimate LDL-C without expensive laboratory centrifuges. In 1984 and 1985, major clinical trials and an NIH Consensus Conference confirmed that lowering cholesterol reduces heart events, paving the way for the first statin medication (lovastatin) in 1987. The 1994 Scandinavian Simvastatin Survival Study (4S) showed statins save lives in people with heart disease. In 2013 and 2018, the American College of Cardiology and American Heart Association (ACC/AHA) shifted focus from rigid cholesterol numbers alone to matching statin intensity to a person's overall 10-year cardiovascular risk \cite{grundy2019guideline}.
+
 \section*{Why This Test Is Ordered}
+Your healthcare provider may order a lipid panel to:
 \begin{itemize}
-  \item Routine cardiovascular risk assessment and screening in adults, as part of the lipid panel
-  \item Estimation of 10-year ASCVD risk with the Pooled Cohort Equations to guide statin decisions
-  \item Evaluation of patients with established atherosclerotic cardiovascular disease (ASCVD) to guide secondary prevention
-  \item Screening for familial hypercholesterolemia when LDL-C is markedly elevated (typically $\geq$190 mg/dL)
-  \item Detection and monitoring of hypertriglyceridemia, including assessment of pancreatitis risk when triglycerides are very high
-  \item Monitoring response to statin therapy and other lipid-lowering agents
-  \item Assessment of cardiovascular risk in patients with diabetes, hypertension, or other major risk factors
+  \item \textbf{Screen routine cardiovascular risk:} Healthy adults generally have a baseline lipid panel every 4--6 years (more often if risk factors exist).
+  \item \textbf{Calculate 10-year heart and stroke risk:} Results feed into risk calculators (such as the Pooled Cohort Equations) to decide whether lifestyle changes alone or medication is best.
+  \item \textbf{Guide statin and cholesterol therapy:} Per the 2018 ACC/AHA multisociety cholesterol guideline \cite{grundy2019guideline}, four main groups generally benefit from statin therapy:
+    \begin{enumerate}
+      \item Adults with established \textbf{atherosclerotic cardiovascular disease (ASCVD)} (prior heart attack, stroke, stent, bypass, or peripheral artery disease)---typically high-intensity statin.
+      \item Adults with very high LDL-C ($\geq$190 mg/dL [$\geq$4.9 mmol/L])---typically high-intensity statin.
+      \item Adults ages 40--75 with \textbf{diabetes} and LDL-C 70--189 mg/dL (1.8--4.9 mmol/L)---moderate- to high-intensity statin.
+      \item Adults ages 40--75 without diabetes whose LDL-C is 70--189 mg/dL and 10-year ASCVD risk is $\geq$7.5\% (after clinician-patient discussion)---moderate- to high-intensity statin.
+    \end{enumerate}
+  \item \textbf{Screen for inherited high cholesterol (familial hypercholesterolemia):} Markedly elevated LDL-C (often $\geq$190 mg/dL) may run in families and require early treatment.
+  \item \textbf{Detect and monitor high triglycerides:} Very high levels ($\geq$500 mg/dL [$\geq$5.6 mmol/L]) increase the risk of painful pancreas inflammation (pancreatitis).
+  \item \textbf{Track response to treatment:} Checks how well diet, exercise, statins, or newer cholesterol-lowering drugs are working.
+  \item \textbf{Monitor risk alongside other conditions:} Such as diabetes, high blood pressure, kidney disease, or thyroid problems.
 \end{itemize}
-\section*{Primary vs Secondary Test}
-The lipid panel is a primary screening test for cardiovascular risk assessment in adults and is routinely obtained in primary prevention. When results are abnormal, secondary and specialty tests such as apolipoprotein B (apoB), lipoprotein(a), and coronary artery calcium scoring further refine risk and guide therapy.
+
+\section*{First-Line vs. Follow-Up Test}
+The standard lipid panel is a \textbf{first-line screening test} for heart and blood vessel risk. If results are abnormal, borderline, or hard to interpret, providers may order \textbf{follow-up specialty tests}---such as apolipoprotein B (apoB), lipoprotein(a) [Lp(a)], or a coronary artery calcium (CAC) CT scan---to sharpen your risk picture.
+
 \section*{How This Test Is Performed}
-Blood is collected by venipuncture into a serum tube or a plasma tube containing EDTA or heparin after a 9--12 hour fast, which is preferred for a complete panel including triglycerides. Total cholesterol and triglycerides are measured by enzymatic colorimetric methods (cholesterol oxidase and glycerol kinase), and HDL-C by a direct homogeneous assay. LDL-C is calculated with the Friedewald equation when triglycerides are below 400 mg/dL or measured directly by homogeneous assay otherwise. Results are typically available within 1 day.
-\section*{What Preparation Is Needed}
-A fast of 9--12 hours (water only) is required for a full lipid panel, especially when triglycerides are to be interpreted. The patient should maintain a usual diet for the 2 weeks before testing, avoid alcohol for 24 hours, and refrain from strenuous exercise immediately before sampling. Testing should be postponed during acute illness, because intercurrent disease transiently lowers cholesterol. Non-fasting sampling is acceptable for initial screening in some current guidelines.
-\section*{Contraindications and Precautions}
+A healthcare worker collects a small blood sample from a vein in your arm (venipuncture) into a serum tube (gold- or red-top) or a plasma tube containing EDTA or heparin (purple- or green-top). Some clinics also offer rapid \textbf{finger-stick} point-of-care lipid tests, though standard lab blood draws are generally more precise. The sample is spun to separate the liquid portion from blood cells and tested on an automated analyzer. Results are usually available within 1 day.
+
+\section*{How to Prepare}
 \begin{itemize}
-  \item The Friedewald equation is invalid when triglycerides exceed 400 mg/dL; a direct LDL measurement or the Martin-Hopkins equation should be used
-  \item Non-fasting samples invalidate the triglyceride-derived LDL estimation and falsely alter triglyceride interpretation
-  \item Acute illness, myocardial infarction, or surgery transiently lowers LDL-C; measure within 24 hours of an acute event or defer for 4--6 weeks
-  \item Pregnancy elevates total cholesterol and triglycerides, so screening should be deferred during pregnancy
-  \item Recent weight change or dietary change can alter results and should be noted
+  \item \textbf{Fasting vs. non-fasting:} Many current guidelines accept a \textbf{non-fasting} lipid panel for routine initial screening. However, if your provider asks for a \textbf{fasting} test---commonly recommended if your triglycerides were previously 400 mg/dL (4.5 mmol/L) or higher, or for certain follow-up evaluations---do not eat or drink anything except plain water for \textbf{9--12 hours} before your blood draw.
+  \item \textbf{Usual routine:} Eat your normal diet for about 2 weeks prior so the test reflects your typical levels. Avoid alcohol for 24 hours and skip strenuous exercise right before the draw.
+  \item \textbf{Timing around illness:} Wait until you recover from an acute illness, fever, or recent surgery before routine screening, because short-term illness temporarily lowers cholesterol readings.
+  \item \textbf{Medications and supplements:} Ask whether to take your usual morning medicines with water. Tell your provider about supplements such as fish oil, niacin, red yeast rice, or plant sterols, as they can affect your numbers. \textbf{Never stop a prescribed statin or other medication without talking to your healthcare provider.}
 \end{itemize}
+
+\section*{Precautions and Factors That Affect Results}
+\begin{itemize}
+  \item \textbf{High triglycerides distort calculated LDL-C:} The classic Friedewald equation is unreliable when triglycerides exceed 400 mg/dL (4.5 mmol/L). Laboratories should switch to a direct LDL-C assay or an updated formula (such as Martin-Hopkins or Sampson-NIH).
+  \item \textbf{Recent meals:} Eating shortly before a blood draw raises triglycerides (sometimes substantially) and slightly lowers LDL-C. Always let the lab know whether you fasted.
+  \item \textbf{Acute illness, heart attack, or surgery:} Major physical stress temporarily lowers LDL-C for several weeks. For hospitalized heart attack patients, lipid panels are ideally checked within 24 hours of arrival or rechecked 4--6 weeks later.
+  \item \textbf{Pregnancy:} Total cholesterol and triglycerides naturally rise significantly during pregnancy; routine cholesterol screening is usually postponed until after delivery.
+  \item \textbf{Weight changes and medications:} Rapid weight loss, steroids, certain birth control pills, beta-blockers, thiazide diuretics, retinoids (e.g., isotretinoin), and untreated hypothyroidism can all shift lipid levels.
+\end{itemize}
+
 \section*{Risks}
-Minimal. The only risks are those of routine venipuncture: transient pain, bruising, and, rarely, hematoma, infection, or vasovagal syncope.
+A lipid panel carries only the minimal risks of a routine blood draw: brief stinging, minor bruising or soreness at the needle site, and---rarely---a larger bruise (hematoma), lightheadedness/fainting, or minor skin infection.
+
 \section*{What Happens After the Test}
-Results are interpreted with the 10-year ASCVD risk estimate and current guideline thresholds to decide on lifestyle modification and statin intensity. Repeat testing is recommended 4--12 weeks after initiating or changing lipid-lowering therapy, and then periodically for monitoring. Triglycerides at or above 500 mg/dL warrant prompt treatment to reduce pancreatitis risk, and very high LDL-C prompts screening of first-degree relatives for familial hypercholesterolemia.
+Your provider will interpret your lipid panel alongside your age, blood pressure, smoking status, diabetes history, and family history to estimate your overall heart and stroke risk.
+\begin{itemize}
+  \item \textbf{Lifestyle steps:} Heart-healthy eating (more fiber, vegetables, and healthy fats; less saturated fat and added sugar), regular physical activity, smoking cessation, and weight management remain the foundation for everyone.
+  \item \textbf{Follow-up timing:} If you start or change a cholesterol medication, a repeat lipid panel is typically checked in \textbf{4--12 weeks} to confirm the medicine is working and then every 3--12 months as needed.
+  \item \textbf{Very high results:} Triglycerides at or above 500 mg/dL (5.6 mmol/L) prompt targeted treatment to lower pancreatitis risk. LDL-C at or above 190 mg/dL (4.9 mmol/L) often prompts screening of close family members (parents, siblings, children) for inherited high cholesterol.
+\end{itemize}
+
+\textbf{When to seek urgent or emergency care:} High cholesterol itself causes \textbf{no symptoms}. However, seek immediate emergency care for signs of a heart attack (chest pain, pressure, shortness of breath, pain radiating to arm/jaw/back, sweating, nausea) or stroke (sudden face drooping, arm weakness, speech difficulty), or for sudden severe upper belly pain radiating to the back with nausea/vomiting (possible acute pancreatitis if triglycerides are very high).
+
 \section*{Understanding Results}
-\subsection*{Desirable}
-Total cholesterol <200 mg/dL. LDL-C <100 mg/dL (optimal <70--100 for high-risk/ASCVD; <55 mg/dL for very high-risk per 2018 guidelines) \cite{necp2001executive}. HDL-C $\geq$60 mg/dL (protective, subtract one risk factor). Triglycerides <150 mg/dL.
-\subsection*{Borderline}
-Total cholesterol 200--239 mg/dL. LDL-C 100--129 mg/dL (near optimal), 130--159 mg/dL (borderline high). Triglycerides 150--199 mg/dL.
-\subsection*{High/Very High}
-Total cholesterol $\geq$240 mg/dL. LDL-C 160--189 mg/dL (high), $\geq$190 mg/dL (very high). Triglycerides 200--499 mg/dL (high), $\geq$500 mg/dL (very high, risk of pancreatitis).
-\section*{Normal Results}
-Total cholesterol <200 mg/dL. LDL-C <100 mg/dL. HDL-C $\geq$40 mg/dL (men), $\geq$50 mg/dL (women). Non-HDL cholesterol (Total --- HDL) <130 mg/dL. Triglycerides <150 mg/dL. Fasting: 9--12 hours (water only). Non-fasting lipid panels (without TG calculation) are increasingly accepted for initial screening.
-\section*{Follow-up Tests}
-Apolipoprotein B (apoB) and lipoprotein(a) [Lp(a)], LDL particle number (NMR), high-sensitivity CRP (hs-CRP) for cardiovascular risk assessment, coronary artery calcium (CAC) score, and repeat lipid panel in 4--12 weeks after initiating or changing lipid-lowering therapy.
-\section*{References}
+Laboratories report cholesterol in \textbf{mg/dL} (conventional U.S. units) and/or \textbf{mmol/L} (international SI units). Reference ranges and personal target goals depend on your individual heart risk profile and laboratory method. (To convert mg/dL to mmol/L: multiply cholesterol by 0.0259 and triglycerides by 0.0113.)
+
+\subsection*{Below Normal}
+\begin{itemize}
+  \item \textbf{Low HDL-C (``good'' cholesterol):} Below \textbf{40 mg/dL (1.0 mmol/L)} in men or below \textbf{50 mg/dL (1.3 mmol/L)} in women is a risk factor for heart disease. It can be linked to smoking, physical inactivity, obesity, insulin resistance, type 2 diabetes, or high triglycerides.
+  \item \textbf{Very low total or LDL cholesterol:} Usually reflects effective cholesterol-lowering therapy, genetics, or vigorous health. Rarely, unexpectedly low cholesterol without medication can signal hyperthyroidism (overactive thyroid), malnutrition, chronic liver disease, severe acute illness, or malabsorption.
+  \item \textbf{Low triglycerides:} Rarely a health concern; may reflect a low-fat diet, hyperthyroidism, malnutrition, or lipid-lowering medications.
+\end{itemize}
+
+\subsection*{Above Normal}
+General adult risk categories (from classic national frameworks such as NCEP ATP III \cite{necp2001executive}, integrated with modern ACC/AHA risk-based care \cite{grundy2019guideline}):
+\begin{itemize}
+  \item \textbf{Total cholesterol:}
+    \begin{itemize}
+      \item \emph{Borderline high:} 200--239 mg/dL (5.2--6.2 mmol/L)
+      \item \emph{High:} $\geq$240 mg/dL ($\geq$6.2 mmol/L)
+    \end{itemize}
+  \item \textbf{LDL-C (``bad'' cholesterol):}
+    \begin{itemize}
+      \item \emph{Near optimal / above optimal:} 100--129 mg/dL (2.6--3.3 mmol/L)
+      \item \emph{Borderline high:} 130--159 mg/dL (3.4--4.1 mmol/L)
+      \item \emph{High:} 160--189 mg/dL (4.1--4.9 mmol/L)
+      \item \emph{Very high:} $\geq$190 mg/dL ($\geq$4.9 mmol/L)---raises concern for familial hypercholesterolemia and usually warrants high-intensity statin therapy.
+    \end{itemize}
+  \item \textbf{Non-HDL cholesterol:} Values of 130 mg/dL (3.4 mmol/L) or higher signal increased risk in many adults without known heart disease, with lower targets for higher-risk patients.
+  \item \textbf{Triglycerides (fasting):}
+    \begin{itemize}
+      \item \emph{Borderline high:} 150--199 mg/dL (1.7--2.2 mmol/L)
+      \item \emph{High:} 200--499 mg/dL (2.3--5.6 mmol/L)
+      \item \emph{Very high:} $\geq$500 mg/dL ($\geq$5.6 mmol/L)---increases risk of acute pancreatitis (especially $\geq$1,000 mg/dL [$\geq$11.3 mmol/L]) and requires prompt medical management.
+    \end{itemize}
+\end{itemize}
+Common secondary causes of elevated cholesterol or triglycerides include uncontrolled diabetes, underactive thyroid (hypothyroidism), chronic kidney disease, liver disease, heavy alcohol use, certain medications, and a diet high in saturated fats or refined sugars.
+
+\subsection*{Normal Results}
+General \textbf{desirable / optimal} adult values (individual targets may be stricter if you have heart disease or diabetes):
+\begin{itemize}
+  \item \textbf{Total cholesterol:} below 200 mg/dL (below 5.2 mmol/L)
+  \item \textbf{LDL-C:} below 100 mg/dL (below 2.6 mmol/L) for general adults. For people with established heart disease or very high risk, clinicians often aim for below 70 mg/dL (1.8 mmol/L) or even below 55 mg/dL (1.4 mmol/L) per modern intensive-prevention guidelines.
+  \item \textbf{HDL-C:} 40 mg/dL (1.0 mmol/L) or higher in men; 50 mg/dL (1.3 mmol/L) or higher in women. Levels of \textbf{60 mg/dL (1.6 mmol/L) or higher} are considered protective.
+  \item \textbf{Non-HDL cholesterol:} below 130 mg/dL (below 3.4 mmol/L) for low-risk adults (stricter targets apply at higher risk).
+  \item \textbf{Triglycerides:} below 150 mg/dL (below 1.7 mmol/L) fasting (below 175 mg/dL [2.0 mmol/L] is often used as a cutoff for non-fasting samples).
+\end{itemize}
+
+\section*{Follow-Up Tests}
+Depending on your results and personal risk factors, your provider may recommend:
+\begin{itemize}
+  \item \textbf{Repeat lipid panel:} Checked 4--12 weeks after starting or adjusting a lipid-lowering medication, or to confirm elevated triglycerides while fasting.
+  \item \textbf{Apolipoprotein B (apoB):} Counts the exact number of plaque-causing lipoprotein particles in the blood; helpful when triglycerides are high or risk is borderline.
+  \item \textbf{Lipoprotein(a) [Lp(a)]:} A genetically determined cholesterol particle; typically checked once in a lifetime to refine inherited heart risk.
+  \item \textbf{Coronary artery calcium (CAC) score:} A quick, non-invasive heart CT scan that detects calcified plaque in heart arteries to help guide statin decisions in intermediate-risk adults.
+  \item \textbf{High-sensitivity C-reactive protein (hs-CRP):} Measures low-grade inflammation linked to cardiovascular risk.
+  \item \textbf{NMR LDL particle number:} Advanced test measuring the size and number of LDL particles.
+  \item \textbf{Screening for secondary causes:} Thyroid-stimulating hormone (TSH), fasting glucose or hemoglobin A1c, kidney function (BMP/CMP), and liver enzymes (LFTs) to rule out underlying conditions raising cholesterol or triglycerides.
+\end{itemize}
+
 \bibliographystyle{unsrtnat}
 \bibliography{references}
 
-\clearpage
 \section*{Regulatory Status and Authorization Date}
 \input{chapters/standard_regulatory_status.tex}
-\clearpage
